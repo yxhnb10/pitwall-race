@@ -1,0 +1,66 @@
+      if (new URLSearchParams(location.search).get("pitQa") === "1") {
+        const queueProbe = () => {
+          const online = multiplayerSync.pitwallOnline ? multiplayerSync.pitwallRoom : null;
+          const pilot = drill.connected && drill.room?.managedSolo && drill.room.pilotId ? drill.room : null;
+          const room = online ?? pilot;
+          if (disposed || appPhaseNow !== "driving" || room?.flag !== "red" || room.restart?.stage !== "return") return null;
+          const field = aiFieldOf(raceNow());
+          return { row: room.restart.drivers.find(d => d.id === (online?.self ?? pilot?.pilotId)),
+            damage: online ? mpRaceOf(raceNow())?.damage : field instanceof AiOpponentField ? field.playerDamage() : null };
+        };
+        const livePitProbe = () => {
+          const room = multiplayerSync.pitwallRoom;
+          return !disposed && appPhaseNow === "driving" && multiplayerSync.pitwallOnline &&
+            room?.phase === "racing" && room.flag === "green" && !room.warmup && !room.restart;
+        };
+        Object.assign(window, {
+          __labPitPlace: (placement: { kind: "lane" | "box" | "track" | "redQueue"; laneM?: number; index?: number; s?: number; speedMs?: number }) => {
+            const lane = pitStop.lane;
+            if (placement?.kind === "redQueue") {
+              const probe = queueProbe();
+              if (!probe || !lane || !physics.restorePose) return false;
+              const m = placement.laneM ?? probe.row?.target ?? lane.limitStartM + 10;
+              if (!Number.isFinite(m) || m < 0 || m > lane.lengthM) return false;
+              const point = lane.pointAt(m);
+              physics.restorePose({ x: point.x, z: point.z, yawRad: Math.atan2(point.tx, point.tz),
+                speedMs: 0, s: lane.trackSAt(m), pitLane: true });
+              return true;
+            }
+            if (!livePitProbe() || !lane || !placement || !physics.restorePose) return false;
+            const speedMs = placement.speedMs ?? 0;
+            if (!Number.isFinite(speedMs) || speedMs < 0 || speedMs > 35) return false;
+            if (placement.kind === "track") {
+              const s = placement.s ?? 0;
+              if (!Number.isFinite(s) || s < 0 || s >= track.totalLengthM) return false;
+              physics.teleportToDistance(s, speedMs);
+              return true;
+            }
+            if (placement.kind !== "lane" && placement.kind !== "box") return false;
+            const box = placement.kind === "box" && Number.isInteger(placement.index) ? lane.boxes[placement.index!] : null;
+            if (placement.kind === "box" && !box) return false;
+            const m = box?.laneM ?? placement.laneM ?? NaN;
+            if (!Number.isFinite(m) || m < 0 || m > lane.lengthM) return false;
+            const point = lane.pointAt(m);
+            physics.restorePose({ x: box?.x ?? point.x, z: box?.z ?? point.z, yawRad: Math.atan2(point.tx, point.tz),
+              speedMs, s: lane.trackSAt(m), pitLane: true });
+            return true;
+          },
+          __labPitPlan: (compound: Parameters<typeof pitStop.setStrategy>[0]["nextCompound"]) => {
+            if (!livePitProbe() || !compound || !carTyreCompounds(vehicleNow).includes(compound)) return false;
+            this.setPitStrategy({ nextCompound: compound, boxRequested: true });
+            return true;
+          },
+          __labRedDamage: () => {
+            const damage = queueProbe()?.damage;
+            if (!damage) return false;
+            damage.registerImpact({ localX: 0, localZ: 2, speedMs: 11, source: "car" });
+            return !damage.pristine;
+          },
+          __labPitState: () => ({ enabled: pitStop.enabled, pit: physics.telemetry.pit ?? null,
+            lane: physics.telemetry.pitLane ?? null, compound: physics.tireCompound, wear: [...physics.telemetry.tireWearPct],
+            damage: queueProbe()?.damage?.overall ?? mpRaceOf(raceNow())?.damage?.overall ?? 0,
+            speedMs: physics.vxMs, limiterMs: physics.speedLimiterMs ?? null, controlsLocked: pitStop.controlsLocked,
+            limitStartM: pitStop.lane?.limitStartM, limitEndM: pitStop.lane?.limitEndM, limitKmh: pitStop.lane?.limitKmh,
+            leaveM: pitStop.lane?.leaveM, rejoinM: pitStop.lane?.rejoinM, lengthM: pitStop.lane?.lengthM }),
+        });
+      }

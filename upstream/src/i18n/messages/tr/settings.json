@@ -1,0 +1,903 @@
+{
+  "screen": {
+    "title": "Ayarlar",
+    "dialogLabel": "Ayarlar",
+    "detailLabel": "Kaç ayar gösterileceği",
+    "simple": "Basit",
+    "advanced": "Gelişmiş",
+    "close": "Kapat",
+    "categoriesLabel": "Ayar kategorileri",
+    "sectionsLabel": "{category} bölümleri",
+    "paneLabel": "{category}: {tab}",
+    "noAdvancedHere": "Bu sayfada gelişmiş ayar yok",
+    "moreInAdvanced": "Daha fazla ayar Gelişmiş görünümde",
+    "steeringInAdvanced": "Direksiyon yardımı Gelişmiş görünümde",
+    "categories": {
+      "driving": "Sürüş",
+      "controls": "Kontroller",
+      "ffb": "Force feedback",
+      "display": "Görüntü",
+      "audio": "Ses",
+      "profile": "Profil ve veriler"
+    },
+    "tabs": {
+      "driving": {
+        "assists": "Destekler",
+        "steering": "Direksiyon yardımı"
+      },
+      "controls": {
+        "device": "Aygıt",
+        "keyboard": "Klavye",
+        "controller": "Kontrolcü",
+        "wheel": "Direksiyon",
+        "touch": "Dokunmatik"
+      },
+      "ffb": {
+        "main": "Force feedback"
+      },
+      "display": {
+        "graphics": "Grafikler",
+        "hud": "HUD",
+        "camera": "Kamera",
+        "interface": "Arayüz",
+        "screens": "Ekranlar"
+      },
+      "audio": {
+        "main": "Ses"
+      },
+      "profile": {
+        "driver": "Pilot",
+        "account": "Hesap",
+        "data": "Veriler"
+      }
+    },
+    "prompts": {
+      "move": "Gezin",
+      "change": "Değiştir",
+      "tabs": "Sekmeler",
+      "resetRow": "Satırı sıfırla",
+      "showAdvanced": "Gelişmişi göster",
+      "showSimple": "Basiti göster",
+      "back": "Geri"
+    }
+  },
+  "field": {
+    "resetRow": "{setting} ayarını varsayılana sıfırla",
+    "reset": "Sıfırla",
+    "resetTitle": "Sıfırlansın mı: {card}?",
+    "resetConfirm": "Sıfırla",
+    "resetBody": "Varsayılana sıfırlanacak: {what}.",
+    "resetBodyDefault": "Bu ayarları varsayılana sıfırlar.",
+    "showAdvanced": "Gelişmişi göster"
+  },
+  "values": {
+    "off": "Kapalı",
+    "linear": "Doğrusal",
+    "progressive": "Kademeli {value}",
+    "aggressive": "Agresif {value}",
+    "raw": "Ham",
+    "fullLock": "{value}, tam kilit"
+  },
+  "off": {
+    "triggerPedals": "Tetik pedalları gerekir",
+    "touchScreen": "Dokunmatik ekran gerekir"
+  },
+  "rows": {
+    "assistLevel": {
+      "label": "Destek seviyesi",
+      "options": {
+        "beginner": "Başlangıç",
+        "intermediate": "Orta",
+        "sim": "Sim"
+      },
+      "details": {
+        "beginner": "Tam TC ve ABS, yarış çizgisi, direksiyon desteği",
+        "intermediate": "TC ve ABS, yarış çizgisi",
+        "sim": "TC yok, ABS yok, yarış çizgisi yok"
+      }
+    },
+    "assistPreset": {
+      "label": "Çekiş kontrolü ve ABS",
+      "options": {
+        "pro": "Kapalı",
+        "semi_pro": "TC + ABS",
+        "assisted": "Tam"
+      }
+    },
+    "racingLine": {
+      "label": "Yarış çizgisi",
+      "hint": "Tuş {key}"
+    },
+    "autoGearbox": {
+      "label": "Otomatik vites",
+      "hint": "Manuel tuşlar: {up} / {down}"
+    },
+    "autoOvertake": {
+      "label": "Otomatik geçiş",
+      "hint": "F1 2026: kazanılan Geçiş'i düzlüklerde kullanır, {key} tuşuna basmaktan daha az güçle"
+    },
+    "autoClutch": {
+      "label": "Otomatik debriyaj",
+      "hint": "Stop etmeyi önler; manuel debriyajlı kalkış için kapat",
+      "off": {
+        "gearbox": "Manuel vites gerekir",
+        "wheel": "Kontroller > Direksiyon altından debriyaj ata",
+        "controller": "Kontroller > Kontrolcü altından debriyaj ata",
+        "touch": "Dokunmatik kontrollerle kullanılamaz",
+        "keyboard": "Kontroller > Klavye altından Debriyaj ata"
+      },
+      "overridden": {
+        "gearbox": "Geçici olarak devre dışı (manuel vites gerekir); varsayılana dönmek için aç",
+        "wheel": "Geçici olarak devre dışı (kontroller > direksiyon altından debriyaj ata); varsayılana dönmek için aç",
+        "controller": "Geçici olarak devre dışı (kontroller > kontrolcü altından debriyaj ata); varsayılana dönmek için aç",
+        "touch": "Geçici olarak devre dışı (dokunmatik kontrollerle kullanılamaz); varsayılana dönmek için aç",
+        "keyboard": "Geçici olarak devre dışı (kontroller > klavye altından debriyaj ata); varsayılana dönmek için aç"
+      }
+    },
+    "gamepadAssist": {
+      "label": "Kontrolcü direksiyon desteği",
+      "hint": "Direksiyon açısını ön lastik tutuşuna göre sınırlar, kaymaları yakalar"
+    },
+    "exitAssist": {
+      "label": "Gaz yardımı",
+      "hint": "Arka kaymada gazı otomatik ayarlar (klavye, TC kapalı)"
+    },
+    "brakeAssist": {
+      "label": "Fren yardımı",
+      "hint": "Kilitlenmede freni otomatik ayarlar (klavye, ABS kapalı)"
+    },
+    "realism": {
+      "label": "Simülasyon gerçekçiliği"
+    },
+    "launch": {
+      "label": "Kalkış yöntemi"
+    },
+    "ghost": {
+      "label": "En iyi tur hayaleti"
+    },
+    "steeringPreset": {
+      "label": "Hazır ayar",
+      "custom": "Özel",
+      "options": {
+        "custom": "Özel"
+      }
+    },
+    "pedalAssistStrength": {
+      "label": "Pedal yardımı gücü",
+      "hint": "Gaz ve Fren yardımının tuş değerini ne kadar erken ve ne ölçüde azaltacağı"
+    },
+    "mouseSteer": {
+      "label": "Fare ile direksiyon",
+      "hint": "Tuş {key}"
+    },
+    "throttleRiseS": {
+      "label": "Gaz yükselme süresi"
+    },
+    "brakeRiseS": {
+      "label": "Fren yükselme süresi"
+    },
+    "steerRiseS": {
+      "label": "Direksiyon yumuşatma",
+      "hint": "Düşük değer daha keskin"
+    },
+    "steerReturnS": {
+      "label": "Direksiyon geri dönüşü"
+    },
+    "halfThrottle": {
+      "label": "Yarım gaz"
+    },
+    "halfBrake": {
+      "label": "Yarım fren"
+    },
+    "rumble": {
+      "label": "Titreşim"
+    },
+    "steeringRate": {
+      "label": "Direksiyon hızı"
+    },
+    "deadzone": {
+      "label": "İç ölü bölge"
+    },
+    "outerDeadzone": {
+      "label": "Dış ölü bölge"
+    },
+    "linearity": {
+      "label": "Analog doğrusallığı",
+      "hint": "1’in üstü merkezi yumuşatır"
+    },
+    "throttleGamma": {
+      "label": "Gaz eğrisi",
+      "hint": "1’in üstü düşük gazı yumuşatır"
+    },
+    "brakeGamma": {
+      "label": "Fren eğrisi",
+      "hint": "1’in üstü hafif freni yumuşatır"
+    },
+    "stickPedalDeadzone": {
+      "label": "Pedal analoğu ölü bölgesi",
+      "off": "Analog pedallar gerekir"
+    },
+    "triggerRumble": {
+      "label": "Tetik titreşimi",
+      "hint": "Tetiklerde kayma, ABS ve patinaj geri bildirimi"
+    },
+    "triggerSlipAlwaysOn": {
+      "label": "ABS/TC açıkken tetik kayma uyarısı",
+      "off": "Tetik titreşimi gerekir"
+    },
+    "steerDeadzone": {
+      "label": "Merkez ölü bölgesi"
+    },
+    "steerSmoothingS": {
+      "label": "Girdi filtresi"
+    },
+    "wheelBrakeGamma": {
+      "label": "Fren eğrisi",
+      "hint": "Load cell için 1.0 · potansiyometre için 1.3–1.6"
+    },
+    "touchMode": {
+      "label": "Dokunmatik kontroller",
+      "options": {
+        "auto": "Otomatik",
+        "on": "Açık",
+        "off": "Kapalı"
+      }
+    },
+    "touchLayout": {
+      "label": "Dokunmatik tarzı",
+      "hint": "Analog sürükleme çubukları veya dijital tuşlar",
+      "off": "Dokunmatik kontroller kapalı",
+      "options": {
+        "sliders": "Kaydırıcılar",
+        "buttons": "Tuşlar"
+      }
+    },
+    "tiltSteer": {
+      "label": "Eğimle direksiyon"
+    },
+    "tiltRangeDeg": {
+      "label": "Eğim aralığı",
+      "off": "Eğimle direksiyon gerekir"
+    },
+    "ffbEnabled": {
+      "label": "Force feedback"
+    },
+    "ffbGain": {
+      "label": "Güç",
+      "hintPerCar": "Aşağıdaki araca özel güç ({gain}) bunu geçersiz kılar"
+    },
+    "ffbDamping": {
+      "label": "Sönümleme"
+    },
+    "ffbKerb": {
+      "label": "Kerb titreşimi"
+    },
+    "ffbAbs": {
+      "label": "ABS titreşimi"
+    },
+    "ffbSlip": {
+      "label": "Kayma titreşimi",
+      "hint": "Yalnızca WebHID"
+    },
+    "ffbShift": {
+      "label": "Vites uyarısı",
+      "hint": "Yalnızca WebHID"
+    },
+    "ffbCurve": {
+      "label": "Kuvvet eğrisi",
+      "hint": "Negatif düşük kuvvetleri yükseltir · pozitif tepe payı ayırır"
+    },
+    "ffbMinForce": {
+      "label": "Minimum kuvvet",
+      "hint": "Merkezdeki ölü bölgeyi giderir",
+      "hintPerCar": "Araca özel minimum kuvvet bunu geçersiz kılar"
+    },
+    "ffbFilterS": {
+      "label": "Yumuşatma"
+    },
+    "ffbDownforceComp": {
+      "label": "Yere basma telafisi",
+      "hint": "Yüksek hızda aero kırpılmasını azaltır"
+    },
+    "ffbFriction": {
+      "label": "Sürtünme",
+      "hint": "Direksiyonun donanım efekti"
+    },
+    "ffbInertia": {
+      "label": "Eylemsizlik",
+      "hint": "Direksiyonun donanım efekti"
+    },
+    "ffbCollisionGuard": {
+      "label": "Çarpışma koruması",
+      "hint": "Ani darbe kuvveti sıçramalarını sınırlar"
+    },
+    "revLeds": {
+      "label": "Devir ışıkları"
+    },
+    "quality": {
+      "label": "Kalite",
+      "options": {
+        "low": "Düşük",
+        "medium": "Orta",
+        "high": "Yüksek"
+      },
+      "details": {
+        "low": "Gölge ve parlama yok, düşük çözünürlük",
+        "medium": "Gölgeler açık, parlama yok",
+        "mediumTouch": "Gölgeler açık, parlama ve MSAA yok",
+        "high": "Tam efektler",
+        "highTouch": "MSAA hariç tam efektler"
+      }
+    },
+    "sharpLow": {
+      "label": "Keskin Düşük",
+      "hint": "Düşük ayarı Orta çözünürlükte çizer",
+      "hintAuto": "Düşük ayarı Orta çözünürlükte çizer; otomatik kalite kapatabilir",
+      "off": "Kalite ayarı Düşük olmalı"
+    },
+    "renderScale": {
+      "label": "Render çözünürlüğü"
+    },
+    "sharpen": {
+      "label": "Keskinleştir",
+      "hint": "Ölçekleme sonrası kenarları ve asfaltı netleştirir"
+    },
+    "fpsCap": {
+      "label": "Kare hızı",
+      "hint": "30 fps mobilde ısınmayı azaltır",
+      "options": {
+        "full": "Tam",
+        "fps30": "30 fps"
+      }
+    },
+    "autoQuality": {
+      "label": "Otomatik kalite",
+      "hint": "Sürekli kare düşüşlerinde kademeli azaltır",
+      "hintLowered": "Düşürüldü: {what}"
+    },
+    "autoQualityMinScale": {
+      "label": "En düşük çözünürlük",
+      "hint": "Otomatik kalite, Render çözünürlüğünü bunun altına indirmez",
+      "hintLow": "Çözünürlük sabit kalır; Düşük ayarda kapatılacak efekt yok",
+      "hintEffects": "Çözünürlük sabit kalır; yalnızca efektler düşürülür",
+      "off": "Otomatik kalite açık olmalı"
+    },
+    "driverBody": {
+      "label": "Pilot gövdesi"
+    },
+    "hudScale": {
+      "label": "Boyut"
+    },
+    "deltaBar": {
+      "label": "Delta çubuğu"
+    },
+    "lapSummary": {
+      "label": "Tur özeti"
+    },
+    "virtualMirror": {
+      "label": "Ayna",
+      "options": {
+        "auto": "Otomatik",
+        "always": "Her zaman",
+        "off": "Kapalı"
+      }
+    },
+    "radar": {
+      "label": "Yakınlık radarı"
+    },
+    "showPlayerNames": {
+      "label": "Oyuncu isimlikleri"
+    },
+    "preRaceShow": {
+      "label": "Kariyer yarış öncesi yayını",
+      "hint": "Her kariyer ayağından önce müzik eşliğinde pist, hava durumu, lastikler ve grid. Space atlar, Enter başlatır."
+    },
+    "fullPodium": {
+      "label": "Tam ekran podyum",
+      "hint": "Yapay zeka yarışından sonra, sonuçlardan önce: podyumdaki ilk üç, ilk on ve en hızlı tur. Herhangi bir tuş kapatır."
+    },
+    "raceEventCards": {
+      "label": "Yarış olayı kartları",
+      "hint": "Yapay zeka yarışlarında: bir araç kazandığında, liderliği aldığında, en hızlı turu attığında, pite girdiğinde ya da yarış dışı kaldığında pilot kartı ve yakın bir mücadele için tahminli bir şerit."
+    },
+    "boardWidget": {
+      "label": "Tur tablosu",
+      "options": {
+        "lapEnd": "Tur sonunda",
+        "open": "Açık",
+        "closed": "Kapalı"
+      }
+    },
+    "engineeringTelemetry": {
+      "label": "Süspansiyon ve aero telemetrisi",
+      "hint": "Canlı tekerlek tutuşu, takoz mesafesi, sürüş yüksekliği, aero dengesi ve diferansiyel kilidi"
+    },
+    "inputTrace": {
+      "label": "Girdi grafiği"
+    },
+    "towerGaps": {
+      "label": "Zamanlama kulesi farkları",
+      "options": {
+        "interval": "Öndekine",
+        "leader": "Lidere"
+      }
+    },
+    "mapMode": {
+      "label": "Harita modu",
+      "options": {
+        "full": "Tam tur",
+        "local": "Yakınlaştırılmış"
+      }
+    },
+    "splitGaps": {
+      "label": "Ara farklar"
+    },
+    "mfdAutoCollapse": {
+      "label": "MFD otomatik daralması"
+    },
+    "camera": {
+      "label": "Varsayılan görünüm",
+      "hint": "Tuş {key}"
+    },
+    "cockpitFovDeg": {
+      "label": "Görüş açısı",
+      "hintCarOwn": "Her aracın kendi varsayılanı kullanılıyor",
+      "hintCarDefault": "Araç varsayılanı: {degrees}°",
+      "valueCar": "{value}° (araç)",
+      "offTrueFov": "Ekranlar’daki Gerçek görüş açısı belirler"
+    },
+    "headMovement": {
+      "label": "Baş hareketi",
+      "options": {
+        "natural": "Doğal",
+        "static": "Sabit"
+      }
+    },
+    "language": {
+      "label": "Dil",
+      "options": {
+        "auto": "Otomatik"
+      },
+      "details": {
+        "auto": "Tarayıcının dili"
+      }
+    },
+    "speedUnit": {
+      "label": "Hız"
+    },
+    "temperatureUnit": {
+      "label": "Sıcaklık"
+    },
+    "pressureUnit": {
+      "label": "Lastik basıncı"
+    },
+    "uiScale": {
+      "label": "Arayüz boyutu"
+    },
+    "palette": {
+      "label": "Renk körlüğü paleti",
+      "options": {
+        "standard": "Standart",
+        "protan": "Kırmızı zayıflığı",
+        "deutan": "Yeşil zayıflığı",
+        "tritan": "Mavi zayıflığı"
+      },
+      "details": {
+        "protan": "Protanopi ve protanomali",
+        "deutan": "Deuteranopi ve deuteranomali",
+        "tritan": "Tritanopi ve tritanomali"
+      }
+    },
+    "volume": {
+      "label": "Ana ses"
+    },
+    "kerbs": {
+      "label": "Kerbler"
+    },
+    "muted": {
+      "label": "Sesi kapat",
+      "hint": "Tuş {key}"
+    },
+    "drsBeep": {
+      "label": "DRS uyarı sesleri"
+    },
+    "shiftBeep": {
+      "label": "Vites uyarı sesi"
+    },
+    "spotter": {
+      "label": "Gözcü",
+      "hint": "Yanındaki araçları sesli olarak bildirir (İngilizce): car left, car right, three wide, clear",
+      "off": "Gözcü kapalı"
+    },
+    "spotterVolume": {
+      "label": "Gözcü ses düzeyi"
+    },
+    "spotterVoice": {
+      "label": "Gözcü sesi"
+    },
+    "spotterRadio": {
+      "label": "Telsiz sesi",
+      "hint": "Gözcü, her bildirimden önce tıklama sesiyle takım telsizi gibi duyulur"
+    },
+    "musicOn": {
+      "label": "Müzik"
+    },
+    "menuMusic": {
+      "label": "Menü müziği"
+    },
+    "raceMusicOn": {
+      "label": "Sürüş sırasında müzik"
+    },
+    "raceMusic": {
+      "label": "Yarış müziği",
+      "hint": "Parçayı atla: {key}",
+      "off": "Sürüş sırasında müzik kapalı"
+    },
+    "replayMusic": {
+      "label": "Sonuç ve tekrar müziği"
+    },
+    "autoUpload": {
+      "label": "En iyi turları otomatik yükle"
+    },
+    "telemetryOut": {
+      "label": "UDP telemetri",
+      "hint": "Yerel bridge’e canlı telemetri gönderir (gösterge ekranları, bass shaker’lar)"
+    },
+    "practiceDamage": {
+      "label": "Antrenman hasarı",
+      "hints": {
+        "off": "Antrenmanda ve zamana karşı modunda hasar yok",
+        "reduced": "Hasar yarıya iner; araç pert olursa onarılıp uçan tur yeniden başlar",
+        "full": "Yarış hasarı; araç pert olursa onarılıp uçan tur yeniden başlar"
+      }
+    },
+    "screensMode": {
+      "label": "Ekranlar",
+      "hint": "Yan yana üç ekranın her biri kendi görünümünü gösterir; menüler ve HUD ortadakinde olur. Oyunu NVIDIA Surround veya AMD Eyefinity ile üç ekrana yay.",
+      "options": {
+        "single": "Tek",
+        "triple": "Üç"
+      }
+    },
+    "screenSize": {
+      "label": "Ekran boyutu",
+      "hint": "Tek ekran görüntüsünün satışta belirtilen köşegeni",
+      "value": "{value} inç"
+    },
+    "screenDistance": {
+      "label": "Ekrana uzaklık",
+      "hint": "Gözlerinden orta ekrana düz olarak ölçülen mesafe"
+    },
+    "screenBezel": {
+      "label": "Çerçeve",
+      "hint": "Bir ekranın görüntüsünün yanındaki çerçevesi. Surround veya Eyefinity çerçeveleri zaten düzeltiyorsa 0, çerçeveleri gizleyen şeritler için 0’ın altı"
+    },
+    "sideAngle": {
+      "label": "Yan ekran açısı",
+      "hint": "Yan ekranların orta ekrandan içe dönme açısı. {degrees}° değerinde ortaları gözlerine bakar",
+      "valueFacing": "{value}° (sana dönük)"
+    },
+    "eyeHeight": {
+      "label": "Göz yüksekliği",
+      "hint": "Gözlerinin ekranların ortasına göre yukarısı (+) veya aşağısı (−)"
+    },
+    "trueFov": {
+      "label": "Gerçek görüş açısı",
+      "hint": "Pilot görünümleri, oturduğun yerden ekranlarının çerçevelediği alanı birebir gösterir. Kapalı: Kamera altındaki Görüş açısı"
+    },
+    "sideScale": {
+      "label": "Yan ekran çözünürlüğü",
+      "hint": "Saniyede daha fazla kare için, gözlerinin daha az ayrıntı seçtiği yan ekranlarda daha düşük detay"
+    },
+    "screens": {
+      "tripleOnly": "Yalnızca üç ekranla"
+    }
+  },
+  "driving": {
+    "drivingAids": "Sürüş destekleri",
+    "pedalHelp": "Pedal yardımı",
+    "onTrack": "Pistte",
+    "keyboardSteering": "Klavye direksiyonu",
+    "controllerSteering": "Kontrolcü direksiyonu"
+  },
+  "controls": {
+    "activeDevice": "Etkin aygıt",
+    "quickSetup": "Hızlı kurulum",
+    "runSetupWizard": "Kurulum sihirbazını çalıştır",
+    "runSetup": "Kurulumu başlat",
+    "touch": "Dokunmatik"
+  },
+  "display": {
+    "layout": {
+      "title": "Düzen",
+      "resetWhat": "HUD düzeni"
+    },
+    "placement": {
+      "title": "Boyut ve konum",
+      "resetWhat": "HUD boyutu ve bu düzendeki panellerin konumları",
+      "edit": "Panel konumları",
+      "editHint": "Bu düzenin panellerini canlı HUD üzerinde taşı ve boyutlandır.",
+      "editButton": "Düzeni değiştir"
+    },
+    "graphics": {
+      "title": "Grafikler",
+      "vr": "VR",
+      "vrOff": "WebXR destekli VR başlığı gerekir",
+      "experimental": "Deneysel",
+      "inVr": "VR’da",
+      "enterVr": "VR’a gir"
+    },
+    "hud": {
+      "title": "HUD’da neler görünsün"
+    },
+    "camera": {
+      "title": "Kamera",
+      "freeCamera": "Serbest kamera",
+      "freeCameraHint": "Sürükle: bak · WASD: uç · Q/E: yükseklik · Tekerlek: hız · R: sıfırla",
+      "freeCameraUnbound": "Atanmamış",
+      "tvCamera": "Pist Kenarı TV",
+      "tvCameraUnbound": "Atanmamış",
+      "adjustSeat": "Koltuğu ayarla",
+      "adjustSeatHint": "Pistteyken {key} veya {button} tuşunu basılı tut",
+      "adjustSeatOff": "Sürerken kullanılabilir ({key} veya {button} tuşunu basılı tut)",
+      "adjust": "Ayarla",
+      "resetSeats": "Koltuk konumlarını sıfırla",
+      "resetSeatsOff": "Zaten varsayılanda",
+      "resetSeatsButton": "Sıfırla",
+      "resetSeatsTitle": "Koltuk konumları sıfırlansın mı?",
+      "resetSeatsConfirm": "Tümünü sıfırla",
+      "resetSeatsBody": "Tüm araçlar için kokpit ve gösterge koltuk konumlarını sıfırlar."
+    },
+    "interface": {
+      "language": "Dil",
+      "units": "Birimler",
+      "sizeColour": "Boyut ve renk"
+    },
+    "screens": {
+      "title": "Ekranlar",
+      "viewTitle": "Görünüm",
+      "diagramTitle": "Üstten görünüm",
+      "diagramLabel": "Her birinin ne gösterdiğiyle birlikte ekranlarının üstten görünümü",
+      "picture": "Tek ekran: {width} × {height} cm",
+      "trueFov": "Gerçek görüş açısı: {degrees}°",
+      "total": "Üç ekran toplamı: {degrees}°",
+      "useFov": "{degrees}° kullan",
+      "useFovHint": "Görüş açısı ayarını oturduğun yerden ekranının çerçevelediği alana ayarlar",
+      "fovNow": "Mevcut görüş açısı: {degrees}°",
+      "notWide": "Bu pencere üç ekran genişliğinde değil. Her ekrana kendi görünümünü vermek için oyunu üçüne birden yay (NVIDIA Surround veya AMD Eyefinity, ardından tam ekran).",
+      "looksTriple": "Bu pencere yan yana üç ekran gibi görünüyor. Her ekrana kendi görünümünü vermek için Üç’ü seç."
+    }
+  },
+  "audio": {
+    "sound": "Ses",
+    "music": "Müzik",
+    "menuTracks": "Menü parçaları",
+    "raceTracks": "Yarış parçaları",
+    "resultsTracks": "Sonuç ve tekrar parçaları",
+    "cockpitCues": "Kokpit uyarıları"
+  },
+  "profile": {
+    "driver": {
+      "title": "Pilot",
+      "name": "Ad",
+      "code": "Kod",
+      "colour": "Renk",
+      "colourGroup": "Renk",
+      "otherColour": "Başka renk",
+      "colours": {
+        "red": "Kırmızı",
+        "teal": "Petrol yeşili",
+        "orange": "Turuncu",
+        "blue": "Mavi",
+        "racingGreen": "Yarış yeşili",
+        "navy": "Lacivert",
+        "silver": "Gümüş",
+        "lime": "Fıstık yeşili"
+      }
+    },
+    "stats": {
+      "title": "İstatistikler",
+      "note": "Tüm sürüşlerinin toplamı. Bunları yalnızca sen görürsün.",
+      "timeDriven": "Sürüş süresi",
+      "distance": "Mesafe",
+      "races": "Yarış",
+      "wins": "Galibiyet",
+      "podiums": "Podyum",
+      "fastestLaps": "En hızlı tur",
+      "averageFinish": "Ortalama bitiş",
+      "retirements": "Yarış dışı kalma",
+      "mostDrivenCar": "En çok sürülen araç",
+      "mostDrivenCircuit": "En çok sürülen pist",
+      "none": "Henüz yok",
+      "hoursMinutes": "{hours} sa {minutes} dk",
+      "minutes": "{minutes} dk",
+      "km": "{km} km"
+    },
+    "data": {
+      "driverKey": "Pilot anahtarı",
+      "identityKey": "Kimlik anahtarı",
+      "identityKeyHint": "Çevrimiçi turları imzalar. Başka tarayıcıda kullanmak için yedekle",
+      "save": "Kaydet",
+      "load": "Yükle",
+      "telemetry": "Telemetri",
+      "udpPort": "UDP portu",
+      "udpPortField": "UDP portu",
+      "portConflict": "{port} portu {app} ile çakışıyor (varsayılan {defaultPort})",
+      "portOff": "UDP telemetri gerekir",
+      "reset": "Sıfırla",
+      "resetAll": "Tüm ayarları sıfırla",
+      "resetAllHint": "Kontroller, destekler, görüntü ve ses varsayılana döner",
+      "resetAllButton": "Sıfırla",
+      "resetAllTitle": "Tüm ayarlar sıfırlansın mı?",
+      "resetAllConfirm": "Tümünü sıfırla",
+      "resetAllBody": "Tüm ayarlar, tuş atamaları ve kalibrasyon varsayılana döner. Profil, araç ayarları ve tur zamanları korunur.",
+      "clear": "Kayıtlı verileri temizle",
+      "clearHint": "Yerel ayarları, pilot anahtarını, turları, hayaletleri ve araç ayarlarını siler",
+      "clearButton": "Temizle",
+      "clearTitle": "Kayıtlı veriler temizlensin mi?",
+      "clearConfirm": "Her şeyi temizle",
+      "clearBody": "Bu tarayıcıdaki tüm ayarları, pilot anahtarını, turları, hayaletleri ve araç ayarlarını kalıcı olarak siler ve sayfayı yeniler. Giriş yapılmış bir cihazın önce hesabından çıkış yapılır; hesap ve bulut kaydı kalır."
+    }
+  },
+  "hudPicker": {
+    "label": "HUD düzeni",
+    "thirdParty": "Üçüncü taraf",
+    "thirdPartyNote": "Diğer açık kaynaklı HUD projelerinden yeniden oluşturuldu; yapımcıları belirtilmiştir.",
+    "touchNote": "Telefonlar her zaman Dokunmatik HUD kullanır.",
+    "description": "{detail}. Yapımcı: {author}",
+    "descriptionSite": "{detail}. Yapımcı: {author} · {site}",
+    "sourceLink": "{layout} kaynağı, yapımcı: {author} (yeni sekmede açılır)",
+    "siteLink": "{site}, {author} sitesi (yeni sekmede açılır)"
+  },
+  "account": {
+    "checking": "Hesabın kontrol ediliyor",
+    "unavailable": "Hesaplar şu anda kullanılamıyor. Daha sonra tekrar dene.",
+    "deleted": "Hesap silindi.",
+    "deletedLaps": "Hesap ve turları silindi.",
+    "page": {
+      "intro": "Hesap isteğe bağlıdır. Hesap, pilot adlarını ve kaydını her cihazda tutar ve e-posta toplanmaz. Hesabında neler olduğunu görmek ya da hesabı silmek için buradan giriş yap.",
+      "privacy": "Hesabın neleri sakladığı <link>gizlilik sayfasında</link>."
+    },
+    "signedOut": {
+      "titlePage": "Giriş yap",
+      "title": "Hesap",
+      "description": "Pilot adlarını ve kaydını her cihazda tutmak için giriş yap. E-posta toplanmaz.",
+      "codeLabel": "Başka bir cihazdan kod kullan",
+      "codeHint": "Giriş yapılmış bir cihazda Kod göster’i seç, sonra burada yaz",
+      "enterCode": "Kod gir",
+      "signInWith": "Giriş yöntemi",
+      "oauthHint": "Kendi giriş sayfasını açar, sonra buraya döner",
+      "passkeyHint": "Bu cihazdaki, bir telefondaki ya da bir güvenlik anahtarındaki geçiş anahtarı",
+      "passkey": "Geçiş anahtarı",
+      "createLabel": "Geçiş anahtarıyla hesap oluştur",
+      "createHint": "Başka bir giriş yöntemi gerekmez",
+      "create": "Oluştur",
+      "needsBrowserCode": "{providers} girişi için tarayıcı gerekir. librecorsa.org/account adresinde giriş yap, Kod göster’i seç ve kodu buraya yaz.",
+      "needsBrowser": "{providers} girişi için tarayıcı gerekir."
+    },
+    "signedIn": {
+      "yourAccount": "Hesabın",
+      "signedInWith": "Giriş yöntemi: {ways}",
+      "combineLabel": "Birleştirilecek kayıtlar",
+      "combineHint": "Bu cihazda da hesapta da kayıt var",
+      "choose": "Seç",
+      "save": "Kayıt",
+      "syncing": "Şimdi senkronize ediliyor",
+      "synced": "Senkronize edildi: {ago}",
+      "cloudWritten": "Bulut kaydı yazıldı: {ago}",
+      "notSynced": "Henüz senkronize edilmedi",
+      "syncNow": "Şimdi senkronize et",
+      "signOut": "Çıkış yap",
+      "signOutHint": "Bu cihaz kaydını korur. Giriş yapınca turlarını yine pilot adlarınla gönderir",
+      "lastWay": "Son giriş yöntemi kaldırılamaz. Bunun yerine hesabı sil."
+    },
+    "names": {
+      "title": "Pilot adları",
+      "description": "Bu hesaptaki her cihaz bu adlarla tur gönderebilir. Hesap var olduğu sürece adlar senin kalır.",
+      "lastLap": "Son tur: {ago}",
+      "noLaps": "Henüz tur yok",
+      "none": "Henüz pilot adı yok. İlk turunu hangi adla gönderirsen o ad hesaba katılır.",
+      "elsewhere": "{count, plural, one {{names} başka bir hesapta.} other {{names} başka bir hesapta.}} İkisini birleştirmek için aşağıdan o hesabın giriş yöntemini ekle."
+    },
+    "ways": {
+      "title": "Giriş yöntemleri",
+      "description": "Her birinde yalnızca hesabın kimliği tutulur: e-posta, kullanıcı adı ya da fotoğraf tutulmaz.",
+      "added": "Eklendi: {date}",
+      "addedUsed": "Eklendi: {date}, kullanıldı: {ago}",
+      "notAdded": "Eklenmedi",
+      "remove": "Kaldır",
+      "add": "Ekle",
+      "passkeyName": "Geçiş anahtarı, eklendi: {date}",
+      "used": "Kullanıldı: {ago}",
+      "addPasskey": "Geçiş anahtarı ekle",
+      "addPasskeyHint": "Bu cihazın ekran kilidiyle, bir telefonla ya da bir güvenlik anahtarıyla giriş yapar",
+      "combinePasskey": "Geçiş anahtarı olan bir hesapla birleştir",
+      "combinePasskeyHint": "Adları, cihazları ve kaydı bu hesaba katılır",
+      "usePasskey": "Anahtarı kullan",
+      "desktopOthers": "Diğer giriş yöntemleri bir tarayıcıda librecorsa.org/account adresinden eklenebilir."
+    },
+    "devices": {
+      "title": "Cihazlar",
+      "description": "Bu hesapta giriş yapılmış tarayıcılar ve uygulamalar.",
+      "thisBrowser": "Bu tarayıcı",
+      "notJoined": "Henüz katılmamış bir cihaz",
+      "thisDevice": "Bu cihaz",
+      "seen": "Giriş: {date}, son görülme: {ago}",
+      "signOut": "Çıkış yap"
+    },
+    "keys": {
+      "title": "Pilot anahtarları",
+      "description": "Her cihaz turlarını kendi pilot anahtarıyla imzalar. Buradaki her anahtar hesabın adlarıyla tur gönderebilir.",
+      "fallback": "Pilot anahtarı {id}",
+      "added": "Eklendi: {date}",
+      "addedLap": "Eklendi: {date}, son tur: {ago}",
+      "none": "Henüz pilot anahtarı yok. Cihaz hesaba katılınca anahtarını ekler."
+    },
+    "remove": {
+      "identityTitle": "{provider} girişi kaldırılsın mı?",
+      "identityBody": "{provider} artık bu hesaba giriş yapmaz. Daha sonra tekrar ekleyebilirsin.",
+      "passkeyTitle": "Bu geçiş anahtarı kaldırılsın mı?",
+      "passkeyBody": "Artık bu hesaba giriş yapmaz. Onu tutan cihazdan ya da parola yöneticisinden de silebilirsin.",
+      "keyTitle": "Bu pilot anahtarı kaldırılsın mı?",
+      "keyBody": "{label} cihazındaki turlar artık hesabın adlarıyla gönderilmez. Tablolardaki turları kalır.",
+      "confirm": "Kaldır"
+    },
+    "delete": {
+      "title": "Hesabı sil",
+      "label": "Bu hesabı sil",
+      "hint": "Giriş yöntemlerini ve bulut kaydını siler. Turlarının kalıp kalmayacağına sen karar verirsin",
+      "button": "Sil",
+      "question": "Bu hesap silinsin mi?",
+      "confirm": "Hesabı sil",
+      "body": "Hesap, giriş yöntemleri ve bulut kaydı silinir. Bu cihazda kayıtlı olanlar kalır.",
+      "lapsGo": "Pilot adların turları, yarış sonuçları ve rozetlerle birlikte tablolardan kalkar ve herkesin alabileceği hale gelir.",
+      "lapsStay": "Pilot adların ve turların tablolarda kalır. Hesap olmadan bir ad, son turundan altı ay sonra düşer.",
+      "tick": "Turlarımı ve yarış sonuçlarımı da tablolardan kaldır"
+    },
+    "join": {
+      "notNow": "Şimdi değil",
+      "join": "Katıl",
+      "joining": "Katılınıyor… Bu cihazın kaydı hesapla senkronize ediliyor. Biraz sürebilir.",
+      "body": "Bu cihazın pilot adları ve kaydı o hesabın parçası olur. Şimdi değil’i seçersen bu cihazdan çıkış yapılır.",
+      "codeBody": "Bu cihazın pilot adları ve kaydı o hesabın parçası olur."
+    },
+    "firstSync": {
+      "title": "İki kayıt birleştirilsin mi?",
+      "combine": "Birleştir",
+      "useCloud": "Bulut kaydını kullan",
+      "keepLocal": "Bu cihazın kaydını koru",
+      "notNow": "Şimdi değil",
+      "intro": "Bu cihazda da hesapta da kayıt var.",
+      "thisDevice": "Bu cihaz",
+      "cloud": "Bulut kaydı",
+      "bestLaps": "{count, plural, one {<n>#</n> en iyi tur} other {<n>#</n> en iyi tur}}",
+      "setups": "{count, plural, one {<n>#</n> kayıtlı araç ayarı} other {<n>#</n> kayıtlı araç ayarı}}",
+      "races": "{count, plural, one {<n>#</n> yarış} other {<n>#</n> yarış}}",
+      "savedAgoOn": "{device} cihazında kaydedildi: {ago}",
+      "savedAgo": "Kaydedildi: {ago}",
+      "savedOn": "{device} cihazında kaydedildi",
+      "combineExplain": "<b>Birleştir.</b> İkisini de korur. İkisinde de aynı şey değiştiyse yeni olan kazanır.",
+      "cloudExplain": "<b>Bulut kaydını kullan.</b> Bu cihaz hesabın ayarlarını, araç ayarlarını ve yarış geçmişini alır. Kendi olanlar değiştirilir.",
+      "localExplain": "<b>Bu cihazın kaydını koru.</b> Hesap bu cihazın ayarlarını, araç ayarlarını ve yarış geçmişini alır. Diğer cihazlar bunları bir sonraki açılışta alır.",
+      "bestLapsKept": "İkisindeki en iyi turlar her zaman korunur."
+    },
+    "code": {
+      "title": "Başka bir cihazdan kod kullan",
+      "how": "Giriş yapılmış bir cihazda Ayarlar, sonra Profil ve veriler, sonra Hesap’ı aç ve Kod göster’i seç.",
+      "label": "Kod",
+      "continue": "Devam",
+      "format": "Kod 8 harf ve rakamdan oluşur, ABCD-EFGH gibi"
+    },
+    "showCode": {
+      "label": "Başka bir cihaz için kod göster",
+      "hint": "Masaüstü uygulaması gibi başka bir cihazı bu hesaba giriş yaptırır",
+      "hide": "Gizle",
+      "new": "Yeni kod",
+      "show": "Kod göster",
+      "aria": "Kod {code}",
+      "left": "{minutes, plural, =0 {Bir dakikadan az kaldı. Bir kez çalışır.} one {# dakika kaldı. Bir kez çalışır.} other {# dakika kaldı. Bir kez çalışır.}}",
+      "expired": "Bu kodun süresi doldu. Yenisi için Yeni kod’u seç.",
+      "how": "Diğer cihazda Ayarlar, sonra Profil ve veriler, sonra Hesap’ı aç. Başka bir cihazdan kod kullan’ı seç ve bu kodu yaz."
+    }
+  }
+}

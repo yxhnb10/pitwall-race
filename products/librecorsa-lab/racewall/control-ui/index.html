@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="same-origin">
+  <title>裁判台 · PITWALL</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./wall.css">
+  <link rel="stylesheet" href="./control.css">
+  <link rel="stylesheet" href="./race-timing.css">
+</head>
+<body>
+  <header class="topbar"><div class="frame topbar-inner"><div class="identity">
+    <img alt="" src="./mark.svg" width="33" height="33"><span>PITWALL <small>裁判台</small></span>
+  </div><div class="control-top-actions"><a href="/drive/">车手端</a><a href="/engineer/">工程师台</a><span id="owner-name" hidden></span><button type="button" id="sign-out" hidden>退出登录</button></div></div></header>
+  <main class="frame desk">
+    <section class="panel owner-access" id="owner-login" aria-labelledby="owner-title">
+      <p class="overline">赛事管理</p><h1 id="owner-title">裁判台登录</h1>
+      <p id="owner-info" role="status">正在核验裁判席位…</p>
+      <form action="/auth/pitwall/start" method="post" id="pass-start" hidden>
+        <button type="submit" class="primary">使用 PITWALL 通行令牌</button>
+      </form>
+    </section>
+    <div id="owner-content" hidden>
+    <h1 id="control-title">赛事配置</h1>
+    <p class="control-intro">选择赛程并分享车手链接。正赛统一发车，练习赛与排位赛在绿旗后开始计时。</p>
+    <section class="panel active-event" aria-labelledby="active-title">
+      <div><p class="overline" id="active-state">正在载入</p><h2 id="active-title">当前赛事</h2><p id="active-detail">读取配置中…</p></div>
+      <div id="active-actions" hidden>
+        <label for="event-link">车手链接</label>
+        <div class="event-actions">
+          <input id="event-link" type="url" readonly>
+          <button type="button" class="primary" id="copy-link">复制链接</button>
+          <button type="button" id="close-event">关闭赛事</button>
+        </div>
+        <p id="open-drill-line" hidden><a id="open-drill" target="_blank" rel="noopener">打开 AI 演练运行窗口 ↗</a></p>
+        <div class="control-watch" id="watch-panel" hidden>
+          <label for="watch-link">观众链接 · 只读</label>
+          <div class="event-actions">
+            <input id="watch-link" type="url" readonly>
+            <button type="button" id="copy-watch">复制观众链接</button>
+          </div>
+          <p><a id="open-watch" target="_blank" rel="noopener noreferrer">打开比赛转播 ↗</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="panel stewards" id="race-live" aria-labelledby="stewards-title" hidden>
+      <div class="stewards-head">
+        <div><p class="overline">赛事控制</p><h2 id="stewards-title">赛中指挥</h2></div>
+        <div class="stewards-status">
+          <div class="stewards-clock" id="live-clock" hidden>
+            <span id="live-clock-label">剩余</span><output id="live-time" role="timer" aria-labelledby="live-clock-label">—</output>
+          </div>
+          <p class="stewards-state" id="live-phase" data-flag="green" role="status">候场</p>
+        </div>
+      </div>
+      <p id="live-summary" class="stewards-summary">所有车手准备后统一发车。</p>
+      <div class="fia-handoff" id="live-weekend-next" hidden>
+        <p id="live-weekend-next-text"></p><button type="button" id="live-weekend-next-action" class="primary">准备下一节</button>
+      </div>
+      <p id="live-zones" class="stewards-zones" hidden></p>
+      <div class="stewards-actions" role="group" aria-label="赛程操作">
+        <button class="primary" type="button" id="live-start">同步发车</button>
+        <button class="primary" type="button" id="live-warmup-lights" hidden disabled>启动正式发车灯</button>
+        <button type="button" id="live-sc-deploy" data-flag="sc" disabled>部署安全车</button>
+        <button type="button" id="live-vsc" data-flag="vsc">部署虚拟安全车</button>
+        <button type="button" id="live-red" data-flag="red">出示红旗</button>
+        <button type="button" id="live-green" data-flag="green">恢复绿旗</button>
+        <button type="button" id="live-finish">结束并结算</button>
+        <button type="button" id="force-close-event" data-flag="red" hidden disabled>强制关闭赛事</button>
+        <button type="button" id="live-reset" hidden>重新开放候场</button>
+      </div>
+      <div class="stewards-sc" id="live-sc-panel" hidden>
+        <h3 id="live-sc-title">实体安全车（SC）</h3>
+        <p id="live-sc-status"></p>
+        <div class="stewards-actions" role="group" aria-labelledby="live-sc-title">
+          <button type="button" id="live-sc-in" data-flag="sc" aria-describedby="live-sc-status" disabled>安全车本圈进站</button>
+          <button type="button" id="live-sc-cancel-in" disabled hidden>取消进站</button>
+          <button type="button" id="live-sc-wave-by" disabled>放行夹在安全车和领跑之间的车</button>
+          <button type="button" id="live-sc-unlap" disabled hidden>允许被套圈车手解套圈</button>
+        </div>
+      </div>
+      <details id="red-lineup" class="stewards-bottom fia-details" open hidden>
+        <summary>红旗重启顺序</summary>
+        <p id="red-lineup-note" class="control-mode-info"></p>
+        <ol id="red-lineup-order" class="fia-order" aria-label="红旗正式重启顺序"></ol>
+        <button type="button" id="red-lineup-confirm">确认重启顺序</button>
+      </details>
+      <form id="live-restart-form" class="stewards-restart" method="post" action="/api/racecontrol" aria-labelledby="live-restart-label" hidden>
+        <div class="control-fields"><div class="stewards-field"><label for="live-restart-method" id="live-restart-label">红旗重启方式</label>
+          <select id="live-restart-method" name="restartMethod">
+            <option value="rolling">滚动发车</option>
+            <option value="standing">静止发车</option>
+          </select>
+        </div></div>
+        <button type="submit" id="live-restart" data-flag="yellow">放行编队</button>
+      </form>
+      <p id="live-red-service-count" class="stewards-service-count" role="status" hidden></p>
+      <form id="live-ai-red-service" class="stewards-penalty" aria-labelledby="live-ai-red-title" hidden>
+        <h3 id="live-ai-red-title">红旗下 AI 车辆服务</h3>
+        <p class="control-mode-info" id="live-ai-red-hint">从快车道已停稳的车辆中选择。红旗下换胎不计入强制进站次数。</p>
+        <div class="control-fields">
+          <div class="stewards-field"><label for="live-ai-red-driver">车辆</label><select id="live-ai-red-driver" aria-describedby="live-ai-red-hint" required><option value="">选择车辆</option></select></div>
+          <div class="stewards-field"><label for="live-ai-red-tyre">换胎</label><select id="live-ai-red-tyre">
+            <option value="">保留现有轮胎</option><option value="soft">软胎</option><option value="medium">中性胎</option>
+            <option value="hard">硬胎</option><option value="intermediate">半雨胎</option><option value="wet">全雨胎</option>
+          </select></div>
+          <label class="wide"><input type="checkbox" id="live-ai-red-repair">维修损伤</label>
+        </div>
+        <button type="submit" id="live-ai-red-submit">下达车辆服务</button>
+      </form>
+      <p id="red-countback-note" class="control-mode-info fia-countback" hidden></p>
+      <div class="stewards-layout">
+        <section aria-labelledby="stewards-roster-title">
+          <h3 id="stewards-roster-title">车阵</h3>
+          <p id="live-roster-queue-note" class="control-mode-info" hidden>以下显示快车道排队位及进站服务。正式重启顺序见上方。</p>
+          <ul class="stewards-roster" id="live-roster"></ul>
+        </section>
+        <form id="penalty-form" class="stewards-penalty" aria-labelledby="penalty-title">
+          <h3 id="penalty-title">下达判罚</h3>
+          <div class="control-fields">
+            <div class="stewards-field"><label for="penalty-driver">车手</label><select id="penalty-driver" required><option value="">选择车手</option></select></div>
+            <div class="stewards-field"><label for="penalty-kind">类型</label><select id="penalty-kind">
+              <option value="plus5" data-race-penalty>加罚 5 秒</option><option value="plus10" data-race-penalty>加罚 10 秒</option><option value="dq">取消资格 · DSQ</option>
+              <option value="retire">确认退赛 · DNF</option>
+              <option value="drive-through" data-race-penalty data-serve-penalty hidden disabled>通过维修区</option>
+              <option value="stop-go" data-race-penalty data-serve-penalty hidden disabled>10 秒停车罚</option>
+            </select></div>
+            <label class="wide" for="penalty-reason">判罚原因<input id="penalty-reason" maxlength="140" required></label>
+          </div>
+          <button type="submit" id="live-penalty">下达判罚</button>
+        </form>
+      </div>
+      <details class="stewards-bottom fia-details" id="served-penalties" hidden>
+        <summary>判罚执行情况</summary>
+        <ol id="served-penalty-list" class="fia-order" aria-label="判罚执行情况"></ol>
+      </details>
+      <details class="stewards-bottom fia-details" id="steward-cases" hidden>
+        <summary>事故与违规线索 <span class="fia-count" id="steward-case-count"></span></summary>
+        <p class="control-mode-info">系统只标记可能的事故或违规。由裁判查看线索后决定是否处理。</p>
+        <div class="fia-fields">
+          <label for="steward-case-select">选择线索<select id="steward-case-select" name="caseId"></select></label>
+          <section class="fia-evidence" id="steward-case-evidence" aria-label="线索证据"></section>
+          <div class="fia-tools">
+            <button type="button" id="steward-bulletin-publish" disabled>公布调查通告</button>
+            <button type="button" id="steward-bulletin-clear" hidden>撤下调查通告</button>
+          </div>
+          <p class="control-mode-info" id="steward-bulletin-status" role="status"></p>
+        </div>
+      </details>
+      <details class="stewards-bottom" id="live-timing-detail" hidden>
+        <summary>实时计时</summary>
+        <div id="live-timing"></div>
+      </details>
+      <section class="stewards-bottom" id="live-results-panel" aria-labelledby="live-results-title" hidden>
+        <h3 id="live-results-title">赛果</h3>
+        <p class="control-mode-info" id="live-results-basis" hidden></p>
+        <table class="stewards-results" aria-labelledby="live-results-title"><thead><tr><th scope="col">名次</th><th scope="col">车手</th><th scope="col" id="live-result-laps">完成</th><th scope="col" id="live-result-penalty">加罚</th><th scope="col" id="live-result-time">成绩</th></tr></thead><tbody id="live-results"></tbody></table>
+      </section>
+      <details class="stewards-bottom" id="live-log-panel" hidden>
+        <summary>裁判记录</summary><ol id="live-log"></ol>
+      </details>
+      <p id="live-result" role="status" tabindex="-1"></p>
+    </section>
+    <dialog id="stewards-confirm" class="stewards-confirm" aria-labelledby="stewards-confirm-title" aria-describedby="stewards-confirm-detail">
+      <form method="dialog">
+        <h2 id="stewards-confirm-title">确认裁判操作</h2>
+        <p id="stewards-confirm-detail"></p>
+        <div><button value="cancel" autofocus>取消</button><button id="stewards-confirm-commit" value="confirm" class="primary">确认执行</button></div>
+      </form>
+    </dialog>
+    <details class="panel control-archives fia-details" id="qualifying-meeting" hidden>
+      <summary>完整赛周 <span class="fia-count" id="weekend-summary"></span></summary>
+      <p class="control-mode-info" id="qualifying-meeting-status">把练习、排位、发车格和正赛安排在同一个赛周。</p>
+      <form class="fia-fields" id="qualifying-create" method="post" action="/api/racecontrol" aria-label="建立完整赛周">
+        <label for="qualifying-name">安排名称<input id="qualifying-name" name="name" maxlength="60" required placeholder="例如 雪邦周末"></label>
+        <p class="control-mode-info" id="qualifying-vehicle-track"></p>
+        <fieldset class="fia-practice-options"><legend>要举行的练习场次</legend>
+          <label for="weekend-fp1"><input id="weekend-fp1" type="checkbox" name="practiceSegments" value="FP1" checked><span>FP1</span></label>
+          <label for="weekend-fp2"><input id="weekend-fp2" type="checkbox" name="practiceSegments" value="FP2"><span>FP2</span></label>
+          <label for="weekend-fp3"><input id="weekend-fp3" type="checkbox" name="practiceSegments" value="FP3"><span>FP3</span></label>
+        </fieldset>
+        <label for="qualifying-round-count">排位赛制
+          <select id="qualifying-round-count" name="qualifyingRounds" required>
+            <option value="1" selected>单节计时 · Q1</option>
+            <option value="2">两节淘汰 · Q1 → Q2</option>
+            <option value="3">三节淘汰 · Q1 → Q2 → Q3</option>
+          </select>
+        </label>
+        <fieldset class="fia-capacity"><legend>排位人数上限</legend>
+          <label for="capacity-q1">参赛人数<input id="capacity-q1" name="q1" type="number" inputmode="numeric" min="2" max="24" value="22" required></label>
+          <label for="capacity-q2" hidden>晋级 Q2<input id="capacity-q2" name="q2" type="number" inputmode="numeric" min="2" max="23" value="16" required disabled></label>
+          <label for="capacity-q3" hidden>晋级 Q3<input id="capacity-q3" name="q3" type="number" inputmode="numeric" min="1" max="22" value="10" required disabled></label>
+        </fieldset>
+        <div class="stewards-actions"><button type="submit">建立完整赛周</button></div>
+      </form>
+      <div id="qualifying-meeting-active" hidden>
+        <ol id="weekend-steps" class="fia-weekend-steps" role="list" aria-label="赛周进度"></ol>
+        <div class="stewards-actions">
+          <button type="button" id="qualifying-prepare" class="primary">准备下一节</button>
+          <button type="button" id="qualifying-shorten" hidden>按本节成绩结束排位</button>
+          <button type="button" id="qualifying-lock">确认正式发车格</button>
+          <button type="button" id="qualifying-abandon">结束此赛周</button>
+        </div>
+        <p id="qualifying-rounds" class="control-mode-info"></p>
+        <details id="practice-grid-review" class="stewards-bottom fia-details" hidden>
+          <summary>方格旗自动罚退 <span class="fia-count" id="practice-grid-review-count"></span></summary>
+          <p class="control-mode-info">练习赛与排位赛方格旗后第二次越过控制线，自动罚退正赛发车位 5 位。此记录保留在完整赛周内。</p>
+          <ol id="practice-grid-review-list" class="fia-order" aria-label="方格旗自动罚退记录"></ol>
+        </details>
+        <div class="fia-table-scroll" id="qualifying-grid" role="region" aria-label="排位成绩和发车格" tabindex="0" hidden>
+          <table class="stewards-results fia-table"><caption id="qualifying-grid-caption">排位成绩和发车格</caption><thead><tr>
+            <th scope="col">排位</th><th scope="col">车手</th><th scope="col">阶段／最快圈</th><th scope="col">罚退</th><th scope="col">发车格</th>
+          </tr></thead><tbody id="qualifying-grid-rows"></tbody></table>
+        </div>
+        <form class="fia-fields" id="qualifying-adjust" method="post" action="/api/racecontrol" aria-label="调整发车资格" hidden>
+          <div class="control-fields">
+            <label for="qualifying-entrant">排位调整车手<select id="qualifying-entrant" name="entrantId"></select></label>
+            <label for="qualifying-places">手动罚退位数<input id="qualifying-places" name="places" type="number" inputmode="numeric" min="0" max="99" value="0" aria-describedby="qualifying-manual-grid-note" required></label>
+          </div>
+          <p class="control-mode-info" id="qualifying-manual-grid-note">自动罚退会独立计入。</p>
+          <div class="stewards-actions">
+            <button type="submit" id="qualifying-save-penalty" value="penalty">保存罚退</button>
+            <button type="submit" id="qualifying-allow" value="allow">准许发车</button>
+          </div>
+        </form>
+      </div>
+      <p class="fia-result" id="qualifying-result" role="status" tabindex="-1"></p>
+    </details>
+    <form action="/api/racecontrol" method="post" id="race-form" aria-labelledby="control-title">
+      <div class="control-grid">
+        <fieldset class="panel control-group" id="basics" disabled>
+          <legend>赛程与车阵</legend>
+          <div class="control-fields">
+            <label class="wide" for="mode">赛事类型<select id="mode" name="mode" aria-describedby="mode-info">
+              <option value="multiplayer">正式多人 · 仅真人</option>
+              <option value="drill">全 AI 演练 · 裁判测试</option>
+              <option value="solo">AI 测试赛 · 自己驾驶</option>
+            </select></label>
+            <p class="wide control-mode-info" id="mode-info">2–24 位真人车手，按入场顺序列阵。</p>
+            <label class="wide" id="managed-solo-field" hidden><input type="checkbox" id="managedSolo" checked> 由裁判台管理</label>
+            <fieldset class="wide control-session-choices" id="session-choices">
+              <legend>赛程</legend>
+              <div class="control-session-options">
+                <div><input type="radio" name="sessionType" id="session-race" value="race" checked><label for="session-race">正赛</label></div>
+                <div><input type="radio" name="sessionType" id="session-practice" value="practice"><label for="session-practice">练习赛</label></div>
+                <div><input type="radio" name="sessionType" id="session-qualifying" value="qualifying"><label for="session-qualifying">排位赛</label></div>
+              </div>
+            </fieldset>
+            <label class="wide" for="qualifyingSeries" id="qualifying-series-field" hidden>关联完整赛周
+              <select name="qualifyingSeries" id="qualifyingSeries" aria-describedby="qualifying-series-note" disabled><option value="">独立场次</option></select>
+              <span class="control-mode-info" id="qualifying-series-note"></span>
+            </label>
+            <label for="segment" data-timed-only hidden>场次 <select name="segment" id="segment" required disabled></select></label>
+            <label for="durationMinutes" data-timed-only hidden>时长（分钟） <input type="number" name="durationMinutes" id="durationMinutes" min="1" max="90" step="1" inputmode="numeric" required disabled></label>
+            <p class="wide control-mode-info" id="session-info" data-timed-only hidden>绿旗开始计时，按最快有效圈排名。</p>
+            <label class="wide" for="name">赛事名称 <input name="name" id="name" maxlength="60" required></label>
+            <div class="wide control-vehicle-field">
+              <label for="vehicle">赛车</label>
+              <select name="vehicle" id="vehicle" aria-describedby="vehicle-info" required>
+                <optgroup label="方程式">
+                  <option value="lc26">LC26 Prototype · 2026 方程式</option>
+                  <option value="lc25">LC25 Prototype · 2025 方程式</option>
+                </optgroup>
+                <optgroup label="GT3">
+                  <option value="amg-gt3">Mercedes-AMG GT3 Evo</option>
+                  <option value="bmw-m4-gt3">BMW M4 GT3 Evo</option>
+                </optgroup>
+              </select>
+            </div>
+            <p class="wide control-mode-info" id="vehicle-info">全场统一赛车。更换车型并发布后会生成新邀请链接。</p>
+            <label class="wide" for="trackId">赛道布局
+              <select name="trackId" id="trackId" required>
+                <option value="sepang_practice" data-grid="24" data-laps="56">雪邦国际赛车场</option>
+                <option value="spa_francorchamps_practice" data-grid="20">斯帕-弗朗科尔尚</option>
+              </select>
+            </label>
+            <label for="laps" data-race-only>正赛圈数 <input type="number" name="laps" id="laps" min="1" max="50" required></label>
+            <label for="qualifying" data-solo-only>排位赛
+              <select name="qualifying" id="qualifying"><option value="0">不举行</option><option value="5">5 分钟</option><option value="10">10 分钟</option><option value="15">15 分钟</option></select>
+            </label>
+            <label for="opponents" data-ai-input><span id="ai-count-label">AI 对手数量</span><input type="number" name="opponents" id="opponents" min="1" max="11" step="1" inputmode="numeric" aria-describedby="mode-info" required></label>
+            <label for="aiStart" data-ai-race-only hidden>演练发车程序
+              <select name="aiStart" id="aiStart" disabled><option value="warmup">跑暖胎圈</option><option value="direct">直接发车</option></select>
+            </label>
+            <label for="aiSkill" data-solo-only>AI 难度（0–100） <input type="number" name="aiSkill" id="aiSkill" min="0" max="100" required></label>
+            <label for="grid" data-solo-only>车手发车位
+              <select name="grid" id="grid"><option value="middle">中段</option><option value="front">头位</option><option value="back">末位</option><option value="random">随机</option></select>
+            </label>
+            <label for="startMode" data-solo-only>起跑方式
+              <select name="startMode" id="startMode"><option value="standing">静止发车</option><option value="rolling">滚动发车</option></select>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset class="panel control-group" id="rules" disabled>
+          <legend>规则与赛况</legend>
+          <div class="control-fields">
+            <label for="rulePreset">竞赛规则
+              <select name="rulePreset" id="rulePreset"><option value="open_wheel">方程式</option><option value="endurance_sprint">耐力冲刺</option><option value="auto">按赛车类型</option></select>
+            </label>
+            <label for="damage">车辆损伤
+              <select name="damage" id="damage"><option value="off">关闭</option><option value="reduced">降低</option><option value="full">完整</option></select>
+            </label>
+            <label class="wide" for="mandatoryCompound" id="tyre-rule-field" hidden>正赛轮胎规则
+              <select id="mandatoryCompound" name="mandatoryCompound" aria-describedby="tyre-rule-note" disabled>
+                <option value="">关闭</option><option value="supersoft">至少两种干胎 · 必用超软胎</option><option value="soft">至少两种干胎 · 必用软胎</option>
+                <option value="medium">至少两种干胎 · 必用中性胎</option><option value="hard">至少两种干胎 · 必用硬胎</option>
+              </select>
+              <span class="control-mode-info" id="tyre-rule-note">按实际用胎核验。有效湿地用胎适用豁免。与强制进站次数独立。</span>
+            </label>
+            <label for="pitStops" data-race-only data-pit-stops>强制进站次数
+              <input type="number" name="pitStops" id="pitStops" min="0" max="3" step="1" value="0" required aria-describedby="pit-stops-hint">
+              <small id="pit-stops-hint">0 次为自由进站。每少完成一次，赛后加罚 30 秒。</small>
+            </label>
+            <label for="trackLimits">赛道限制
+              <select name="trackLimits" id="trackLimits"><option value="auto">按竞赛规则</option><option value="off">关闭出界计数</option></select>
+              <small>正赛累计 3 次出黑白旗，第 5 次起每次罚 5 秒。练习和排位越界删圈。</small>
+            </label>
+            <label for="recoveryEnabled" data-recovery>自动救援
+              <select name="recoveryEnabled" id="recoveryEnabled"><option value="on">送回本人车位</option><option value="off">关闭</option></select>
+              <small>绿旗下停在赛道上才会触发。救援不抵扣强制进站。</small>
+            </label>
+            <label for="recoveryHold" data-recovery>连续停车时长（秒）
+              <input type="number" id="recoveryHold" name="recoveryHold" min="5" max="120" step="1" value="20" required>
+            </label>
+            <label for="recoveryDamage" data-recovery>救援车损上限（%）
+              <input type="number" id="recoveryDamage" name="recoveryDamage" min="0" max="100" step="1" value="55" required>
+            </label>
+            <label for="weather">天气
+              <select name="weather" id="weather"><option value="clear">晴天</option><option value="overcast">阴天</option><option value="light_rain">小雨</option><option value="heavy_rain">大雨</option><option value="drying">雨后转干</option></select>
+            </label>
+            <label for="timeOfDay">赛场时间
+              <select name="timeOfDay" id="timeOfDay"><option value="dawn">拂晓</option><option value="morning">上午</option><option value="noon">正午</option><option value="afternoon">下午</option><option value="golden_hour">黄昏</option><option value="dusk">暮色</option><option value="night">夜间</option></select>
+            </label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="control-save">
+        <label><input id="new-link" type="checkbox" name="newLink"> 生成新链接，停止旧链接</label>
+        <button id="publish" type="submit" class="primary" disabled>发布给车手</button>
+      </div>
+      <p id="control-result" role="status" tabindex="-1"></p>
+    </form>
+    <details class="panel control-archives" id="session-archives" hidden>
+      <summary>练习赛与排位赛成绩</summary>
+      <div class="control-fields"><label for="session-archive-round">查看场次<select id="session-archive-round" name="sessionArchiveRound"></select></label></div>
+      <p class="control-mode-info" id="session-archive-info">每款赛车各保留一次该场次的最新结算。</p>
+      <table class="stewards-results" aria-label="所选场次的最终成绩"><thead><tr><th scope="col">名次</th><th scope="col">车手</th><th scope="col">有效圈</th><th scope="col">最快圈</th></tr></thead><tbody id="session-archive-rows"></tbody></table>
+    </details>
+    <p id="league-warning" role="alert" hidden></p>
+    <details class="panel control-archives fia-details" id="league">
+      <summary>联赛管理 · 成绩与申诉 <span id="league-pending"></span></summary>
+      <div class="league-line">
+        <label>赛季<select id="league-year"></select></label>
+        <button id="league-refresh" type="button">刷新</button>
+        <p id="league-status" role="status"></p>
+      </div>
+      <div id="league-inbox"></div>
+      <div class="league-columns">
+        <section><h3>车手积分</h3><div id="league-drivers"></div></section>
+        <section><h3>车队积分</h3><div id="league-teams"></div></section>
+      </div>
+      <details class="league-section">
+        <summary>赛历 · 北京时间</summary>
+        <div id="league-calendar"></div>
+        <form id="league-round" class="league-line">
+          <label>分站名称<input id="league-name" required maxlength="64" placeholder="例　雪邦揭幕战"></label>
+          <label>比赛时间<input id="league-date" required type="datetime-local"></label>
+          <button type="submit" id="league-save">添加分站</button><button type="reset" hidden>取消编辑</button>
+        </form>
+      </details>
+      <section class="league-section">
+        <h3>赛后档案</h3>
+        <label>已结算场次<select id="league-races"></select></label>
+        <div id="league-detail" hidden>
+          <div id="league-classification" class="fia-table-scroll"></div>
+          <p class="control-mode-info" id="league-note"></p>
+          <form class="league-line" id="league-score" hidden>
+            <label>计入分站<select id="league-select-round" required></select></label>
+            <label>从冠军起依次计分<input id="league-points" required maxlength="130"></label>
+            <button type="submit">确认计分</button>
+          </form>
+          <form class="league-line" id="league-unscore" hidden>
+            <label>撤销原因<input id="league-reason" required maxlength="300"></label>
+            <button type="submit">撤销本次计分</button>
+          </form>
+          <details class="league-section">
+            <summary>事故回放与裁判记录</summary>
+            <label>事故线索<select id="league-cases"></select></label>
+            <div id="league-evidence"></div><ol id="league-log"></ol>
+          </details>
+          <details class="league-section" id="league-reviews">
+            <summary>申诉与判罚复核</summary>
+            <form id="league-review" class="fia-fields">
+              <label>参赛车手<select id="league-review-driver" required></select></label>
+              <ol id="league-review-list"></ol>
+              <div class="league-line">
+                <label>处理结论<select id="league-decision">
+                  <option value="reviewing">开始复核</option><option value="upheld">维持原判</option><option value="amended">更正裁决</option>
+                </select></label>
+                <label hidden>本次增减积分<input id="league-adjustment" type="number" min="-1000" max="1000" step="1" value="0"></label>
+              </div>
+              <label>依据与结论<textarea id="league-response" rows="3" maxlength="500" required></textarea></label>
+              <small>结论对该车手可见。积分调整同时计入车队，原始计时保留。</small>
+              <button type="submit">保存复核记录</button>
+            </form>
+          </details>
+        </div>
+      </section>
+      <details class="league-section"><summary>最近操作</summary><ol id="league-audit"></ol></details>
+    </details>
+    <p class="control-foot">主站管理员可发布旗号、判罚和最终成绩。</p>
+    </div>
+  </main>
+  <script src="./control-ui.mjs" type="module"></script>
+</body>
+</html>

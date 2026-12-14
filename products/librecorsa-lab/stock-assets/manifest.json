@@ -1,0 +1,1428 @@
+{
+  "files": [
+    {
+      "path": "cars/lc25/model/lc25.glb",
+      "sha256": "577ebf2370a56f76632c3a184e83ad3c0caa58be6e6c1d09eaf6b6952b7e4f20",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/model/lc25.glb",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "shunqi (body)",
+        "DeX (steering wheel)"
+      ]
+    },
+    {
+      "path": "cars/amg-gt3-evo/model/amg-gt3-evo.glb",
+      "sha256": "d9ebd1a88ac872d23c6f65410f85a56c31ad448ae4d0e06dcf3cacf8881e47ac",
+      "source": "https://librecorsa.org/cars/amg-gt3-evo/model/amg-gt3-evo.glb",
+      "licence": "CC-BY-NC-SA-4.0",
+      "authors": [
+        "Vecarz (model)",
+        "toddeppe (source livery)",
+        "VTX (source livery)"
+      ]
+    },
+    {
+      "path": "cars/bmw-m4-gt3/model/bmw-m4-gt3.glb",
+      "sha256": "ff8eff4eb3650d4c6876557b9e66a7e347941db21da46a94a82eb34ceb847788",
+      "source": "https://librecorsa.org/cars/bmw-m4-gt3/model/bmw-m4-gt3.glb",
+      "licence": "CC-BY-NC-SA-4.0",
+      "authors": [
+        "Ddiaz Design"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_off_10500.ogg",
+      "sha256": "04b40e2fcd7a2ef0f94e96e647fe4497dde778bfc9b7807765cf9599bebf1daa",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_off_10500.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_off_13000.ogg",
+      "sha256": "7349639b58a4f0189bb628ed0cd12295ecd46d59ff10c195425670c725dea428",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_off_13000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_off_4000.ogg",
+      "sha256": "ef8c2d218bdc7096c857f6a947d2ef1d516218dbc2433ade6ec7eedfc3acca34",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_off_4000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_off_6000.ogg",
+      "sha256": "3836a9a854e0c31b0d08cf8f4870d574e8706c9cc7f35cdbb50a1377b9708f5b",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_off_6000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_off_8000.ogg",
+      "sha256": "9d11a3ac169f55accc611deeb6d18ee46508ef7acb75a802819bd4909e9747fb",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_off_8000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_on_10500.ogg",
+      "sha256": "89395c46cd66210b8ff61c52868957ad739247df5ff92f01861ce66bec7c8e4e",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_on_10500.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_on_13000.ogg",
+      "sha256": "01492428681eded0883ec3f0cbaa520726cb5173fe361f74bcb0ff581dc2eb10",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_on_13000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_on_4000.ogg",
+      "sha256": "6b998160e03289bc331a6e84f627c86d1e274be8351f07abacae4f01035fbef4",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_on_4000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_on_6000.ogg",
+      "sha256": "693ad9fdde7d20d779455ed2b1852d588498d847d07c90957a610ddd1758b136",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_on_6000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_ext_on_8000.ogg",
+      "sha256": "7fa2792858d74e1c0203e324e0890f53d5f9b08152cc3e7a8dcceccecc8e15b1",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_ext_on_8000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_off_10500.ogg",
+      "sha256": "1983f285c8fe525e9dcc03e1bd3cdbfe61e2a194ab971f464d765ddfb8910817",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_off_10500.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_off_13000.ogg",
+      "sha256": "8252eda2dcfb305cef37086b7ec01c46e0abb39bf8210c315f4ca4d19ba15a4f",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_off_13000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_off_4000.ogg",
+      "sha256": "fe894e585690e2f64371a4c0790688203e5f149f429a87a7a547aac7d2a3e38c",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_off_4000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_off_6000.ogg",
+      "sha256": "7f7bb71da5954c4b404d9695872593d5d0eb8baa2b1c0b4087dd6029d98570db",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_off_6000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_off_8000.ogg",
+      "sha256": "2fa2e85202fa1671e0e6376e99016a2ff93965b3f1512b9db94d42a451065297",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_off_8000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_on_10500.ogg",
+      "sha256": "989a621e44e69053eaaffd6417729d8feb272087e874c52ca705122f8497c61e",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_on_10500.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_on_13000.ogg",
+      "sha256": "5d8172202075c4300ae3e8e9dd22d0ea7afc4a88c69770ad33dce082b5cb1882",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_on_13000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_on_4000.ogg",
+      "sha256": "5e52de694cab914b1a4a8e2fd65dba5df1edea10786bb5837047e95a633c5b0c",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_on_4000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_on_6000.ogg",
+      "sha256": "90bc1d20a0d223d1773683544b8740db0f54ac5b8ae88d65109d5b30bedacf39",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_on_6000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/engine_int_on_8000.ogg",
+      "sha256": "5cdd415e5ec313be13f752323ca64d8b176fb90d8ded3cd472f9926a5f9cd833",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/engine_int_on_8000.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/manifest.json",
+      "sha256": "d9820ac1bbcfd92dc7bd8e1a9809e973b5558b7450306eae3379ce9fb6640752",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/manifest.json",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/mgu.ogg",
+      "sha256": "de77e036076d4af1efa019ee1791013a0a730ea7eba84bac703db8bde9e9a654",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/mgu.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_backfire_ext_1.ogg",
+      "sha256": "7455f519f805d87976d24c9b509338e201d10f0555b95d616421759b6311ffec",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_backfire_ext_1.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_backfire_ext_2.ogg",
+      "sha256": "33d2a18a392eb1df384e8ad8e50f769d9560b3607d0d8cdb7335e16e11d9013e",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_backfire_ext_2.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_backfire_ext_3.ogg",
+      "sha256": "1b51141fbcf7deb39cb6167c91fbe78e8d0ea1f5960e05cc6ce74d6ab7613712",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_backfire_ext_3.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_backfire_int_1.ogg",
+      "sha256": "4bae94982deeaa57196de6844d0b7a79cc6cc258ac114921229c9e0e1304b654",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_backfire_int_1.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_backfire_int_2.ogg",
+      "sha256": "f4438ee6615605f2d8cb4615169788ad33cfe4b834c0034df9de05339004eac1",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_backfire_int_2.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_backfire_int_3.ogg",
+      "sha256": "7536f39ac4771e7add9a6b660df620d3caa2285601f9c352fdea0c9456576871",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_backfire_int_3.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_blowoff.ogg",
+      "sha256": "0a958e1072884c86e10584a4aa134cacabf1845f2142f60e5a18fcf41df7b9b3",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_blowoff.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_gear_down.ogg",
+      "sha256": "c2ed7f9eee8a3e3e98b52f74450532158e16ba04a1856014e20c797f636b9a89",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_gear_down.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_gear_up.ogg",
+      "sha256": "14530952feacbce5e7d066980dcea5c5ce6b8c911a2e033a9fd92cbc33c463f2",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_gear_up.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_limiter.ogg",
+      "sha256": "100f8e5960d4551a4fbc8b315392690640b4d4962cf2068108cfeeb0b91f648f",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_limiter.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_pop_ext_1.ogg",
+      "sha256": "00a314741e795fe94893ace66c8cd7e49f661ca0bb7905cf54ec225e0587a922",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_pop_ext_1.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_pop_ext_2.ogg",
+      "sha256": "222323b54e8f5d177d7cfd1bc84b2c3cd5d5bd9efb1f2c9c33d3a0d185bd21bc",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_pop_ext_2.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/oneshot_shift_cut.ogg",
+      "sha256": "7b53219e7c6af6eebef8733cc65e8153fb320894a8990a4ae684155d0944dcae",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/oneshot_shift_cut.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/trans_off_160.ogg",
+      "sha256": "7eca55a7521222145a68e88170249478ee208b5ea1684bb72a828751c7ec301f",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/trans_off_160.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/trans_on_160.ogg",
+      "sha256": "16d3908d5da409e358992043f6a7a5b805c53475ba5d8b20a5212b2b14c1eb45",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/trans_on_160.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/turbo_off_06.ogg",
+      "sha256": "8a036cefb153e477c7dc9a5aa1746a7e557c528188d96eb1233e35908213921b",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/turbo_off_06.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/turbo_off_15.ogg",
+      "sha256": "330730cf24550ca838ba4110b3a3094ee4d196225ce5667cbf6860ffd58833af",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/turbo_off_15.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/turbo_off_25.ogg",
+      "sha256": "a4311e78a3a68cc4c649b535141e7c62d2c674a628d5a0f6c79de34e852d3791",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/turbo_off_25.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/turbo_on_06.ogg",
+      "sha256": "1423d10cef9b4690d339c7a01924779ce4c3a9af333e8eddd71993e423bffe8a",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/turbo_on_06.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/turbo_on_15.ogg",
+      "sha256": "c93c9405b5799a1b01cb03b15d82c05d06f5ed794917ebd3e4f982105176fd24",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/turbo_on_15.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/audio/turbo_on_25.ogg",
+      "sha256": "41d4413d099595b5a75b55140805ad74f98a562fb03fbc18b9740fb07f7932ff",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/audio/turbo_on_25.ogg",
+      "licence": "AGPL-3.0",
+      "authors": [
+        "LibreCorsa Contributors"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumb.webp",
+      "sha256": "9c8360370122ea7efa6a116237c4d624f51af3a0ba5a24a1ed8a8502fdb7ea2c",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumb.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_bianco.webp",
+      "sha256": "126889f72a4cc6f514bbaa776166780289cf264cce67cbc8f8dcbe3efc7a39db",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_bianco.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/aurora.webp",
+      "sha256": "6edbbc4b4756c08248fdb52d2d167ca1a4da34914e80c07ad7438a79df390b80",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/aurora.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_carbon.webp",
+      "sha256": "037714aaeb1fd9562cc85e250c9cb76d0da0b40ee8b84acfafce6bf55489f0f2",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_carbon.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_bleu.webp",
+      "sha256": "2f37017c591361ea5d885e1c998e4256900b8a31b6a12752dbc599e3e89213a9",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_bleu.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_crest.webp",
+      "sha256": "77c1a1e28d2451a3957ca4b622af2fabbf4cdb8759102a011bfcea30dad35121",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_crest.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_emerald.webp",
+      "sha256": "24ee1496275d3d3018aeaec0bc0e0608feb8ebbf9bdbdabcd97e6b49725b5672",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_emerald.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_cobalt.webp",
+      "sha256": "c1dbc7e0dfa2e16dc5883d00198d4a1d45376a21bbadcd5472603a47070e0212",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_cobalt.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_titanium.webp",
+      "sha256": "4b2f56c02fc87c5630df1e069a73a561c217930e98b2e03caf71f44fd9b4a7d6",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_titanium.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_silver.webp",
+      "sha256": "4c0fe23cb1c622f8d38927ce2868a160c499c62901c7b463bbc8659938713e1b",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_silver.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/librecorsa.webp",
+      "sha256": "9c8360370122ea7efa6a116237c4d624f51af3a0ba5a24a1ed8a8502fdb7ea2c",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/librecorsa.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/retro_black_gold.webp",
+      "sha256": "e4f2a2fc17f6d3fe1a575ed25f2fa6da767baacf2b3e8d5d5fea806d62cdecdb",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/retro_black_gold.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_rosso.webp",
+      "sha256": "4524ac4433f732955e19a537656ef2c25ff03ad39b92fe928effe0a0e8570063",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_rosso.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_royal.webp",
+      "sha256": "403fc12a0dca8680e8df585592f51095b1777743dfe8c6c5262f8e75b35cc38c",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_royal.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/grid26_papaya.webp",
+      "sha256": "fea13e5f77a725f3a3b619a6cff52c06739f754c8bd9720417826019c7d3bf09",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/grid26_papaya.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/retro_fluoro_09.webp",
+      "sha256": "926c3fffd7fe0b06c2000997140434074df434d7a9e58291ac2d4f81d46ced67",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/retro_fluoro_09.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/retro_red_white.webp",
+      "sha256": "fd0f962b75ad6e570f74a6a1e60894909edb70628d6a80351dab1228a2b9be17",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/retro_red_white.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/retro_hornet_99.webp",
+      "sha256": "f16fda6f5ea77d154b9c3250fad1f7fe3bf1fcec9f384d47aba6893b5ffcc9d4",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/retro_hornet_99.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/retro_sky_05.webp",
+      "sha256": "dc29ed2b471b444451cbe044f3e3caf2d387385ed35e467d5b063d525419dfa5",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/retro_sky_05.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/retro_tri_93.webp",
+      "sha256": "d173e88a391b3df45ccf72343fda99b2aa80029aa96f9add8f786b2ded75fd34",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/retro_tri_93.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumb.webp",
+      "sha256": "a3c3f5205843ef38857c99d9cd0af84eaea4eef254ad88113d22c957235c1fd5",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumb.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "cars/lc25/thumbs/verdant.webp",
+      "sha256": "43175e58a6923b4d5459bb08d8fe075c64dae6b192d6933466a0d794e91af81f",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/cars/lc25/thumbs/verdant.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "shunqi (model)"
+      ]
+    },
+    {
+      "path": "cars/amg-gt3-evo/thumb.webp",
+      "sha256": "c8f6f4221aa8160330358a162166689ddb436afcd75eb1693b28b506661c2a19",
+      "source": "https://librecorsa.org/cars/amg-gt3-evo/thumb.webp",
+      "licence": "CC-BY-NC-SA-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Vecarz (model)"
+      ]
+    },
+    {
+      "path": "cars/bmw-m4-gt3/thumb.webp",
+      "sha256": "7963e09178ccbbb0c8bf0d5869f153712021bc1f3b2aaf97e887e5ee85e2a240",
+      "source": "https://librecorsa.org/cars/bmw-m4-gt3/thumb.webp",
+      "licence": "CC-BY-NC-SA-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Ddiaz Design (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_bianco.webp",
+      "sha256": "6c12ff7031581853ff3abafd3ce7516c9d35f0258156f915e7870c1d92e3967a",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_bianco.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/aurora.webp",
+      "sha256": "59bd799a64b9ad13b52cf16027bfdebc053b8d4529fee6abf91b53c7f66602d3",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/aurora.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_carbon.webp",
+      "sha256": "d8ae34e9236678f61f825c65354a45864e17228651d8e533de908357bef847e5",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_carbon.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_cobalt.webp",
+      "sha256": "63f00edb3dbeccf877e7d84c1af689d503c51a4663dfbb4eef71afcf535aebc6",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_cobalt.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_bleu.webp",
+      "sha256": "edc466582749464bbf773d57c9639e5cbe720c8d550f46af9cc910b004a129bc",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_bleu.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_crest.webp",
+      "sha256": "88a86202c2fe9d3063d4a6bcc3db1b06d39bda1a71161ed7826f2353bc280484",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_crest.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_emerald.webp",
+      "sha256": "c4d59c336b24bd22faed8cc5fabd2031c1aefe41704498f4e4dcb10839d4f688",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_emerald.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_papaya.webp",
+      "sha256": "f2cbb10aabd9ec9d8f3b7d239b659981fe50da19ef3adceea53f6c8dac4fcea1",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_papaya.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_silver.webp",
+      "sha256": "8fe7d07e2aba8273c68f774bdb6314edea33be33b8dbb4c3457f3b6b68bdd9c3",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_silver.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_royal.webp",
+      "sha256": "5c6ae69d1c44a222fe60e27c4062a1ef2bded8991bc95439a7d582c50bab8f7e",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_royal.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/librecorsa.webp",
+      "sha256": "a3c3f5205843ef38857c99d9cd0af84eaea4eef254ad88113d22c957235c1fd5",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/librecorsa.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_titanium.webp",
+      "sha256": "82fb23d88b7e7fdde656b1c81e2a4f09a0a00f89c99e9ea481a4564c1c46daea",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_titanium.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/grid26_rosso.webp",
+      "sha256": "b659ec917a15275ad5167d9c33c93f319f4c69ca92e93966cabaa43c5fb7e71b",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/grid26_rosso.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/retro_black_gold.webp",
+      "sha256": "4140b47cf4736ac23e5f5761ed01567c0ba4b530104b143ce82761e54c3adb7c",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/retro_black_gold.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/retro_fluoro_09.webp",
+      "sha256": "33b2b46382621dedb392b85c34e2376e10931a4f9af9c219d5552111661ef8a9",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/retro_fluoro_09.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/retro_hornet_99.webp",
+      "sha256": "3e5de41fd4722c428b5e6fbe8563ce933a8dc9acffff8ab589f7210aaaacfa27",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/retro_hornet_99.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/retro_tri_93.webp",
+      "sha256": "f8bfc26c66c6ef9fc3eb34c1cdb131b02801da1e6f568a4d0cec99a9e46cd92a",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/retro_tri_93.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/retro_red_white.webp",
+      "sha256": "7c1729eb0bd314b26f5383ed3053d4e8a4d883ef7dd90ac2d96ef8cd806d8ada",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/retro_red_white.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/verdant.webp",
+      "sha256": "03197760a24f1f8755787be40d6fbd29409ceec5d071e0d0611542b946b7053c",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/verdant.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "lc26/thumbs/retro_sky_05.webp",
+      "sha256": "b15f995f5b00498316b1a805a19309d58a2de13f90595d9c9864cde765d1c241",
+      "source": "https://raw.githubusercontent.com/librecorsa/librecorsa/0f7d2d68dc87df2175b15112b744fedc395a8b74/public/lc26/thumbs/retro_sky_05.webp",
+      "licence": "CC-BY-4.0",
+      "authors": [
+        "LibreCorsa Contributors (render)",
+        "Qvist Designs (model)"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_on_2300.ogg",
+      "sha256": "3a72ea24b03de0996f4364c6a54d3b03b450190491771471ffd9f4870e7b8e58",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_on_3900.ogg",
+      "sha256": "3299ffedba0d6b92e5106d309084baeb50dde4dc36f95843159de65c2a3c68ba",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_on_5650.ogg",
+      "sha256": "b181539cfba7a3f87611e1de1c476e3d657f67aac9006b3d65a60f682060efea",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_on_7350.ogg",
+      "sha256": "dce4107d64377ef47d3a948b91b205e66870bd34f14cbba4765772aba78f0936",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_off_2300.ogg",
+      "sha256": "7a4ecaa6a312158f2f1838eaa031038a88021a2981b88ef0a42da8821827315e",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_off_3900.ogg",
+      "sha256": "072e1522b63cc417047395291d1668cfc8c545d918386e6eb3727772c4b2b4dc",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_off_5650.ogg",
+      "sha256": "7844e57aae8bf37a1a5c2494c413fd12f7ebbbec65b0f88321fd18297208ac87",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_ext_off_7350.ogg",
+      "sha256": "1274ffe2340f9d00b5660bf937b05d9974c15c66f1f355e5d41483b42e61d25c",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_on_2300.ogg",
+      "sha256": "800d9ee8a74b8c37a6ebf42343fc9462cb6fcb99117952d24e21b29ce1204de3",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_on_3900.ogg",
+      "sha256": "6831c2008a895c9a53aaa20a3f63e0c844557b1128b540bf622448a68ee55939",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_on_5650.ogg",
+      "sha256": "f8aff2fa8dff7db552f4e449341b36543b4101c3bad85ff384f37516e8c9e52b",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_on_7350.ogg",
+      "sha256": "2a8e7df8fbb07a63fdeb1fbc9b3cb239e9c8657a93d077122f70fe55ee0b11b0",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_off_2300.ogg",
+      "sha256": "90b10f9c51966795e99241094624d94111ecd5fab5481e6e83fd3cd377e52d4e",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_off_3900.ogg",
+      "sha256": "08dae223c24a7c8d2d2625216d64abbbd365845e82a1cced5f00ec8df5de7f62",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_off_5650.ogg",
+      "sha256": "b977b22f05380b3b00d871e6cec7185831d0db92955a7481b94bfe0ec97b8711",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/engine_int_off_7350.ogg",
+      "sha256": "0b5b97eac9f103bfbd553778b7952dc7c25a9c6bbefba4a7c08917a5daf1dadb",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/manifest.json",
+      "sha256": "13c63a9dc7520dd34339f515e59360610089adbebad9c4e5b820c86a85e5eecd",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/CREDITS.md",
+      "sha256": "0358869400d251a232911bbb3680b495bf2c20eef6cbed5262788c343395880e",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "gt3/audio/PROVENANCE.json",
+      "sha256": "320a9120c85251f1bc90f8dff0c4820007b439f5358b684abbbec259b14ec958",
+      "source": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Walking.With.Microphones"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_on_4000.ogg",
+      "sha256": "0d6e2ca921e63dd238dc31c609825186d06c3c133a11f44afd54841dab14365b",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_on_6000.ogg",
+      "sha256": "1d99f173463b194542e221e0d08c4702ffb4cec397d041e1656d74d24b90258f",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_on_8000.ogg",
+      "sha256": "91e230e9e8442f9444798116d96ff7b6e50b00aff663ec3a67589de3270e9d20",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_on_10000.ogg",
+      "sha256": "63e39d1bb06ca24a3adf2ffb53852c13fd3b33833c807191a5be6a4c5a37acd0",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_on_12500.ogg",
+      "sha256": "def6c57e717de11aec12aeb3d18eea102e66e673fedbd5168261f89026464365",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_off_4000.ogg",
+      "sha256": "79920d0e3239855a550407f75b0da134e0022b9ee3ef6896c5fb0708aa4448b9",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_off_6000.ogg",
+      "sha256": "8bf4a7710ea88ef4c3772fdde76e248fe1b2b9de81f19eca3684cf7a1b62ef4c",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_off_8000.ogg",
+      "sha256": "426eee739a01a5f663bd1060fd29fe8965e417ba16acd6149fd3fd331318cef2",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_off_10000.ogg",
+      "sha256": "467e82b125c66031341e9994be276519ad6c04aa159baf22afc58f389256405f",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_ext_off_12500.ogg",
+      "sha256": "1344dd5725ac6e2fe4f30fd5f47fde254af0651ee4ac849acf0f119437a35379",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_on_4000.ogg",
+      "sha256": "bb36ff21da0b7e855279671a342166a80317be7a4822c46c03c049ae2510c895",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_on_6000.ogg",
+      "sha256": "a01089e6a5cb7909115ddb4b4c874330ab4fe1e331955a2affb775a138c98051",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_on_8000.ogg",
+      "sha256": "98091ba3d0b1b9cfd0755853d2c6019d7d92b716b00f501c7eaa5bf9b4c14c75",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_on_10000.ogg",
+      "sha256": "b8eb1d8ff12c995a34eee5cd92c14c59ef401b05e100f1cbf3b739563e5c0326",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_on_12500.ogg",
+      "sha256": "b46b90534895a81c651f91677a0b9f7ea5e020d8da46573357cf071c94b415b4",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_off_4000.ogg",
+      "sha256": "7062f2896b5678697844b1969344345aed198ea0d5dd62ba5e09923ea5880bb5",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_off_6000.ogg",
+      "sha256": "25352f87cb3c2298e1f5fcfd72f91aea2287c5b01d93464de842138d8c2f7962",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_off_8000.ogg",
+      "sha256": "f97f9e245091142bc3e9955b6307c84f81f477f4ed405f2e5c01d85ffab0e428",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_off_10000.ogg",
+      "sha256": "a320610658b2347f59f3982f412cde3873dfaaca1b03586021c1914d89335209",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/engine_int_off_12500.ogg",
+      "sha256": "e6a84318d1f1d306b5a720d1cbc71890cb562a69aacbeed61b278d590183edd9",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/manifest.json",
+      "sha256": "4e2fb81a186ecbb1633175c4d2223809d59583ec5db82a486b54700f86036ff0",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/CREDITS.md",
+      "sha256": "167fede20061648d56b9872294366887c3aac6839c46613ac310b5a1f3237c8c",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-f1-field/audio/PROVENANCE.json",
+      "sha256": "2c75638f6731f19f02569722c59b8809395b2b954e6131b1ce9f03d8f24f0ea7",
+      "source": "PITWALL supplied recording for LC25, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/manifest.json",
+      "sha256": "cd52a02da2a6f1d097fb49b04e0093518e9a9a6d697f3fc8298ba333b02e4ba7",
+      "source": "PITWALL supplied recording, derived samples only",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_off_10200.ogg",
+      "sha256": "fd32d9b3dfa0775ce620a2673dcc2c56f7e604b60750efe963ff8e7bc5179642",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_off_11800.ogg",
+      "sha256": "b5dd3d56c5b8430e3a54b0e1c82e24269386da272e06e1205ad25c2ae72c3f5b",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_off_4600.ogg",
+      "sha256": "6353c4e65e38cc1388a03a9704a41af66a31603643d856552f3b78a9e2f1b251",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_off_6400.ogg",
+      "sha256": "e2b441487ac8f06cbde50c3611d01c8809436d1cbf2d2c8d174964da828f5521",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_off_8200.ogg",
+      "sha256": "78d42d0332fc67968630874758088307f34717f3685f267a6abd087fdafd3da7",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_on_10200.ogg",
+      "sha256": "a71074a74f3754cecc25e8c69e4490e08c7e14d97a5e2bb7f01d954d66e85bb4",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_on_11800.ogg",
+      "sha256": "04825a8ffa00213d46c921e5d51d84874da408f1417161ca1f59e2f202ae61b7",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_on_4600.ogg",
+      "sha256": "da81f887154ff8aa4089efa4ff78e0d1eaaf5069f02fdc835b925db79c8979f1",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_on_6400.ogg",
+      "sha256": "a25a1921cf86095ad54c84a7bd760e218b04a760a36d6230d44e3f26f165c8b2",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_ext_on_8200.ogg",
+      "sha256": "ef57196c6cba49895da6db049ff02daeab8f2cde98fe8f49e69a9cdf06b64b5b",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_off_10200.ogg",
+      "sha256": "43b03a3ed4da5c251c48fd4bca870c8200b15eac741de8ac1c5ba5dbf68d9c56",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_off_11800.ogg",
+      "sha256": "cbced05bc642fb76cc0f0bf45f61750115e8964d4c8bfcefa98705d61544d8f8",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_off_4600.ogg",
+      "sha256": "2afc1cbfb6e52751b1dead56fdf6065c9743b64ae3bcc97984c937fd4b19bd2f",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_off_6400.ogg",
+      "sha256": "dc45c023e0b5e02eef40eb2fe80ca820fa57b9b07c84bd3517b8370be13b9215",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_off_8200.ogg",
+      "sha256": "dbe213a708b7d915179c83b13dfa00aa878bf3952fe9cdca9492603e89272a00",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_on_10200.ogg",
+      "sha256": "9071d704d1e35fc3afe3afa86c9956d959582f58d6c2650efbe87ce6c775a101",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_on_11800.ogg",
+      "sha256": "912e4e70132de5a087eed95166d58355b908544e41d0c4df4ff6bd6ba53bb3c0",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_on_4600.ogg",
+      "sha256": "7cff87387206a047fd12b1e68a4949893966616b0ff2f79c815dbffe2b487af3",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_on_6400.ogg",
+      "sha256": "e0c6378bf7ff5462dc768d5fa0869f2bb727edcba81caff3ca07806dc1f3410f",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    },
+    {
+      "path": "cars/pitwall-lc26-recorded/audio/engine_int_on_8200.ogg",
+      "sha256": "a530a6a8ad36fe6cef557c6244414de4f5d8ffc14c2949a717a1113440843b84",
+      "source": "PITWALL supplied recording for LC26, derived audio",
+      "licence": "Redistribution authorised by PITWALL",
+      "authors": [
+        "PITWALL"
+      ]
+    }
+  ]
+}

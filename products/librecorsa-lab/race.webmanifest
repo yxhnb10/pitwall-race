@@ -1,0 +1,11 @@
+{
+  "name": "PITWALL RACE",
+  "short_name": "PITWALL",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "icons": [{"src": "./branding/pitwall-mark.webp", "type": "image/webp", "sizes": "any"}]
+}

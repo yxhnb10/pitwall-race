@@ -1,0 +1,903 @@
+{
+  "screen": {
+    "title": "Settings",
+    "dialogLabel": "Settings",
+    "detailLabel": "How many settings to show",
+    "simple": "Simple",
+    "advanced": "Advanced",
+    "close": "Close",
+    "categoriesLabel": "Settings categories",
+    "sectionsLabel": "{category} sections",
+    "paneLabel": "{category}: {tab}",
+    "noAdvancedHere": "No advanced settings on this page",
+    "moreInAdvanced": "More settings in Advanced",
+    "steeringInAdvanced": "Steering help is in Advanced",
+    "categories": {
+      "driving": "Driving",
+      "controls": "Controls",
+      "ffb": "Force feedback",
+      "display": "Display",
+      "audio": "Audio",
+      "profile": "Profile and data"
+    },
+    "tabs": {
+      "driving": {
+        "assists": "Assists",
+        "steering": "Steering help"
+      },
+      "controls": {
+        "device": "Device",
+        "keyboard": "Keyboard",
+        "controller": "Controller",
+        "wheel": "Wheel",
+        "touch": "Touch"
+      },
+      "ffb": {
+        "main": "Force feedback"
+      },
+      "display": {
+        "graphics": "Graphics",
+        "hud": "HUD",
+        "camera": "Camera",
+        "interface": "Interface",
+        "screens": "Screens"
+      },
+      "audio": {
+        "main": "Audio"
+      },
+      "profile": {
+        "driver": "Driver",
+        "account": "Account",
+        "data": "Data"
+      }
+    },
+    "prompts": {
+      "move": "Move",
+      "change": "Change",
+      "tabs": "Tabs",
+      "resetRow": "Reset row",
+      "showAdvanced": "Show advanced",
+      "showSimple": "Show simple",
+      "back": "Back"
+    }
+  },
+  "field": {
+    "resetRow": "Reset {setting} to the default",
+    "reset": "Reset",
+    "resetTitle": "Reset {card}?",
+    "resetConfirm": "Reset",
+    "resetBody": "Resets {what} to defaults.",
+    "resetBodyDefault": "Resets these settings to defaults.",
+    "showAdvanced": "Show advanced"
+  },
+  "values": {
+    "off": "Off",
+    "linear": "Linear",
+    "progressive": "Progressive {value}",
+    "aggressive": "Aggressive {value}",
+    "raw": "Raw",
+    "fullLock": "{value}, full lock"
+  },
+  "off": {
+    "triggerPedals": "Requires trigger pedals",
+    "touchScreen": "Requires a touch screen"
+  },
+  "rows": {
+    "assistLevel": {
+      "label": "Assist level",
+      "options": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "sim": "Sim"
+      },
+      "details": {
+        "beginner": "Full TC & ABS, racing line, steering assist",
+        "intermediate": "TC & ABS, racing line",
+        "sim": "No TC, no ABS, no racing line"
+      }
+    },
+    "assistPreset": {
+      "label": "Traction control & ABS",
+      "options": {
+        "pro": "Off",
+        "semi_pro": "TC + ABS",
+        "assisted": "Full"
+      }
+    },
+    "racingLine": {
+      "label": "Racing line",
+      "hint": "Key {key}"
+    },
+    "autoGearbox": {
+      "label": "Automatic gearbox",
+      "hint": "Manual keys: {up} / {down}"
+    },
+    "autoOvertake": {
+      "label": "Automatic Overtake",
+      "hint": "2026 F1: uses an earned Overtake on the straights, with less power than pressing {key}"
+    },
+    "autoClutch": {
+      "label": "Auto clutch",
+      "hint": "Prevents stalling; disable for manual clutch launches",
+      "off": {
+        "gearbox": "Requires manual gearbox",
+        "wheel": "Bind clutch under Controls > Wheel",
+        "controller": "Bind clutch under Controls > Controller",
+        "touch": "Unavailable with touch controls",
+        "keyboard": "Bind Clutch under Controls > Keyboard"
+      },
+      "overridden": {
+        "gearbox": "Temporarily overridden (requires manual gearbox); turn on to restore default",
+        "wheel": "Temporarily overridden (bind clutch under controls > wheel); turn on to restore default",
+        "controller": "Temporarily overridden (bind clutch under controls > controller); turn on to restore default",
+        "touch": "Temporarily overridden (unavailable with touch controls); turn on to restore default",
+        "keyboard": "Temporarily overridden (bind clutch under controls > keyboard); turn on to restore default"
+      }
+    },
+    "gamepadAssist": {
+      "label": "Controller steering assist",
+      "hint": "Limits lock to front tyre grip and catches slides"
+    },
+    "exitAssist": {
+      "label": "Throttle help",
+      "hint": "Modulates throttle on rear slip (keyboard, TC off)"
+    },
+    "brakeAssist": {
+      "label": "Brake help",
+      "hint": "Modulates brake on lock-up (keyboard, ABS off)"
+    },
+    "realism": {
+      "label": "Simulation realism"
+    },
+    "launch": {
+      "label": "Launch"
+    },
+    "ghost": {
+      "label": "Best-lap ghost"
+    },
+    "steeringPreset": {
+      "label": "Preset",
+      "custom": "Custom",
+      "options": {
+        "custom": "Custom"
+      }
+    },
+    "pedalAssistStrength": {
+      "label": "Pedal help strength",
+      "hint": "How early and how far Throttle help and Brake help ease the keys back"
+    },
+    "mouseSteer": {
+      "label": "Mouse steering",
+      "hint": "Key {key}"
+    },
+    "throttleRiseS": {
+      "label": "Throttle rise"
+    },
+    "brakeRiseS": {
+      "label": "Brake rise"
+    },
+    "steerRiseS": {
+      "label": "Steering smoothing",
+      "hint": "Lower is sharper"
+    },
+    "steerReturnS": {
+      "label": "Steering return"
+    },
+    "halfThrottle": {
+      "label": "Half throttle"
+    },
+    "halfBrake": {
+      "label": "Half brake"
+    },
+    "rumble": {
+      "label": "Vibration"
+    },
+    "steeringRate": {
+      "label": "Steering speed"
+    },
+    "deadzone": {
+      "label": "Inner dead zone"
+    },
+    "outerDeadzone": {
+      "label": "Outer dead zone"
+    },
+    "linearity": {
+      "label": "Stick linearity",
+      "hint": "Above 1 softens centre"
+    },
+    "throttleGamma": {
+      "label": "Throttle curve",
+      "hint": "Above 1 softens low input"
+    },
+    "brakeGamma": {
+      "label": "Brake curve",
+      "hint": "Above 1 softens light braking"
+    },
+    "stickPedalDeadzone": {
+      "label": "Pedal stick dead zone",
+      "off": "Requires stick pedals"
+    },
+    "triggerRumble": {
+      "label": "Trigger rumble",
+      "hint": "Slip, ABS and wheelspin feedback in triggers"
+    },
+    "triggerSlipAlwaysOn": {
+      "label": "Trigger slip with ABS/TC on",
+      "off": "Requires Trigger rumble"
+    },
+    "steerDeadzone": {
+      "label": "Centre dead zone"
+    },
+    "steerSmoothingS": {
+      "label": "Input filter"
+    },
+    "wheelBrakeGamma": {
+      "label": "Brake curve",
+      "hint": "1.0 for load cell · 1.3 to 1.6 for potentiometers"
+    },
+    "touchMode": {
+      "label": "Touch controls",
+      "options": {
+        "auto": "Auto",
+        "on": "On",
+        "off": "Off"
+      }
+    },
+    "touchLayout": {
+      "label": "Touch style",
+      "hint": "Analogue drag sliders or digital buttons",
+      "off": "Touch controls are off",
+      "options": {
+        "sliders": "Sliders",
+        "buttons": "Buttons"
+      }
+    },
+    "tiltSteer": {
+      "label": "Tilt to steer"
+    },
+    "tiltRangeDeg": {
+      "label": "Tilt range",
+      "off": "Requires Tilt to steer"
+    },
+    "ffbEnabled": {
+      "label": "Force feedback"
+    },
+    "ffbGain": {
+      "label": "Strength",
+      "hintPerCar": "Overridden by per-car gain ({gain}) below"
+    },
+    "ffbDamping": {
+      "label": "Damping"
+    },
+    "ffbKerb": {
+      "label": "Kerb vibration"
+    },
+    "ffbAbs": {
+      "label": "ABS vibration"
+    },
+    "ffbSlip": {
+      "label": "Slip vibration",
+      "hint": "WebHID only"
+    },
+    "ffbShift": {
+      "label": "Shift warning",
+      "hint": "WebHID only"
+    },
+    "ffbCurve": {
+      "label": "Force curve",
+      "hint": "Negative lifts low forces · positive reserves peak headroom"
+    },
+    "ffbMinForce": {
+      "label": "Minimum force",
+      "hint": "Eliminates centre deadzone",
+      "hintPerCar": "Overridden by per-car minimum force"
+    },
+    "ffbFilterS": {
+      "label": "Smoothing"
+    },
+    "ffbDownforceComp": {
+      "label": "Downforce compensation",
+      "hint": "Reduces high-speed aero clipping"
+    },
+    "ffbFriction": {
+      "label": "Friction",
+      "hint": "Hardware wheel effect"
+    },
+    "ffbInertia": {
+      "label": "Inertia",
+      "hint": "Hardware wheel effect"
+    },
+    "ffbCollisionGuard": {
+      "label": "Collision protection",
+      "hint": "Caps impact force spikes"
+    },
+    "revLeds": {
+      "label": "Rev lights"
+    },
+    "quality": {
+      "label": "Quality",
+      "options": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      },
+      "details": {
+        "low": "No shadows or bloom, lower res",
+        "medium": "Shadows, no bloom",
+        "mediumTouch": "Shadows, no bloom or MSAA",
+        "high": "Full effects",
+        "highTouch": "Full effects except MSAA"
+      }
+    },
+    "sharpLow": {
+      "label": "Sharp Low",
+      "hint": "Draws Low at Medium resolution",
+      "hintAuto": "Draws Low at Medium resolution; auto quality can turn it off",
+      "off": "Needs Quality set to Low"
+    },
+    "renderScale": {
+      "label": "Render resolution"
+    },
+    "sharpen": {
+      "label": "Sharpen",
+      "hint": "Crisps edges and tarmac after scaling"
+    },
+    "fpsCap": {
+      "label": "Frame rate",
+      "hint": "30 fps lowers heat on mobile",
+      "options": {
+        "full": "Full",
+        "fps30": "30 fps"
+      }
+    },
+    "autoQuality": {
+      "label": "Automatic quality",
+      "hint": "Steps down on sustained frame drops",
+      "hintLowered": "Scaled down: {what}"
+    },
+    "autoQualityMinScale": {
+      "label": "Lowest resolution",
+      "hint": "Automatic quality never drops Render resolution below this",
+      "hintLow": "Resolution stays put; Low has no effects to drop",
+      "hintEffects": "Resolution stays put; only effects step down",
+      "off": "Needs Automatic quality on"
+    },
+    "driverBody": {
+      "label": "Driver body"
+    },
+    "hudScale": {
+      "label": "Size"
+    },
+    "deltaBar": {
+      "label": "Delta bar"
+    },
+    "lapSummary": {
+      "label": "Lap summary"
+    },
+    "virtualMirror": {
+      "label": "Mirror",
+      "options": {
+        "auto": "Auto",
+        "always": "Always",
+        "off": "Off"
+      }
+    },
+    "radar": {
+      "label": "Proximity radar"
+    },
+    "showPlayerNames": {
+      "label": "Player nameplates"
+    },
+    "preRaceShow": {
+      "label": "Career pre-race show",
+      "hint": "Before each career round: the circuit, the weather, the tyres and the grid, set to music. Space skips it, Enter starts."
+    },
+    "fullPodium": {
+      "label": "Full-screen podium",
+      "hint": "After an AI race: the top three on the podium, the top ten and the fastest lap, before the results. Any key closes it."
+    },
+    "raceEventCards": {
+      "label": "Race event cards",
+      "hint": "In AI races: a driver card when a car wins, takes the lead, sets the fastest lap, pits or retires, and a strip on a close battle with its forecast."
+    },
+    "boardWidget": {
+      "label": "Lap board",
+      "options": {
+        "lapEnd": "At lap end",
+        "open": "Open",
+        "closed": "Closed"
+      }
+    },
+    "engineeringTelemetry": {
+      "label": "Suspension & aero telemetry",
+      "hint": "Live wheel grip, bumpstop travel, ride height, aero balance and diff lock"
+    },
+    "inputTrace": {
+      "label": "Input trace"
+    },
+    "towerGaps": {
+      "label": "Timing tower gaps",
+      "options": {
+        "interval": "Interval",
+        "leader": "To leader"
+      }
+    },
+    "mapMode": {
+      "label": "Map mode",
+      "options": {
+        "full": "Full lap",
+        "local": "Zoomed"
+      }
+    },
+    "splitGaps": {
+      "label": "Split gaps"
+    },
+    "mfdAutoCollapse": {
+      "label": "MFD auto-fold"
+    },
+    "camera": {
+      "label": "Default view",
+      "hint": "Key {key}"
+    },
+    "cockpitFovDeg": {
+      "label": "Field of view",
+      "hintCarOwn": "Using each car's default",
+      "hintCarDefault": "Car default: {degrees}°",
+      "valueCar": "{value}° (car)",
+      "offTrueFov": "Set by True field of view in Screens"
+    },
+    "headMovement": {
+      "label": "Head movement",
+      "options": {
+        "natural": "Natural",
+        "static": "Locked"
+      }
+    },
+    "language": {
+      "label": "Language",
+      "options": {
+        "auto": "Automatic"
+      },
+      "details": {
+        "auto": "Your browser's language"
+      }
+    },
+    "speedUnit": {
+      "label": "Speed"
+    },
+    "temperatureUnit": {
+      "label": "Temperature"
+    },
+    "pressureUnit": {
+      "label": "Tyre pressure"
+    },
+    "uiScale": {
+      "label": "Interface size"
+    },
+    "palette": {
+      "label": "Colour-blind palette",
+      "options": {
+        "standard": "Standard",
+        "protan": "Red-weak",
+        "deutan": "Green-weak",
+        "tritan": "Blue-weak"
+      },
+      "details": {
+        "protan": "Protanopia and protanomaly",
+        "deutan": "Deuteranopia and deuteranomaly",
+        "tritan": "Tritanopia and tritanomaly"
+      }
+    },
+    "volume": {
+      "label": "Master volume"
+    },
+    "kerbs": {
+      "label": "Kerbs"
+    },
+    "muted": {
+      "label": "Mute",
+      "hint": "Key {key}"
+    },
+    "drsBeep": {
+      "label": "DRS beeps"
+    },
+    "shiftBeep": {
+      "label": "Shift beep"
+    },
+    "spotter": {
+      "label": "Spotter",
+      "hint": "A voice calls the cars alongside you: car left, car right, three wide, clear",
+      "off": "Spotter is off"
+    },
+    "spotterVolume": {
+      "label": "Spotter volume"
+    },
+    "spotterVoice": {
+      "label": "Spotter voice"
+    },
+    "spotterRadio": {
+      "label": "Radio sound",
+      "hint": "The spotter sounds like a team radio, with a click before each call"
+    },
+    "musicOn": {
+      "label": "Music"
+    },
+    "menuMusic": {
+      "label": "Menu music"
+    },
+    "raceMusicOn": {
+      "label": "Music while driving"
+    },
+    "raceMusic": {
+      "label": "Race music",
+      "hint": "Skip track: {key}",
+      "off": "Music while driving is off"
+    },
+    "replayMusic": {
+      "label": "Results & replay music"
+    },
+    "autoUpload": {
+      "label": "Auto-upload best laps"
+    },
+    "telemetryOut": {
+      "label": "UDP telemetry",
+      "hint": "Sends live telemetry to local bridge (dashboards, bass shakers)"
+    },
+    "practiceDamage": {
+      "label": "Practice damage",
+      "hints": {
+        "off": "No damage in practice or a time trial",
+        "reduced": "Half the damage; a wrecked car restarts a flying lap, repaired",
+        "full": "Race damage; a wrecked car restarts a flying lap, repaired"
+      }
+    },
+    "screensMode": {
+      "label": "Screens",
+      "hint": "Three screens side by side each show their own view, with the menus and HUD on the centre one. Span the game across them with NVIDIA Surround or AMD Eyefinity.",
+      "options": {
+        "single": "One",
+        "triple": "Three"
+      }
+    },
+    "screenSize": {
+      "label": "Screen size",
+      "hint": "The diagonal of one screen's picture, as it was sold",
+      "value": "{value} in"
+    },
+    "screenDistance": {
+      "label": "Distance to screen",
+      "hint": "From your eyes to the centre screen, measured straight on"
+    },
+    "screenBezel": {
+      "label": "Bezel",
+      "hint": "One screen's frame beside its picture. 0 when Surround or Eyefinity already corrects for the frames, below 0 for strips that hide them"
+    },
+    "sideAngle": {
+      "label": "Side screen angle",
+      "hint": "How far the side screens turn in from the centre one. At {degrees}° their middles face your eyes",
+      "valueFacing": "{value}° (facing you)"
+    },
+    "eyeHeight": {
+      "label": "Eye height",
+      "hint": "Your eyes above (+) or below (−) the middle of the screens"
+    },
+    "trueFov": {
+      "label": "True field of view",
+      "hint": "The driver's views show exactly what your screens frame from where you sit. Off: the Field of view in Camera"
+    },
+    "sideScale": {
+      "label": "Side screen resolution",
+      "hint": "Less detail on the side screens, where your eyes take in less of it, for more frames per second"
+    },
+    "screens": {
+      "tripleOnly": "Only with three screens"
+    }
+  },
+  "driving": {
+    "drivingAids": "Driving aids",
+    "pedalHelp": "Pedal help",
+    "onTrack": "On track",
+    "keyboardSteering": "Keyboard steering",
+    "controllerSteering": "Controller steering"
+  },
+  "controls": {
+    "activeDevice": "Active device",
+    "quickSetup": "Quick setup",
+    "runSetupWizard": "Run setup wizard",
+    "runSetup": "Run setup",
+    "touch": "Touch"
+  },
+  "display": {
+    "layout": {
+      "title": "Layout",
+      "resetWhat": "the HUD layout"
+    },
+    "placement": {
+      "title": "Size and position",
+      "resetWhat": "the HUD size and this layout's panel positions",
+      "edit": "Panel positions",
+      "editHint": "Move and resize this layout's panels on the live HUD.",
+      "editButton": "Edit layout"
+    },
+    "graphics": {
+      "title": "Graphics",
+      "vr": "VR",
+      "vrOff": "Requires WebXR headset",
+      "experimental": "Experimental",
+      "inVr": "In VR",
+      "enterVr": "Enter VR"
+    },
+    "hud": {
+      "title": "What the HUD shows"
+    },
+    "camera": {
+      "title": "Camera",
+      "freeCamera": "Free camera",
+      "freeCameraHint": "Drag look · WASD fly · Q/E height · Scroll speed · R reset",
+      "freeCameraUnbound": "Unbound",
+      "tvCamera": "Trackside TV",
+      "tvCameraUnbound": "Unbound",
+      "adjustSeat": "Adjust seat",
+      "adjustSeatHint": "Hold {key} or {button} on track",
+      "adjustSeatOff": "Available while driving (hold {key} or {button})",
+      "adjust": "Adjust",
+      "resetSeats": "Reset seat positions",
+      "resetSeatsOff": "Already at default",
+      "resetSeatsButton": "Reset",
+      "resetSeatsTitle": "Reset seat positions?",
+      "resetSeatsConfirm": "Reset all",
+      "resetSeatsBody": "Resets cockpit and dash seat offsets for all cars."
+    },
+    "interface": {
+      "language": "Language",
+      "units": "Units",
+      "sizeColour": "Size and colour"
+    },
+    "screens": {
+      "title": "Screens",
+      "viewTitle": "View",
+      "diagramTitle": "Seen from above",
+      "diagramLabel": "Your screens seen from above, with what each one shows",
+      "picture": "One screen: {width} × {height} cm",
+      "trueFov": "True field of view: {degrees}°",
+      "total": "Across three screens: {degrees}°",
+      "useFov": "Use {degrees}°",
+      "useFovHint": "Sets Field of view to what your screen frames from where you sit",
+      "fovNow": "Field of view now: {degrees}°",
+      "notWide": "This window is not three screens wide. Span the game across all three (NVIDIA Surround or AMD Eyefinity, then full screen) to give each its own view.",
+      "looksTriple": "This window looks like three screens side by side. Choose Three to give each screen its own view."
+    }
+  },
+  "audio": {
+    "sound": "Sound",
+    "music": "Music",
+    "menuTracks": "Menu tracks",
+    "raceTracks": "Race tracks",
+    "resultsTracks": "Results and replay tracks",
+    "cockpitCues": "Cockpit cues"
+  },
+  "profile": {
+    "driver": {
+      "title": "Driver",
+      "name": "Name",
+      "code": "Code",
+      "colour": "Colour",
+      "colourGroup": "Colour",
+      "otherColour": "Other colour",
+      "colours": {
+        "red": "Red",
+        "teal": "Teal",
+        "orange": "Orange",
+        "blue": "Blue",
+        "racingGreen": "Racing green",
+        "navy": "Navy",
+        "silver": "Silver",
+        "lime": "Lime"
+      }
+    },
+    "stats": {
+      "title": "Your stats",
+      "note": "Every session added up. Only you see these.",
+      "timeDriven": "Time driven",
+      "distance": "Distance",
+      "races": "Races",
+      "wins": "Wins",
+      "podiums": "Podiums",
+      "fastestLaps": "Fastest laps",
+      "averageFinish": "Average finish",
+      "retirements": "Retirements",
+      "mostDrivenCar": "Most driven car",
+      "mostDrivenCircuit": "Most driven circuit",
+      "none": "None yet",
+      "hoursMinutes": "{hours} h {minutes} min",
+      "minutes": "{minutes} min",
+      "km": "{km} km"
+    },
+    "data": {
+      "driverKey": "Driver key",
+      "identityKey": "Identity key",
+      "identityKeyHint": "Signs online laps. Back up to use on another browser",
+      "save": "Save",
+      "load": "Load",
+      "telemetry": "Telemetry",
+      "udpPort": "UDP port",
+      "udpPortField": "UDP port",
+      "portConflict": "Port {port} conflicts with {app} (default {defaultPort})",
+      "portOff": "Requires UDP telemetry",
+      "reset": "Reset",
+      "resetAll": "Reset all settings",
+      "resetAllHint": "Restores default controls, assists, display and audio",
+      "resetAllButton": "Reset",
+      "resetAllTitle": "Reset all settings?",
+      "resetAllConfirm": "Reset all",
+      "resetAllBody": "Resets all settings, bindings and calibration to defaults. Profile, setups and lap times stay.",
+      "clear": "Clear saved data",
+      "clearHint": "Deletes local settings, driver key, laps, ghosts and setups",
+      "clearButton": "Clear",
+      "clearTitle": "Clear saved data?",
+      "clearConfirm": "Clear everything",
+      "clearBody": "Permanently removes all settings, driver key, laps, ghosts and setups from this browser, then reloads. A signed-in device is signed out of its account first; the account and its cloud save stay."
+    }
+  },
+  "hudPicker": {
+    "label": "HUD layout",
+    "thirdParty": "Third-party",
+    "thirdPartyNote": "Recreated from other open-source HUD projects, credited to their authors.",
+    "touchNote": "Phones always use Touch HUD.",
+    "description": "{detail}. By {author}",
+    "descriptionSite": "{detail}. By {author} · {site}",
+    "sourceLink": "{layout} source, by {author} (opens in a new tab)",
+    "siteLink": "{site}, {author}'s site (opens in a new tab)"
+  },
+  "account": {
+    "checking": "Checking your account",
+    "unavailable": "Accounts are not available right now. Try again later.",
+    "deleted": "The account is deleted.",
+    "deletedLaps": "The account and its laps are deleted.",
+    "page": {
+      "intro": "Accounts are optional. An account keeps your driver names and save on every device, and no email is collected. Sign in here to see what your account holds, or to delete it.",
+      "privacy": "What an account stores is on the <link>privacy page</link>."
+    },
+    "signedOut": {
+      "titlePage": "Sign in",
+      "title": "Account",
+      "description": "Sign in to keep your driver names and save on every device. No email is collected.",
+      "codeLabel": "Use a code from another device",
+      "codeHint": "On a device that is signed in, choose Show a code, then type it here",
+      "enterCode": "Enter a code",
+      "signInWith": "Sign in with",
+      "oauthHint": "Opens their sign-in page, then comes back here",
+      "passkeyHint": "A passkey on this device, a phone or a security key",
+      "passkey": "Passkey",
+      "createLabel": "Create an account with a passkey",
+      "createHint": "No other sign-in needed",
+      "create": "Create",
+      "needsBrowserCode": "{providers} sign-in needs a browser. Sign in at librecorsa.org/account, choose Show a code, and type it here.",
+      "needsBrowser": "{providers} sign-in needs a browser."
+    },
+    "signedIn": {
+      "yourAccount": "Your account",
+      "signedInWith": "Signed in with {ways}",
+      "combineLabel": "Saves to combine",
+      "combineHint": "This device and the account both have a save",
+      "choose": "Choose",
+      "save": "Save",
+      "syncing": "Syncing now",
+      "synced": "Synced {ago}",
+      "cloudWritten": "The cloud save was written {ago}",
+      "notSynced": "Not synced yet",
+      "syncNow": "Sync now",
+      "signOut": "Sign out",
+      "signOutHint": "This device keeps its save. It posts laps under your names again once you sign in",
+      "lastWay": "The last way in can’t be removed. Delete the account instead."
+    },
+    "names": {
+      "title": "Driver names",
+      "description": "Every device on this account can post laps under these names. They stay yours while the account exists.",
+      "lastLap": "Last lap {ago}",
+      "noLaps": "No laps yet",
+      "none": "No driver names yet. The name you post your first lap under joins the account.",
+      "elsewhere": "{count, plural, one {{names} is on another account.} other {{names} are on another account.}} To combine the two, add that account’s sign-in below."
+    },
+    "ways": {
+      "title": "Ways to sign in",
+      "description": "Only the account’s id at each is kept: no email, user name or picture.",
+      "added": "Added {date}",
+      "addedUsed": "Added {date}, used {ago}",
+      "notAdded": "Not added",
+      "remove": "Remove",
+      "add": "Add",
+      "passkeyName": "Passkey added {date}",
+      "used": "Used {ago}",
+      "addPasskey": "Add a passkey",
+      "addPasskeyHint": "Signs in with this device’s screen lock, a phone or a security key",
+      "combinePasskey": "Combine with an account that has a passkey",
+      "combinePasskeyHint": "Its names, devices and save join this account",
+      "usePasskey": "Use passkey",
+      "desktopOthers": "Other sign-ins can be added at librecorsa.org/account in a browser."
+    },
+    "devices": {
+      "title": "Devices",
+      "description": "The browsers and apps signed in to this account.",
+      "thisBrowser": "This browser",
+      "notJoined": "A device that hasn’t joined yet",
+      "thisDevice": "This device",
+      "seen": "Signed in {date}, last seen {ago}",
+      "signOut": "Sign out"
+    },
+    "keys": {
+      "title": "Driver keys",
+      "description": "Each device signs its laps with its own driver key. Every key here may post under the account’s names.",
+      "fallback": "Driver key {id}",
+      "added": "Added {date}",
+      "addedLap": "Added {date}, last lap {ago}",
+      "none": "No driver keys yet. A device adds its key when it joins the account."
+    },
+    "remove": {
+      "identityTitle": "Remove the {provider} sign-in?",
+      "identityBody": "{provider} no longer signs in to this account. You can add it again later.",
+      "passkeyTitle": "Remove this passkey?",
+      "passkeyBody": "It no longer signs in to this account. You can also delete it from the device or password manager that keeps it.",
+      "keyTitle": "Remove this driver key?",
+      "keyBody": "Laps from {label} no longer post under the account’s names. Its laps already on the boards stay.",
+      "confirm": "Remove"
+    },
+    "delete": {
+      "title": "Delete account",
+      "label": "Delete this account",
+      "hint": "Deletes its sign-ins and cloud save. You choose whether your laps stay",
+      "button": "Delete",
+      "question": "Delete this account?",
+      "confirm": "Delete account",
+      "body": "This deletes the account, its sign-ins and its cloud save. What is saved on this device stays.",
+      "lapsGo": "Your driver names come off the boards with their laps, race results and badges, and are free for anyone to take.",
+      "lapsStay": "Your driver names and laps stay on the boards. Without an account, a name lapses after six months without a lap.",
+      "tick": "Also remove my laps and race results from the boards"
+    },
+    "join": {
+      "notNow": "Not now",
+      "join": "Join",
+      "joining": "Joining… This device’s save is syncing with the account. It can take a moment.",
+      "body": "This device’s driver names and save become part of that account. Not now signs this device out.",
+      "codeBody": "This device’s driver names and save become part of that account."
+    },
+    "firstSync": {
+      "title": "Combine the two saves?",
+      "combine": "Combine",
+      "useCloud": "Use the cloud save",
+      "keepLocal": "Keep this device’s save",
+      "notNow": "Not now",
+      "intro": "This device and the account both have a save.",
+      "thisDevice": "This device",
+      "cloud": "Cloud save",
+      "bestLaps": "{count, plural, one {<n>#</n> best lap} other {<n>#</n> best laps}}",
+      "setups": "{count, plural, one {<n>#</n> saved setup} other {<n>#</n> saved setups}}",
+      "races": "{count, plural, one {<n>#</n> race} other {<n>#</n> races}}",
+      "savedAgoOn": "Saved {ago} on {device}",
+      "savedAgo": "Saved {ago}",
+      "savedOn": "Saved on {device}",
+      "combineExplain": "<b>Combine.</b> Keeps both. Where both changed the same thing, the newer change wins.",
+      "cloudExplain": "<b>Use the cloud save.</b> This device takes the account’s settings, setups and race history. Its own are replaced.",
+      "localExplain": "<b>Keep this device’s save.</b> The account takes this device’s settings, setups and race history. Other devices get them at their next start.",
+      "bestLapsKept": "Best laps from both are always kept."
+    },
+    "code": {
+      "title": "Use a code from another device",
+      "how": "On a device that is signed in, open Settings, then Profile and data, then Account, and choose Show a code.",
+      "label": "Code",
+      "continue": "Continue",
+      "format": "A code is 8 letters and numbers, like ABCD-EFGH"
+    },
+    "showCode": {
+      "label": "Show a code for another device",
+      "hint": "Signs another device in to this account, such as the desktop app",
+      "hide": "Hide",
+      "new": "New code",
+      "show": "Show a code",
+      "aria": "Code {code}",
+      "left": "{minutes, plural, =0 {Less than a minute left. It works once.} one {# minute left. It works once.} other {# minutes left. It works once.}}",
+      "expired": "This code has run out. Choose New code for another.",
+      "how": "On the other device, open Settings, then Profile and data, then Account. Choose Use a code from another device and type this code."
+    }
+  }
+}

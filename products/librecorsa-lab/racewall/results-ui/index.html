@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101216">
+  <title>联赛成绩 · PITWALL</title>
+  <link rel="stylesheet" href="results.css">
+</head>
+<body>
+  <header><a href="/drive/" aria-label="PITWALL 比赛服">PITWALL <i>/</i> RACE</a><a href="/drive/">返回比赛服</a></header>
+  <main>
+    <p class="overline">比赛服　/　车手中心</p>
+    <h1>联赛成绩</h1>
+    <p role="status" id="status">正在核对参赛身份…</p>
+    <form id="login" action="/auth/pitwall/driver-start" method="post" hidden>
+      <input type="hidden" name="page" value="results">
+      <button type="submit">使用 PITWALL 通行令牌登录</button>
+    </form>
+    <section id="results" hidden>
+      <div class="bar"><h2>我的场次</h2><button id="reload" type="button">刷新</button></div>
+      <select id="sessions" aria-label="已参加的场次"></select>
+      <article id="record" hidden>
+        <h3 id="driver"></h3>
+        <dl id="stats"></dl>
+        <details id="events"><summary>本场裁判记录</summary><ol id="notes"></ol></details>
+        <h3>申诉与复核</h3>
+        <ol id="reviews"></ol>
+        <form id="appeal">
+          <label for="reason">说明争议的圈次、位置、涉及车手和需要复核的判罚。</label>
+          <textarea id="reason" rows="3" maxlength="500" required></textarea>
+          <button type="submit">提交申诉</button>
+        </form>
+        <p role="status" id="reply"></p>
+      </article>
+      <div class="bar"><h2>赛季积分</h2><select id="year" aria-label="选择赛季"></select></div>
+      <div class="boards"><section><h3>车手</h3><div id="drivers"></div></section><section><h3>车队</h3><div id="teams"></div></section></div>
+      <h2>赛历 <small>北京时间</small></h2>
+      <ol id="calendar"></ol>
+    </section>
+  </main>
+  <script type="module" src="results.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+{
+  "source": "Engine recording provided by PITWALL, adapted for LC26",
+  "sampleRate": 48000,
+  "loopSeconds": 1.2,
+  "engine": {
+    "ext": [
+      {
+        "file": "engine_ext_on_4600.ogg",
+        "layer": "on",
+        "rpm": 4600,
+        "channels": 1,
+        "rms": 0.128
+      },
+      {
+        "file": "engine_ext_off_4600.ogg",
+        "layer": "off",
+        "rpm": 4600,
+        "channels": 1,
+        "rms": 0.074
+      },
+      {
+        "file": "engine_ext_on_6400.ogg",
+        "layer": "on",
+        "rpm": 6400,
+        "channels": 1,
+        "rms": 0.128
+      },
+      {
+        "file": "engine_ext_off_6400.ogg",
+        "layer": "off",
+        "rpm": 6400,
+        "channels": 1,
+        "rms": 0.074
+      },
+      {
+        "file": "engine_ext_on_8200.ogg",
+        "layer": "on",
+        "rpm": 8200,
+        "channels": 1,
+        "rms": 0.128
+      },
+      {
+        "file": "engine_ext_off_8200.ogg",
+        "layer": "off",
+        "rpm": 8200,
+        "channels": 1,
+        "rms": 0.074
+      },
+      {
+        "file": "engine_ext_on_10200.ogg",
+        "layer": "on",
+        "rpm": 10200,
+        "channels": 1,
+        "rms": 0.128
+      },
+      {
+        "file": "engine_ext_off_10200.ogg",
+        "layer": "off",
+        "rpm": 10200,
+        "channels": 1,
+        "rms": 0.074
+      },
+      {
+        "file": "engine_ext_on_11800.ogg",
+        "layer": "on",
+        "rpm": 11800,
+        "channels": 1,
+        "rms": 0.128
+      },
+      {
+        "file": "engine_ext_off_11800.ogg",
+        "layer": "off",
+        "rpm": 11800,
+        "channels": 1,
+        "rms": 0.074
+      }
+    ],
+    "int": [
+      {
+        "file": "engine_int_on_4600.ogg",
+        "layer": "on",
+        "rpm": 4600,
+        "channels": 1,
+        "rms": 0.136
+      },
+      {
+        "file": "engine_int_off_4600.ogg",
+        "layer": "off",
+        "rpm": 4600,
+        "channels": 1,
+        "rms": 0.082
+      },
+      {
+        "file": "engine_int_on_6400.ogg",
+        "layer": "on",
+        "rpm": 6400,
+        "channels": 1,
+        "rms": 0.136
+      },
+      {
+        "file": "engine_int_off_6400.ogg",
+        "layer": "off",
+        "rpm": 6400,
+        "channels": 1,
+        "rms": 0.082
+      },
+      {
+        "file": "engine_int_on_8200.ogg",
+        "layer": "on",
+        "rpm": 8200,
+        "channels": 1,
+        "rms": 0.136
+      },
+      {
+        "file": "engine_int_off_8200.ogg",
+        "layer": "off",
+        "rpm": 8200,
+        "channels": 1,
+        "rms": 0.082
+      },
+      {
+        "file": "engine_int_on_10200.ogg",
+        "layer": "on",
+        "rpm": 10200,
+        "channels": 1,
+        "rms": 0.136
+      },
+      {
+        "file": "engine_int_off_10200.ogg",
+        "layer": "off",
+        "rpm": 10200,
+        "channels": 1,
+        "rms": 0.082
+      },
+      {
+        "file": "engine_int_on_11800.ogg",
+        "layer": "on",
+        "rpm": 11800,
+        "channels": 1,
+        "rms": 0.136
+      },
+      {
+        "file": "engine_int_off_11800.ogg",
+        "layer": "off",
+        "rpm": 11800,
+        "channels": 1,
+        "rms": 0.082
+      }
+    ]
+  },
+  "turbo": [],
+  "transmission": [],
+  "oneshots": [],
+  "silentEvents": [
+    "limiter",
+    "blowoff"
+  ],
+  "shift": {
+    "style": "sequential",
+    "cutS": 0.028,
+    "sequentialEnvelope": {
+      "onFloor": 0.76,
+      "offFloor": 0.88
+    }
+  },
+  "throttleCurve": {
+    "ext": [
+      [
+        0,
+        0
+      ],
+      [
+        0.22,
+        0.13
+      ],
+      [
+        0.56,
+        0.54
+      ],
+      [
+        0.83,
+        0.83
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "int": [
+      [
+        0,
+        0
+      ],
+      [
+        0.22,
+        0.15
+      ],
+      [
+        0.56,
+        0.58
+      ],
+      [
+        0.83,
+        0.87
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  }
+}

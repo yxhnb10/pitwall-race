@@ -1,0 +1,903 @@
+{
+  "screen": {
+    "title": "Paramètres",
+    "dialogLabel": "Paramètres",
+    "detailLabel": "Nombre de paramètres à afficher",
+    "simple": "Simple",
+    "advanced": "Avancé",
+    "close": "Fermer",
+    "categoriesLabel": "Catégories de paramètres",
+    "sectionsLabel": "Sections de {category}",
+    "paneLabel": "{category} : {tab}",
+    "noAdvancedHere": "Aucun paramètre avancé sur cette page",
+    "moreInAdvanced": "Plus de paramètres dans Avancé",
+    "steeringInAdvanced": "L’aide à la direction est dans Avancé",
+    "categories": {
+      "driving": "Conduite",
+      "controls": "Commandes",
+      "ffb": "Force Feedback",
+      "display": "Affichage",
+      "audio": "Audio",
+      "profile": "Profil et données"
+    },
+    "tabs": {
+      "driving": {
+        "assists": "Aides",
+        "steering": "Aide à la direction"
+      },
+      "controls": {
+        "device": "Périphérique",
+        "keyboard": "Clavier",
+        "controller": "Manette",
+        "wheel": "Volant",
+        "touch": "Tactile"
+      },
+      "ffb": {
+        "main": "Force Feedback"
+      },
+      "display": {
+        "graphics": "Graphismes",
+        "hud": "HUD",
+        "camera": "Caméra",
+        "interface": "Interface",
+        "screens": "Écrans"
+      },
+      "audio": {
+        "main": "Audio"
+      },
+      "profile": {
+        "driver": "Pilote",
+        "account": "Compte",
+        "data": "Données"
+      }
+    },
+    "prompts": {
+      "move": "Déplacer",
+      "change": "Modifier",
+      "tabs": "Onglets",
+      "resetRow": "Réinitialiser la ligne",
+      "showAdvanced": "Afficher Avancé",
+      "showSimple": "Afficher Simple",
+      "back": "Retour"
+    }
+  },
+  "field": {
+    "resetRow": "Réinitialiser {setting} à la valeur par défaut",
+    "reset": "Réinitialiser",
+    "resetTitle": "Réinitialiser {card} ?",
+    "resetConfirm": "Réinitialiser",
+    "resetBody": "Remet {what} par défaut.",
+    "resetBodyDefault": "Remet ces paramètres par défaut.",
+    "showAdvanced": "Afficher Avancé"
+  },
+  "values": {
+    "off": "Désactivé",
+    "linear": "Linéaire",
+    "progressive": "Progressive {value}",
+    "aggressive": "Agressive {value}",
+    "raw": "Brut",
+    "fullLock": "{value}, braquage maximal"
+  },
+  "off": {
+    "triggerPedals": "Nécessite des pédales sur gâchettes",
+    "touchScreen": "Nécessite un écran tactile"
+  },
+  "rows": {
+    "assistLevel": {
+      "label": "Niveau d’aides",
+      "options": {
+        "beginner": "Débutant",
+        "intermediate": "Intermédiaire",
+        "sim": "Sim"
+      },
+      "details": {
+        "beginner": "TC et ABS complets, trajectoire idéale, aide à la direction",
+        "intermediate": "TC et ABS, trajectoire idéale",
+        "sim": "Sans TC, sans ABS, sans trajectoire idéale"
+      }
+    },
+    "assistPreset": {
+      "label": "Antipatinage et ABS",
+      "options": {
+        "pro": "Off",
+        "semi_pro": "TC + ABS",
+        "assisted": "Complet"
+      }
+    },
+    "racingLine": {
+      "label": "Trajectoire idéale",
+      "hint": "Touche {key}"
+    },
+    "autoGearbox": {
+      "label": "Boîte automatique",
+      "hint": "Touches manuelles : {up} / {down}"
+    },
+    "autoOvertake": {
+      "label": "Dépassement automatique",
+      "hint": "F1 2026 : utilise dans les lignes droites le Dépassement obtenu, avec moins de puissance qu’un appui sur {key}"
+    },
+    "autoClutch": {
+      "label": "Embrayage auto",
+      "hint": "Évite de caler ; à désactiver pour les départs à l’embrayage manuel",
+      "off": {
+        "gearbox": "Nécessite la boîte manuelle",
+        "wheel": "Assignez l’embrayage dans Commandes > Volant",
+        "controller": "Assignez l’embrayage dans Commandes > Manette",
+        "touch": "Indisponible avec les commandes tactiles",
+        "keyboard": "Assignez l’embrayage dans Commandes > Clavier"
+      },
+      "overridden": {
+        "gearbox": "Forcé temporairement (nécessite la boîte manuelle) ; activez pour restaurer la valeur par défaut",
+        "wheel": "Forcé temporairement (assignez l’embrayage dans commandes > volant) ; activez pour restaurer la valeur par défaut",
+        "controller": "Forcé temporairement (assignez l’embrayage dans commandes > manette) ; activez pour restaurer la valeur par défaut",
+        "touch": "Forcé temporairement (indisponible avec les commandes tactiles) ; activez pour restaurer la valeur par défaut",
+        "keyboard": "Forcé temporairement (assignez l’embrayage dans commandes > clavier) ; activez pour restaurer la valeur par défaut"
+      }
+    },
+    "gamepadAssist": {
+      "label": "Aide à la direction (manette)",
+      "hint": "Limite le braquage à l’adhérence des pneus avant et rattrape les glissades"
+    },
+    "exitAssist": {
+      "label": "Aide à l’accélérateur",
+      "hint": "Module l’accélérateur au patinage arrière (clavier, TC off)"
+    },
+    "brakeAssist": {
+      "label": "Aide au freinage",
+      "hint": "Module le frein au blocage (clavier, ABS off)"
+    },
+    "realism": {
+      "label": "Réalisme de la simulation"
+    },
+    "launch": {
+      "label": "Lancement"
+    },
+    "ghost": {
+      "label": "Fantôme du meilleur tour"
+    },
+    "steeringPreset": {
+      "label": "Préréglage",
+      "custom": "Personnalisé",
+      "options": {
+        "custom": "Personnalisé"
+      }
+    },
+    "pedalAssistStrength": {
+      "label": "Force de l’aide aux pédales",
+      "hint": "Quand et jusqu’où l’aide à l’accélérateur et l’aide au freinage relâchent les touches"
+    },
+    "mouseSteer": {
+      "label": "Direction à la souris",
+      "hint": "Touche {key}"
+    },
+    "throttleRiseS": {
+      "label": "Montée de l’accélérateur"
+    },
+    "brakeRiseS": {
+      "label": "Montée du frein"
+    },
+    "steerRiseS": {
+      "label": "Lissage de la direction",
+      "hint": "Plus bas = plus vif"
+    },
+    "steerReturnS": {
+      "label": "Retour de la direction"
+    },
+    "halfThrottle": {
+      "label": "Demi-accélérateur"
+    },
+    "halfBrake": {
+      "label": "Demi-frein"
+    },
+    "rumble": {
+      "label": "Vibrations"
+    },
+    "steeringRate": {
+      "label": "Vitesse de braquage"
+    },
+    "deadzone": {
+      "label": "Zone morte intérieure"
+    },
+    "outerDeadzone": {
+      "label": "Zone morte extérieure"
+    },
+    "linearity": {
+      "label": "Linéarité du stick",
+      "hint": "Au-dessus de 1, adoucit le centre"
+    },
+    "throttleGamma": {
+      "label": "Courbe d’accélérateur",
+      "hint": "Au-dessus de 1, adoucit les faibles entrées"
+    },
+    "brakeGamma": {
+      "label": "Courbe de frein",
+      "hint": "Au-dessus de 1, adoucit le freinage léger"
+    },
+    "stickPedalDeadzone": {
+      "label": "Zone morte du stick-pédales",
+      "off": "Nécessite des pédales sur stick"
+    },
+    "triggerRumble": {
+      "label": "Vibration des gâchettes",
+      "hint": "Retour du glissement, de l’ABS et du patinage des roues dans les gâchettes"
+    },
+    "triggerSlipAlwaysOn": {
+      "label": "Patinage aux gâchettes avec ABS/TC actifs",
+      "off": "Nécessite Vibration des gâchettes"
+    },
+    "steerDeadzone": {
+      "label": "Zone morte centrale"
+    },
+    "steerSmoothingS": {
+      "label": "Filtre d’entrée"
+    },
+    "wheelBrakeGamma": {
+      "label": "Courbe de frein",
+      "hint": "1,0 pour cellule de charge · 1,3 à 1,6 pour potentiomètres"
+    },
+    "touchMode": {
+      "label": "Commandes tactiles",
+      "options": {
+        "auto": "Auto",
+        "on": "Activées",
+        "off": "Désactivées"
+      }
+    },
+    "touchLayout": {
+      "label": "Style tactile",
+      "hint": "Curseurs analogiques à glisser ou boutons numériques",
+      "off": "Les commandes tactiles sont désactivées",
+      "options": {
+        "sliders": "Curseurs",
+        "buttons": "Boutons"
+      }
+    },
+    "tiltSteer": {
+      "label": "Inclinaison pour braquer"
+    },
+    "tiltRangeDeg": {
+      "label": "Plage d’inclinaison",
+      "off": "Nécessite Inclinaison pour braquer"
+    },
+    "ffbEnabled": {
+      "label": "Force Feedback"
+    },
+    "ffbGain": {
+      "label": "Force",
+      "hintPerCar": "Remplacée par la force par voiture ({gain}) ci-dessous"
+    },
+    "ffbDamping": {
+      "label": "Amortissement"
+    },
+    "ffbKerb": {
+      "label": "Vibration des vibreurs"
+    },
+    "ffbAbs": {
+      "label": "Vibration ABS"
+    },
+    "ffbSlip": {
+      "label": "Vibration de glissement",
+      "hint": "WebHID uniquement"
+    },
+    "ffbShift": {
+      "label": "Alerte de changement de rapport",
+      "hint": "WebHID uniquement"
+    },
+    "ffbCurve": {
+      "label": "Courbe de force",
+      "hint": "Négatif relève les faibles forces · positif garde une marge au pic"
+    },
+    "ffbMinForce": {
+      "label": "Force minimale",
+      "hint": "Supprime la zone morte centrale",
+      "hintPerCar": "Remplacée par la force minimale par voiture"
+    },
+    "ffbFilterS": {
+      "label": "Lissage"
+    },
+    "ffbDownforceComp": {
+      "label": "Compensation d’appui",
+      "hint": "Réduit la saturation aéro à haute vitesse"
+    },
+    "ffbFriction": {
+      "label": "Frottement",
+      "hint": "Effet matériel du volant"
+    },
+    "ffbInertia": {
+      "label": "Inertie",
+      "hint": "Effet matériel du volant"
+    },
+    "ffbCollisionGuard": {
+      "label": "Protection contre les chocs",
+      "hint": "Limite les pics de force à l’impact"
+    },
+    "revLeds": {
+      "label": "Témoins de régime"
+    },
+    "quality": {
+      "label": "Qualité",
+      "options": {
+        "low": "Basse",
+        "medium": "Moyenne",
+        "high": "Élevée"
+      },
+      "details": {
+        "low": "Sans ombres ni bloom, résolution réduite",
+        "medium": "Ombres, sans bloom",
+        "mediumTouch": "Ombres, sans bloom ni MSAA",
+        "high": "Effets complets",
+        "highTouch": "Effets complets sauf MSAA"
+      }
+    },
+    "sharpLow": {
+      "label": "Basse nette",
+      "hint": "Affiche Basse en résolution Moyenne",
+      "hintAuto": "Affiche Basse en résolution Moyenne ; la qualité auto peut la désactiver",
+      "off": "Nécessite la qualité Basse"
+    },
+    "renderScale": {
+      "label": "Résolution de rendu"
+    },
+    "sharpen": {
+      "label": "Netteté",
+      "hint": "Accentue les bords et l’asphalte après la mise à l’échelle"
+    },
+    "fpsCap": {
+      "label": "Fréquence d’images",
+      "hint": "30 fps réduit la chauffe sur mobile",
+      "options": {
+        "full": "Max",
+        "fps30": "30 fps"
+      }
+    },
+    "autoQuality": {
+      "label": "Qualité automatique",
+      "hint": "Baisse en cas de chutes de fréquence prolongées",
+      "hintLowered": "Réduit : {what}"
+    },
+    "autoQualityMinScale": {
+      "label": "Résolution minimale",
+      "hint": "La qualité automatique ne baisse jamais la Résolution de rendu sous ce seuil",
+      "hintLow": "La résolution reste fixe ; Basse n’a aucun effet à retirer",
+      "hintEffects": "La résolution reste fixe ; seuls les effets diminuent",
+      "off": "Nécessite la Qualité automatique"
+    },
+    "driverBody": {
+      "label": "Corps du pilote"
+    },
+    "hudScale": {
+      "label": "Taille"
+    },
+    "deltaBar": {
+      "label": "Barre delta"
+    },
+    "lapSummary": {
+      "label": "Résumé du tour"
+    },
+    "virtualMirror": {
+      "label": "Rétroviseur",
+      "options": {
+        "auto": "Auto",
+        "always": "Toujours",
+        "off": "Désactivé"
+      }
+    },
+    "radar": {
+      "label": "Radar de proximité"
+    },
+    "showPlayerNames": {
+      "label": "Noms des joueurs"
+    },
+    "preRaceShow": {
+      "label": "Avant-course en carrière",
+      "hint": "Avant chaque manche de carrière : circuit, météo, pneus et grille en musique. Space passe, Enter lance."
+    },
+    "fullPodium": {
+      "label": "Podium plein écran",
+      "hint": "Après une course contre l’IA : les trois premiers sur le podium, le top 10 et le tour le plus rapide, avant les résultats. Toute touche le ferme."
+    },
+    "raceEventCards": {
+      "label": "Cartes d’événements de course",
+      "hint": "En course contre l’IA : une carte du pilote quand une voiture gagne, prend la tête, signe le tour le plus rapide, s’arrête au stand ou abandonne, et un bandeau sur une bagarre serrée avec sa prévision."
+    },
+    "boardWidget": {
+      "label": "Classement",
+      "options": {
+        "lapEnd": "En fin de tour",
+        "open": "Ouvert",
+        "closed": "Fermé"
+      }
+    },
+    "engineeringTelemetry": {
+      "label": "Télémétrie suspension et aéro",
+      "hint": "Adhérence des roues, course de butée, hauteur de caisse, équilibre aéro et blocage de différentiel en direct"
+    },
+    "inputTrace": {
+      "label": "Tracé des commandes"
+    },
+    "towerGaps": {
+      "label": "Écarts du tableau des temps",
+      "options": {
+        "interval": "Intervalle",
+        "leader": "Au leader"
+      }
+    },
+    "mapMode": {
+      "label": "Mode carte",
+      "options": {
+        "full": "Tour complet",
+        "local": "Zoomé"
+      }
+    },
+    "splitGaps": {
+      "label": "Écarts par secteur"
+    },
+    "mfdAutoCollapse": {
+      "label": "Repli auto du MFD"
+    },
+    "camera": {
+      "label": "Vue par défaut",
+      "hint": "Touche {key}"
+    },
+    "cockpitFovDeg": {
+      "label": "Champ de vision",
+      "hintCarOwn": "Valeur par défaut de chaque voiture",
+      "hintCarDefault": "Défaut de la voiture : {degrees}°",
+      "valueCar": "{value}° (voiture)",
+      "offTrueFov": "Défini par Champ de vision réel dans Écrans"
+    },
+    "headMovement": {
+      "label": "Mouvement de tête",
+      "options": {
+        "natural": "Naturel",
+        "static": "Verrouillé"
+      }
+    },
+    "language": {
+      "label": "Langue",
+      "options": {
+        "auto": "Automatique"
+      },
+      "details": {
+        "auto": "La langue de votre navigateur"
+      }
+    },
+    "speedUnit": {
+      "label": "Vitesse"
+    },
+    "temperatureUnit": {
+      "label": "Température"
+    },
+    "pressureUnit": {
+      "label": "Pression des pneus"
+    },
+    "uiScale": {
+      "label": "Taille de l’interface"
+    },
+    "palette": {
+      "label": "Palette daltonisme",
+      "options": {
+        "standard": "Standard",
+        "protan": "Rouge faible",
+        "deutan": "Vert faible",
+        "tritan": "Bleu faible"
+      },
+      "details": {
+        "protan": "Protanopie et protanomalie",
+        "deutan": "Deutéranopie et deutéranomalie",
+        "tritan": "Tritanopie et tritanomalie"
+      }
+    },
+    "volume": {
+      "label": "Volume général"
+    },
+    "kerbs": {
+      "label": "Vibreurs"
+    },
+    "muted": {
+      "label": "Muet",
+      "hint": "Touche {key}"
+    },
+    "drsBeep": {
+      "label": "Bips DRS"
+    },
+    "shiftBeep": {
+      "label": "Bip de changement de rapport"
+    },
+    "spotter": {
+      "label": "Spotter",
+      "hint": "Une voix annonce les voitures à côté de vous (en anglais) : car left, car right, three wide, clear",
+      "off": "Le spotter est désactivé"
+    },
+    "spotterVolume": {
+      "label": "Volume du spotter"
+    },
+    "spotterVoice": {
+      "label": "Voix du spotter"
+    },
+    "spotterRadio": {
+      "label": "Son radio",
+      "hint": "Le spotter a le son d’une radio d’équipe, avec un clic avant chaque annonce"
+    },
+    "musicOn": {
+      "label": "Musique"
+    },
+    "menuMusic": {
+      "label": "Musique des menus"
+    },
+    "raceMusicOn": {
+      "label": "Musique en conduite"
+    },
+    "raceMusic": {
+      "label": "Musique de course",
+      "hint": "Piste suivante : {key}",
+      "off": "La musique en conduite est désactivée"
+    },
+    "replayMusic": {
+      "label": "Musique des résultats et du replay"
+    },
+    "autoUpload": {
+      "label": "Envoi auto des meilleurs tours"
+    },
+    "telemetryOut": {
+      "label": "Télémétrie UDP",
+      "hint": "Envoie la télémétrie en direct à un pont local (tableaux de bord, bass shakers)"
+    },
+    "practiceDamage": {
+      "label": "Dégâts en essais libres",
+      "hints": {
+        "off": "Aucun dégât en essais libres ou en contre-la-montre",
+        "reduced": "Dégâts réduits de moitié ; une voiture détruite repart réparée en tour lancé",
+        "full": "Dégâts de course ; une voiture détruite repart réparée en tour lancé"
+      }
+    },
+    "screensMode": {
+      "label": "Écrans",
+      "hint": "Trois écrans côte à côte affichent chacun leur propre vue, avec les menus et le HUD au centre. Étendez le jeu sur les trois avec NVIDIA Surround ou AMD Eyefinity.",
+      "options": {
+        "single": "Un",
+        "triple": "Trois"
+      }
+    },
+    "screenSize": {
+      "label": "Taille d’écran",
+      "hint": "La diagonale de l’image d’un écran, telle qu’indiquée à l’achat",
+      "value": "{value} pouces"
+    },
+    "screenDistance": {
+      "label": "Distance à l’écran",
+      "hint": "De vos yeux à l’écran central, en ligne droite"
+    },
+    "screenBezel": {
+      "label": "Bordure",
+      "hint": "La bordure d’un écran à côté de l’image. 0 si Surround ou Eyefinity corrige déjà les bordures, sous 0 pour des bandes qui les masquent"
+    },
+    "sideAngle": {
+      "label": "Angle des écrans latéraux",
+      "hint": "L’angle des écrans latéraux par rapport à l’écran central. À {degrees}°, leur centre fait face à vos yeux",
+      "valueFacing": "{value}° (face à vous)"
+    },
+    "eyeHeight": {
+      "label": "Hauteur des yeux",
+      "hint": "Vos yeux au-dessus (+) ou en dessous (−) du centre des écrans"
+    },
+    "trueFov": {
+      "label": "Champ de vision réel",
+      "hint": "Les vues pilote montrent exactement ce que vos écrans cadrent depuis votre siège. Désactivé : le Champ de vision dans Caméra"
+    },
+    "sideScale": {
+      "label": "Résolution des écrans latéraux",
+      "hint": "Moins de détails sur les écrans latéraux, où vos yeux en perçoivent moins, pour plus d’images par seconde"
+    },
+    "screens": {
+      "tripleOnly": "Uniquement avec trois écrans"
+    }
+  },
+  "driving": {
+    "drivingAids": "Aides à la conduite",
+    "pedalHelp": "Aide aux pédales",
+    "onTrack": "Sur la piste",
+    "keyboardSteering": "Direction au clavier",
+    "controllerSteering": "Direction à la manette"
+  },
+  "controls": {
+    "activeDevice": "Périphérique actif",
+    "quickSetup": "Réglage rapide",
+    "runSetupWizard": "Lancer l’assistant de configuration",
+    "runSetup": "Lancer",
+    "touch": "Tactile"
+  },
+  "display": {
+    "layout": {
+      "title": "Disposition",
+      "resetWhat": "la disposition du HUD"
+    },
+    "placement": {
+      "title": "Taille et position",
+      "resetWhat": "la taille du HUD et la position des éléments de cette disposition",
+      "edit": "Position des éléments",
+      "editHint": "Déplacez et redimensionnez les éléments de cette disposition directement sur le HUD.",
+      "editButton": "Modifier la disposition"
+    },
+    "graphics": {
+      "title": "Graphismes",
+      "vr": "VR",
+      "vrOff": "Nécessite un casque WebXR",
+      "experimental": "Expérimental",
+      "inVr": "En VR",
+      "enterVr": "Entrer en VR"
+    },
+    "hud": {
+      "title": "Ce que le HUD affiche"
+    },
+    "camera": {
+      "title": "Caméra",
+      "freeCamera": "Caméra libre",
+      "freeCameraHint": "Glisser pour regarder · WASD voler · Q/E hauteur · Molette vitesse · R réinitialiser",
+      "freeCameraUnbound": "Non assignée",
+      "tvCamera": "TV piste",
+      "tvCameraUnbound": "Non assignée",
+      "adjustSeat": "Régler le siège",
+      "adjustSeatHint": "Maintenez {key} ou {button} en piste",
+      "adjustSeatOff": "Disponible en conduisant (maintenez {key} ou {button})",
+      "adjust": "Régler",
+      "resetSeats": "Réinitialiser les positions du siège",
+      "resetSeatsOff": "Déjà par défaut",
+      "resetSeatsButton": "Réinitialiser",
+      "resetSeatsTitle": "Réinitialiser les positions du siège ?",
+      "resetSeatsConfirm": "Tout réinitialiser",
+      "resetSeatsBody": "Réinitialise les décalages de siège cockpit et tableau de bord pour toutes les voitures."
+    },
+    "interface": {
+      "language": "Langue",
+      "units": "Unités",
+      "sizeColour": "Taille et couleur"
+    },
+    "screens": {
+      "title": "Écrans",
+      "viewTitle": "Vue",
+      "diagramTitle": "Vue de dessus",
+      "diagramLabel": "Vos écrans vus de dessus, avec ce que chacun affiche",
+      "picture": "Un écran : {width} × {height} cm",
+      "trueFov": "Champ de vision réel : {degrees}°",
+      "total": "Sur trois écrans : {degrees}°",
+      "useFov": "Utiliser {degrees}°",
+      "useFovHint": "Règle Champ de vision sur ce que votre écran cadre depuis votre siège",
+      "fovNow": "Champ de vision actuel : {degrees}°",
+      "notWide": "Cette fenêtre n’a pas la largeur de trois écrans. Étendez le jeu sur les trois (NVIDIA Surround ou AMD Eyefinity, puis plein écran) pour donner à chacun sa propre vue.",
+      "looksTriple": "Cette fenêtre ressemble à trois écrans côte à côte. Choisissez Trois pour donner à chaque écran sa propre vue."
+    }
+  },
+  "audio": {
+    "sound": "Son",
+    "music": "Musique",
+    "menuTracks": "Pistes des menus",
+    "raceTracks": "Pistes de course",
+    "resultsTracks": "Pistes des résultats et du replay",
+    "cockpitCues": "Signaux du cockpit"
+  },
+  "profile": {
+    "driver": {
+      "title": "Pilote",
+      "name": "Nom",
+      "code": "Code",
+      "colour": "Couleur",
+      "colourGroup": "Couleur",
+      "otherColour": "Autre couleur",
+      "colours": {
+        "red": "Rouge",
+        "teal": "Sarcelle",
+        "orange": "Orange",
+        "blue": "Bleu",
+        "racingGreen": "Vert racing",
+        "navy": "Bleu marine",
+        "silver": "Argent",
+        "lime": "Citron vert"
+      }
+    },
+    "stats": {
+      "title": "Statistiques",
+      "note": "Toutes vos sessions cumulées. Elles ne sont visibles que par vous.",
+      "timeDriven": "Temps de conduite",
+      "distance": "Distance",
+      "races": "Courses",
+      "wins": "Victoires",
+      "podiums": "Podiums",
+      "fastestLaps": "Tours les plus rapides",
+      "averageFinish": "Classement moyen",
+      "retirements": "Abandons",
+      "mostDrivenCar": "Voiture la plus conduite",
+      "mostDrivenCircuit": "Circuit le plus parcouru",
+      "none": "Pas encore",
+      "hoursMinutes": "{hours} h {minutes} min",
+      "minutes": "{minutes} min",
+      "km": "{km} km"
+    },
+    "data": {
+      "driverKey": "Clé de pilote",
+      "identityKey": "Clé d’identité",
+      "identityKeyHint": "Signe les tours en ligne. Sauvegardez-la pour l’utiliser dans un autre navigateur",
+      "save": "Enregistrer",
+      "load": "Charger",
+      "telemetry": "Télémétrie",
+      "udpPort": "Port UDP",
+      "udpPortField": "Port UDP",
+      "portConflict": "Le port {port} entre en conflit avec {app} (par défaut {defaultPort})",
+      "portOff": "Nécessite la télémétrie UDP",
+      "reset": "Réinitialisation",
+      "resetAll": "Réinitialiser tous les paramètres",
+      "resetAllHint": "Rétablit les commandes, aides, affichage et audio par défaut",
+      "resetAllButton": "Réinitialiser",
+      "resetAllTitle": "Réinitialiser tous les paramètres ?",
+      "resetAllConfirm": "Tout réinitialiser",
+      "resetAllBody": "Remet tous les paramètres, assignations et calibrages par défaut. Le profil, les réglages et les temps au tour sont conservés.",
+      "clear": "Effacer les données enregistrées",
+      "clearHint": "Supprime les paramètres locaux, la clé de pilote, les tours, les fantômes et les réglages",
+      "clearButton": "Effacer",
+      "clearTitle": "Effacer les données enregistrées ?",
+      "clearConfirm": "Tout effacer",
+      "clearBody": "Supprime définitivement tous les paramètres, la clé de pilote, les tours, les fantômes et les réglages de ce navigateur, puis recharge la page. Un appareil connecté est d’abord déconnecté de son compte ; le compte et sa sauvegarde cloud restent."
+    }
+  },
+  "hudPicker": {
+    "label": "Disposition du HUD",
+    "thirdParty": "Tiers",
+    "thirdPartyNote": "Recréées à partir d’autres projets de HUD open source, avec crédit à leurs auteurs.",
+    "touchNote": "Les téléphones utilisent toujours le Touch HUD.",
+    "description": "{detail}. Par {author}",
+    "descriptionSite": "{detail}. Par {author} · {site}",
+    "sourceLink": "Source de {layout}, par {author} (s’ouvre dans un nouvel onglet)",
+    "siteLink": "{site}, site de {author} (s’ouvre dans un nouvel onglet)"
+  },
+  "account": {
+    "checking": "Vérification de votre compte",
+    "unavailable": "Les comptes ne sont pas disponibles pour le moment. Réessayez plus tard.",
+    "deleted": "Le compte est supprimé.",
+    "deletedLaps": "Le compte et ses tours sont supprimés.",
+    "page": {
+      "intro": "Les comptes sont facultatifs. Un compte conserve vos noms de pilote et votre sauvegarde sur chaque appareil, et aucune adresse e-mail n’est collectée. Connectez-vous ici pour voir ce que contient votre compte ou pour le supprimer.",
+      "privacy": "Ce que stocke un compte figure sur la <link>page de confidentialité</link>."
+    },
+    "signedOut": {
+      "titlePage": "Connexion",
+      "title": "Compte",
+      "description": "Connectez-vous pour conserver vos noms de pilote et votre sauvegarde sur chaque appareil. Aucune adresse e-mail n’est collectée.",
+      "codeLabel": "Utiliser un code d’un autre appareil",
+      "codeHint": "Sur un appareil connecté, choisissez Afficher un code, puis saisissez-le ici",
+      "enterCode": "Saisir un code",
+      "signInWith": "Se connecter avec",
+      "oauthHint": "Ouvre leur page de connexion, puis revient ici",
+      "passkeyHint": "Une clé d’accès sur cet appareil, un téléphone ou une clé de sécurité",
+      "passkey": "Clé d’accès",
+      "createLabel": "Créer un compte avec une clé d’accès",
+      "createHint": "Aucune autre connexion nécessaire",
+      "create": "Créer",
+      "needsBrowserCode": "La connexion avec {providers} nécessite un navigateur. Connectez-vous sur librecorsa.org/account, choisissez Afficher un code et saisissez-le ici.",
+      "needsBrowser": "La connexion avec {providers} nécessite un navigateur."
+    },
+    "signedIn": {
+      "yourAccount": "Votre compte",
+      "signedInWith": "Connecté avec {ways}",
+      "combineLabel": "Sauvegardes à fusionner",
+      "combineHint": "Cet appareil et le compte ont chacun une sauvegarde",
+      "choose": "Choisir",
+      "save": "Sauvegarde",
+      "syncing": "Synchronisation en cours",
+      "synced": "Synchronisé {ago}",
+      "cloudWritten": "La sauvegarde cloud a été écrite {ago}",
+      "notSynced": "Pas encore synchronisé",
+      "syncNow": "Synchroniser",
+      "signOut": "Se déconnecter",
+      "signOutHint": "Cet appareil garde sa sauvegarde. Il publie de nouveau des tours sous vos noms dès que vous vous reconnectez",
+      "lastWay": "La dernière méthode de connexion ne peut pas être retirée. Supprimez plutôt le compte."
+    },
+    "names": {
+      "title": "Noms de pilote",
+      "description": "Tous les appareils de ce compte peuvent publier des tours sous ces noms. Ils restent à vous tant que le compte existe.",
+      "lastLap": "Dernier tour {ago}",
+      "noLaps": "Pas encore de tours",
+      "none": "Aucun nom de pilote pour l’instant. Le nom sous lequel vous publiez votre premier tour rejoint le compte.",
+      "elsewhere": "{count, plural, one {{names} est lié à un autre compte.} other {{names} sont liés à un autre compte.}} Pour fusionner les deux, ajoutez ci-dessous la méthode de connexion de ce compte."
+    },
+    "ways": {
+      "title": "Méthodes de connexion",
+      "description": "Seul l’identifiant du compte chez chacun est conservé : ni e-mail, ni nom d’utilisateur, ni photo.",
+      "added": "Ajouté le {date}",
+      "addedUsed": "Ajouté le {date}, utilisé {ago}",
+      "notAdded": "Non ajouté",
+      "remove": "Retirer",
+      "add": "Ajouter",
+      "passkeyName": "Clé d’accès ajoutée le {date}",
+      "used": "Utilisé {ago}",
+      "addPasskey": "Ajouter une clé d’accès",
+      "addPasskeyHint": "Se connecte avec le verrouillage d’écran de cet appareil, un téléphone ou une clé de sécurité",
+      "combinePasskey": "Fusionner avec un compte qui a une clé d’accès",
+      "combinePasskeyHint": "Ses noms, appareils et sa sauvegarde rejoignent ce compte",
+      "usePasskey": "Utiliser la clé",
+      "desktopOthers": "D’autres méthodes de connexion peuvent être ajoutées sur librecorsa.org/account dans un navigateur."
+    },
+    "devices": {
+      "title": "Appareils",
+      "description": "Les navigateurs et applications connectés à ce compte.",
+      "thisBrowser": "Ce navigateur",
+      "notJoined": "Un appareil qui n’a pas encore rejoint le compte",
+      "thisDevice": "Cet appareil",
+      "seen": "Connecté le {date}, vu {ago}",
+      "signOut": "Se déconnecter"
+    },
+    "keys": {
+      "title": "Clés de pilote",
+      "description": "Chaque appareil signe ses tours avec sa propre clé de pilote. Chaque clé listée ici peut publier sous les noms du compte.",
+      "fallback": "Clé de pilote {id}",
+      "added": "Ajoutée le {date}",
+      "addedLap": "Ajoutée le {date}, dernier tour {ago}",
+      "none": "Aucune clé de pilote pour l’instant. Un appareil ajoute sa clé quand il rejoint le compte."
+    },
+    "remove": {
+      "identityTitle": "Retirer la connexion {provider} ?",
+      "identityBody": "{provider} ne permet plus de se connecter à ce compte. Vous pourrez l’ajouter de nouveau plus tard.",
+      "passkeyTitle": "Retirer cette clé d’accès ?",
+      "passkeyBody": "Elle ne permet plus de se connecter à ce compte. Vous pouvez aussi la supprimer de l’appareil ou du gestionnaire de mots de passe qui la conserve.",
+      "keyTitle": "Retirer cette clé de pilote ?",
+      "keyBody": "Les tours de {label} ne sont plus publiés sous les noms du compte. Ceux déjà dans les classements y restent.",
+      "confirm": "Retirer"
+    },
+    "delete": {
+      "title": "Supprimer le compte",
+      "label": "Supprimer ce compte",
+      "hint": "Supprime ses méthodes de connexion et sa sauvegarde cloud. Vous choisissez si vos tours restent",
+      "button": "Supprimer",
+      "question": "Supprimer ce compte ?",
+      "confirm": "Supprimer le compte",
+      "body": "Cela supprime le compte, ses méthodes de connexion et sa sauvegarde cloud. Ce qui est enregistré sur cet appareil reste.",
+      "lapsGo": "Vos noms de pilote quittent les classements avec leurs tours, résultats de course et badges, et redeviennent libres pour tout le monde.",
+      "lapsStay": "Vos noms de pilote et vos tours restent dans les classements. Sans compte, un nom expire après six mois sans tour.",
+      "tick": "Retirer aussi mes tours et résultats de course des classements"
+    },
+    "join": {
+      "notNow": "Pas maintenant",
+      "join": "Rejoindre",
+      "joining": "Connexion en cours… La sauvegarde de cet appareil se synchronise avec le compte. Cela peut prendre un moment.",
+      "body": "Les noms de pilote et la sauvegarde de cet appareil font partie de ce compte. Plus tard déconnecte cet appareil.",
+      "codeBody": "Les noms de pilote et la sauvegarde de cet appareil font partie de ce compte."
+    },
+    "firstSync": {
+      "title": "Fusionner les deux sauvegardes ?",
+      "combine": "Fusionner",
+      "useCloud": "Utiliser la sauvegarde cloud",
+      "keepLocal": "Garder celle de cet appareil",
+      "notNow": "Pas maintenant",
+      "intro": "Cet appareil et le compte ont chacun une sauvegarde.",
+      "thisDevice": "Cet appareil",
+      "cloud": "Sauvegarde cloud",
+      "bestLaps": "{count, plural, one {<n>#</n> meilleur tour} other {<n>#</n> meilleurs tours}}",
+      "setups": "{count, plural, one {<n>#</n> réglage enregistré} other {<n>#</n> réglages enregistrés}}",
+      "races": "{count, plural, one {<n>#</n> course} other {<n>#</n> courses}}",
+      "savedAgoOn": "Sauvegardé {ago} sur {device}",
+      "savedAgo": "Sauvegardé {ago}",
+      "savedOn": "Sauvegardé sur {device}",
+      "combineExplain": "<b>Fusionner.</b> Garde les deux. Quand les deux ont modifié la même chose, la modification la plus récente l’emporte.",
+      "cloudExplain": "<b>Utiliser la sauvegarde cloud.</b> Cet appareil reprend les paramètres, réglages et l’historique de courses du compte. Les siens sont remplacés.",
+      "localExplain": "<b>Garder celle de cet appareil.</b> Le compte reprend les paramètres, réglages et l’historique de courses de cet appareil. Les autres appareils les récupèrent à leur prochain lancement.",
+      "bestLapsKept": "Les meilleurs tours des deux sont toujours conservés."
+    },
+    "code": {
+      "title": "Utiliser un code d’un autre appareil",
+      "how": "Sur un appareil connecté, ouvrez Paramètres, puis Profil et données, puis Compte, et choisissez Afficher un code.",
+      "label": "Code",
+      "continue": "Continuer",
+      "format": "Un code comporte 8 lettres et chiffres, comme ABCD-EFGH"
+    },
+    "showCode": {
+      "label": "Afficher un code pour un autre appareil",
+      "hint": "Connecte un autre appareil à ce compte, comme l’application de bureau",
+      "hide": "Masquer",
+      "new": "Nouveau code",
+      "show": "Afficher un code",
+      "aria": "Code {code}",
+      "left": "{minutes, plural, =0 {Moins d’une minute restante. Utilisable une seule fois.} one {# minute restante. Utilisable une seule fois.} other {# minutes restantes. Utilisable une seule fois.}}",
+      "expired": "Ce code a expiré. Choisissez Nouveau code pour en obtenir un autre.",
+      "how": "Sur l’autre appareil, ouvrez Paramètres, puis Profil et données, puis Compte. Choisissez Utiliser un code d’un autre appareil et saisissez ce code."
+    }
+  }
+}

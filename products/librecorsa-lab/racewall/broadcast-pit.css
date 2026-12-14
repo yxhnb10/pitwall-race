@@ -1,0 +1,42 @@
+.race-pit-card {
+  box-sizing:border-box;inline-size:clamp(7rem,13.8cqi,13.3rem);max-inline-size:100%;min-inline-size:0;
+  background:linear-gradient(115deg,#172337f2,#111824f7 58%);color:#edf3fc;
+  box-shadow:0 1px 3px #0008;pointer-events:none;
+  font:650 clamp(.48rem,.86cqi,.87rem)/1.1 var(--font-geist),system-ui,sans-serif;
+  container:broadcast-pit / inline-size;
+}
+.race-pit-card-top {
+  display:flex;align-items:center;justify-content:space-between;gap:.4em;min-inline-size:0;
+  background:linear-gradient(110deg,#202e41,#101621 69%);border-block-end:1px solid #bdcce5a7;padding:0 .45em 0 0;
+}
+.race-pit-card-driver {display:flex;align-items:center;gap:.45em;min-inline-size:0;overflow:hidden}
+.race-pit-card-driver strong {
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:800 1.08em/1.28 var(--font-geist),system-ui,sans-serif;
+}
+.race-pit-card-driver small {
+  display:grid;place-items:center;min-block-size:1.72em;padding-inline:.42em;
+  color:#e3ecf9;background:#090e17;font:680 .95em/1 var(--font-geist-mono),ui-monospace,monospace;
+}
+.race-pit-card-driver i {
+  flex:none;inline-size:.67em;block-size:.43em;background:currentColor;transform:skewX(-18deg);
+}
+.race-pit-card-tag {color:#cdd7e5;font-size:.77em;letter-spacing:.1em}
+.race-pit-card-values {
+  display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:center;min-inline-size:0;margin:0;
+}
+.race-pit-card-values > div {
+  display:grid;grid-template-columns:max-content max-content;align-items:center;justify-content:space-between;
+  gap:.25em;min-inline-size:0;padding:.52em .4em;
+}
+.race-pit-card-values > div + div {border-inline-start:1px solid #dce6f627}
+.race-pit-card-values dt {color:#cbd6e8;font-size:.84em;white-space:nowrap}
+.race-pit-card-values dd {
+  margin:0;color:#fff;font:830 1.38em/1 var(--font-geist-mono),ui-monospace,monospace;
+  font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.race-pit-card-values dd[data-pit-service] {font-size:1.16em}
+.race-pit-card[data-pit-phase=service] [data-pit-service] {color:#f8d693}
+.race-pit-card[data-pit-phase=exited] .race-pit-card-phase {color:#9fe6ca}
+@container broadcast-pit (inline-size < 12rem) {
+  .race-pit-card-values > div {grid-template-columns:1fr;gap:.22em;padding:.43em .39em}
+}

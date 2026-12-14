@@ -1,0 +1,168 @@
+{
+  "source": "Real Mercedes-Benz SLS AMG GT3 field recording at Moscow Raceway (final annotated pass), mixed by PITWALL",
+  "sampleRate": 48000,
+  "loopSeconds": 1.04,
+  "engine": {
+    "ext": [
+      {
+        "file": "engine_ext_on_2300.ogg",
+        "layer": "on",
+        "rpm": 2300,
+        "channels": 1,
+        "rms": 0.15986
+      },
+      {
+        "file": "engine_ext_on_3900.ogg",
+        "layer": "on",
+        "rpm": 3900,
+        "channels": 1,
+        "rms": 0.15899
+      },
+      {
+        "file": "engine_ext_on_5650.ogg",
+        "layer": "on",
+        "rpm": 5650,
+        "channels": 1,
+        "rms": 0.15971
+      },
+      {
+        "file": "engine_ext_on_7350.ogg",
+        "layer": "on",
+        "rpm": 7350,
+        "channels": 1,
+        "rms": 0.15856
+      },
+      {
+        "file": "engine_ext_off_2300.ogg",
+        "layer": "off",
+        "rpm": 2300,
+        "channels": 1,
+        "rms": 0.0996
+      },
+      {
+        "file": "engine_ext_off_3900.ogg",
+        "layer": "off",
+        "rpm": 3900,
+        "channels": 1,
+        "rms": 0.09971
+      },
+      {
+        "file": "engine_ext_off_5650.ogg",
+        "layer": "off",
+        "rpm": 5650,
+        "channels": 1,
+        "rms": 0.09949
+      },
+      {
+        "file": "engine_ext_off_7350.ogg",
+        "layer": "off",
+        "rpm": 7350,
+        "channels": 1,
+        "rms": 0.09983
+      }
+    ],
+    "int": [
+      {
+        "file": "engine_int_on_2300.ogg",
+        "layer": "on",
+        "rpm": 2300,
+        "channels": 1,
+        "rms": 0.13488
+      },
+      {
+        "file": "engine_int_on_3900.ogg",
+        "layer": "on",
+        "rpm": 3900,
+        "channels": 1,
+        "rms": 0.13415
+      },
+      {
+        "file": "engine_int_on_5650.ogg",
+        "layer": "on",
+        "rpm": 5650,
+        "channels": 1,
+        "rms": 0.13475
+      },
+      {
+        "file": "engine_int_on_7350.ogg",
+        "layer": "on",
+        "rpm": 7350,
+        "channels": 1,
+        "rms": 0.13378
+      },
+      {
+        "file": "engine_int_off_2300.ogg",
+        "layer": "off",
+        "rpm": 2300,
+        "channels": 1,
+        "rms": 0.08267
+      },
+      {
+        "file": "engine_int_off_3900.ogg",
+        "layer": "off",
+        "rpm": 3900,
+        "channels": 1,
+        "rms": 0.08276
+      },
+      {
+        "file": "engine_int_off_5650.ogg",
+        "layer": "off",
+        "rpm": 5650,
+        "channels": 1,
+        "rms": 0.08258
+      },
+      {
+        "file": "engine_int_off_7350.ogg",
+        "layer": "off",
+        "rpm": 7350,
+        "channels": 1,
+        "rms": 0.08287
+      }
+    ]
+  },
+  "throttleCurve": {
+    "ext": [
+      [
+        0,
+        0
+      ],
+      [
+        0.18,
+        0.1
+      ],
+      [
+        0.52,
+        0.65
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "int": [
+      [
+        0,
+        0
+      ],
+      [
+        0.18,
+        0.09
+      ],
+      [
+        0.55,
+        0.67
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "turbo": [],
+  "transmission": [],
+  "oneshots": [],
+  "silentEvents": [
+    "limiter",
+    "blowoff"
+  ]
+}

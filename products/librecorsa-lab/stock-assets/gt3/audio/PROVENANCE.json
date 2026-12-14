@@ -1,0 +1,226 @@
+{
+  "recording": "Moscow Raceway GT Race sounds",
+  "creator": "Walking.With.Microphones",
+  "sourcePage": "https://freesound.org/people/Walking.With.Microphones/sounds/556039/",
+  "sourcePreview": "https://cdn.freesound.org/previews/556/556039_4835746-hq.mp3",
+  "sourceSha256": "48e347d37de126be15fefc188c2e62a281d186cafce6a15858abc3c1aa4fa49b",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "vehicleInRecording": "Mercedes-Benz SLS AMG GT3, final pass as identified by the original recorder",
+  "changes": "Pitch stabilized and remapped to RPM anchors, seamless loops cut, filtered and loudness-matched.",
+  "limitations": [
+    "An SLS AMG GT3 soundtrack used on the related AMG GT3 Evo model; no recording of the Evo is claimed.",
+    "No RPM or throttle telemetry. Cabin and lighter-load views are estimates made from the trackside samples.",
+    "No real limiter, shifter, idle-only, turbo or transmission recordings were added."
+  ],
+  "files": [
+    {
+      "file": "engine_ext_on_2300.ogg",
+      "sha256": "3a72ea24b03de0996f4364c6a54d3b03b450190491771471ffd9f4870e7b8e58",
+      "bytes": 13189,
+      "sourceWindowS": [
+        54.21,
+        54.72
+      ],
+      "sourcePatternHz": 49.72,
+      "sourceLoopCycles": 17,
+      "seconds": 1.77392,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_ext_on_3900.ogg",
+      "sha256": "3299ffedba0d6b92e5106d309084baeb50dde4dc36f95843159de65c2a3c68ba",
+      "bytes": 9978,
+      "sourceWindowS": [
+        53.95,
+        54.43
+      ],
+      "sourcePatternHz": 48.22,
+      "sourceLoopCycles": 15,
+      "seconds": 0.92308,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_ext_on_5650.ogg",
+      "sha256": "b181539cfba7a3f87611e1de1c476e3d657f67aac9006b3d65a60f682060efea",
+      "bytes": 12040,
+      "sourceWindowS": [
+        53.63,
+        54.13
+      ],
+      "sourcePatternHz": 48.53,
+      "sourceLoopCycles": 16,
+      "seconds": 1.0195,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_ext_on_7350.ogg",
+      "sha256": "dce4107d64377ef47d3a948b91b205e66870bd34f14cbba4765772aba78f0936",
+      "bytes": 11167,
+      "sourceWindowS": [
+        53.39,
+        53.86
+      ],
+      "sourcePatternHz": 51.38,
+      "sourceLoopCycles": 15,
+      "seconds": 0.97958,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_ext_off_2300.ogg",
+      "sha256": "7a4ecaa6a312158f2f1838eaa031038a88021a2981b88ef0a42da8821827315e",
+      "bytes": 11969,
+      "sourceWindowS": [
+        54.3,
+        54.81
+      ],
+      "sourcePatternHz": 49.97,
+      "sourceLoopCycles": 17,
+      "seconds": 1.77392,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_ext_off_3900.ogg",
+      "sha256": "072e1522b63cc417047395291d1668cfc8c545d918386e6eb3727772c4b2b4dc",
+      "bytes": 9186,
+      "sourceWindowS": [
+        54.21,
+        54.72
+      ],
+      "sourcePatternHz": 49.72,
+      "sourceLoopCycles": 17,
+      "seconds": 1.04617,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_ext_off_5650.ogg",
+      "sha256": "7844e57aae8bf37a1a5c2494c413fd12f7ebbbec65b0f88321fd18297208ac87",
+      "bytes": 8851,
+      "sourceWindowS": [
+        53.95,
+        54.43
+      ],
+      "sourcePatternHz": 48.22,
+      "sourceLoopCycles": 15,
+      "seconds": 0.95575,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_ext_off_7350.ogg",
+      "sha256": "1274ffe2340f9d00b5660bf937b05d9974c15c66f1f355e5d41483b42e61d25c",
+      "bytes": 9278,
+      "sourceWindowS": [
+        53.71,
+        54.2
+      ],
+      "sourcePatternHz": 48.29,
+      "sourceLoopCycles": 15,
+      "seconds": 0.97958,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_on_2300.ogg",
+      "sha256": "800d9ee8a74b8c37a6ebf42343fc9462cb6fcb99117952d24e21b29ce1204de3",
+      "bytes": 12356,
+      "sourceWindowS": [
+        54.21,
+        54.72
+      ],
+      "sourcePatternHz": 49.72,
+      "sourceLoopCycles": 17,
+      "seconds": 1.77392,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_on_3900.ogg",
+      "sha256": "6831c2008a895c9a53aaa20a3f63e0c844557b1128b540bf622448a68ee55939",
+      "bytes": 8878,
+      "sourceWindowS": [
+        53.95,
+        54.43
+      ],
+      "sourcePatternHz": 48.22,
+      "sourceLoopCycles": 15,
+      "seconds": 0.92308,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_on_5650.ogg",
+      "sha256": "f8aff2fa8dff7db552f4e449341b36543b4101c3bad85ff384f37516e8c9e52b",
+      "bytes": 9726,
+      "sourceWindowS": [
+        53.63,
+        54.13
+      ],
+      "sourcePatternHz": 48.53,
+      "sourceLoopCycles": 16,
+      "seconds": 1.0195,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_on_7350.ogg",
+      "sha256": "2a8e7df8fbb07a63fdeb1fbc9b3cb239e9c8657a93d077122f70fe55ee0b11b0",
+      "bytes": 9688,
+      "sourceWindowS": [
+        53.39,
+        53.86
+      ],
+      "sourcePatternHz": 51.38,
+      "sourceLoopCycles": 15,
+      "seconds": 0.97958,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_off_2300.ogg",
+      "sha256": "90b10f9c51966795e99241094624d94111ecd5fab5481e6e83fd3cd377e52d4e",
+      "bytes": 10716,
+      "sourceWindowS": [
+        54.3,
+        54.81
+      ],
+      "sourcePatternHz": 49.97,
+      "sourceLoopCycles": 17,
+      "seconds": 1.77392,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_off_3900.ogg",
+      "sha256": "08dae223c24a7c8d2d2625216d64abbbd365845e82a1cced5f00ec8df5de7f62",
+      "bytes": 8137,
+      "sourceWindowS": [
+        54.21,
+        54.72
+      ],
+      "sourcePatternHz": 49.72,
+      "sourceLoopCycles": 17,
+      "seconds": 1.04617,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_off_5650.ogg",
+      "sha256": "b977b22f05380b3b00d871e6cec7185831d0db92955a7481b94bfe0ec97b8711",
+      "bytes": 7872,
+      "sourceWindowS": [
+        53.95,
+        54.43
+      ],
+      "sourcePatternHz": 48.22,
+      "sourceLoopCycles": 15,
+      "seconds": 0.95575,
+      "seamJump": 0.0
+    },
+    {
+      "file": "engine_int_off_7350.ogg",
+      "sha256": "0b5b97eac9f103bfbd553778b7952dc7c25a9c6bbefba4a7c08917a5daf1dadb",
+      "bytes": 8168,
+      "sourceWindowS": [
+        53.71,
+        54.2
+      ],
+      "sourcePatternHz": 48.29,
+      "sourceLoopCycles": 15,
+      "seconds": 0.97958,
+      "seamJump": 0.0
+    }
+  ]
+}

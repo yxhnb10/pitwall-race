@@ -1,0 +1,129 @@
+/* Optional system fonts on the viewer's device, with no network or packaged font source. */
+@font-face {
+  font-family:"PITWALL Local Broadcast";src:local("Formula1 Display Regular"),local("Formula1-Display-Regular");
+  font-style:normal;font-weight:400;font-display:swap;
+}
+@font-face {
+  font-family:"PITWALL Local Broadcast";src:local("Formula1 Display Bold Bold"),local("Formula1-Display-Bold");
+  font-style:normal;font-weight:700;font-display:swap;
+}
+@font-face {
+  font-family:"PITWALL Local Broadcast";src:local("Formula1 Display-Black"),local("Formula1-Display-Black");
+  font-style:normal;font-weight:900;font-display:swap;
+}
+
+[data-pitwall-local-broadcast-font] :is(.broadcast-halo,.race-pylon,.race-pylon .race-pylon-driver,.race-pylon .race-pylon-tyre) {
+  font-family:"PITWALL Local Broadcast",var(--font-chakra),var(--font-geist),system-ui,sans-serif;
+}
+[data-pitwall-local-broadcast-font] .broadcast-halo text {font-weight:400}
+[data-pitwall-local-broadcast-font] .broadcast-halo :is(.broadcast-halo-kmh,.broadcast-halo-mph,.broadcast-halo-mode-text,.broadcast-halo-turn),
+[data-pitwall-local-broadcast-font] .broadcast-halo :is([data-gear-active=true],[data-halo-driver=focused]) text {font-weight:700}
+[data-pitwall-local-broadcast-font] .broadcast-halo :is(.broadcast-halo-kmh,.broadcast-halo-mph,.broadcast-halo-gear) {stroke-width:.7}
+[data-pitwall-local-broadcast-font] .race-pylon .race-pylon-driver {font-weight:700}
+
+.broadcast-cockpit {
+  position:relative;box-sizing:border-box;inline-size:min(100%,48rem);min-inline-size:0;
+  pointer-events:none;
+}
+.broadcast-halo {
+  display:block;inline-size:100%;block-size:auto;aspect-ratio:1340/476;
+  overflow:visible;font-variant-numeric:tabular-nums;
+  font-family:var(--font-chakra),var(--font-geist),system-ui,sans-serif;
+}
+.broadcast-halo-a11y {
+  position:absolute;inset:0 auto auto 0;inline-size:1px;block-size:1px;margin:0;padding:0;
+  clip-path:inset(50%);overflow:hidden;white-space:nowrap;
+}
+.broadcast-halo-a11y :is(dt,dd) {margin:0}
+.broadcast-halo-arch {fill:none;stroke:#c1e3eb;stroke-width:1.9;stroke-opacity:.66}
+.broadcast-halo-underarch {fill:none;stroke:#79b4c7;stroke-width:1.2;stroke-opacity:.36}
+.broadcast-halo-grain {opacity:.26}
+.broadcast-halo-brow {stroke-width:2;opacity:.82}
+.broadcast-halo-glass-seams {fill:none;stroke:#75baca;stroke-width:1.15;opacity:.34}
+.broadcast-halo-wing {fill:#102a43;fill-opacity:.42;stroke:#a0cddd;stroke-opacity:.56;stroke-width:1.4}
+.broadcast-halo-pedal-track,.broadcast-halo-energy-track {stroke-linejoin:round}
+.broadcast-halo-pedal-track {fill:#102c40;fill-opacity:.62}
+.broadcast-halo-pedal-segment {stroke:none;stroke-linejoin:round}
+.broadcast-halo-hub {stroke:#abced6;stroke-opacity:.82;stroke-width:2.05}
+.broadcast-halo-hub-inset {fill-opacity:.34;stroke:#a4d7df;stroke-opacity:.59;stroke-width:1.45}
+.broadcast-halo-hub-ticks {fill:none;stroke:#a8d8e4;stroke-width:2.3;opacity:.47}
+.broadcast-halo-hub-reflection {fill:none;stroke:#c4e9f5;stroke-width:1.15;opacity:.52}
+.broadcast-halo-label {
+  fill:#e6f3f6;font-weight:750;font-size:16px;letter-spacing:.025em;
+  paint-order:stroke;stroke:#1c3340;stroke-width:1px;stroke-linejoin:round;
+}
+.broadcast-halo-unit,.broadcast-halo-kmh,.broadcast-halo-mph,.broadcast-halo-mode-text {text-anchor:middle}
+.broadcast-halo-kmh,.broadcast-halo-mph {
+  fill:#f5fbfd;font-weight:900;font-size:46px;letter-spacing:-.015em;
+  paint-order:stroke;stroke:#193644;stroke-width:1.35px;stroke-linejoin:round;
+}
+.broadcast-halo-mph {font-size:39px}
+.broadcast-halo-pedal-label,.broadcast-halo-turn-label {text-anchor:middle}
+.broadcast-halo-boost,.broadcast-halo-overtake {fill:#617883;fill-opacity:.32;stroke:#aac4cf;stroke-width:1.6;stroke-opacity:.4}
+.broadcast-halo-boost-marks {fill:none;stroke:#8aabb5;stroke-width:4.3;stroke-opacity:.4}
+.broadcast-halo-mode-text {fill:#c8dfe4;font-size:14px;letter-spacing:.07em;font-weight:850}
+[data-halo-piece=boost][data-active=true] .broadcast-halo-boost {fill:#156d34;fill-opacity:.86;stroke:#66f58c;stroke-opacity:1}
+[data-halo-piece=boost][data-active=true] .broadcast-halo-boost-marks {stroke:#65fa8c;stroke-opacity:1}
+[data-halo-piece=boost][data-active=true] .broadcast-halo-mode-text {fill:#b5ffc4}
+[data-halo-piece=overtake][data-active=true] .broadcast-halo-overtake {fill:#19703c;fill-opacity:.56;stroke:#72e692;stroke-opacity:.91}
+[data-halo-piece=overtake][data-active=true] .broadcast-halo-mode-text {fill:#a8f0b7}
+.broadcast-halo-energy {fill:#06476c;fill-opacity:.6;stroke:#4da9d4;stroke-opacity:.74;stroke-width:1.9}
+.broadcast-halo-energy-motion {visibility:hidden;fill:#00a6e9;fill-opacity:.86}
+.broadcast-halo-energy-fill {visibility:visible}
+.broadcast-halo-energy-letter {fill:#6bb8d4;font-size:13px;font-weight:850;opacity:.9}
+[data-halo-piece][data-active=true] .broadcast-halo-energy {stroke:#79dff9;stroke-opacity:.96}
+[data-halo-piece][data-active=true] .broadcast-halo-energy-letter {fill:#b9f5ff;opacity:1}
+[data-halo-piece=aero][data-active=true] :is(.broadcast-halo-label,.broadcast-halo-aero-mark) {paint-order:stroke;stroke:#93def6;opacity:1}
+.broadcast-halo-battery {fill:#066591;fill-opacity:.57;stroke:#83d8e9;stroke-width:2.1}
+.broadcast-halo-battery-fill {fill:#00a4e5;fill-opacity:.86}
+.broadcast-halo-battery-bezel {fill-opacity:.31;stroke:#8bd1e6;stroke-width:.65;stroke-opacity:.45}
+.broadcast-halo-battery-cap {fill:#0f6c90;stroke:#83cadc;stroke-width:1.45}
+.broadcast-halo-lightning {fill:#9ad7e5;opacity:.77}
+.broadcast-halo-turn,.broadcast-halo-gear,.broadcast-halo-rpm-tick {fill:#e5f5fa;font-weight:850}
+.broadcast-halo-turn {font-size:27px;text-anchor:middle}
+.broadcast-halo-turn-mark {fill:#bfdeea;fill-opacity:.85}
+.broadcast-halo-turn-cue[data-shown=false] {opacity:0;visibility:hidden}
+.broadcast-halo-aero-mark {fill:none;stroke:#9ec6d3;stroke-width:3.6;opacity:.76}
+.broadcast-halo-drivers {fill:#c7dbe2;font-weight:750}
+.broadcast-halo-driver-name,.broadcast-halo-driver-rank {paint-order:stroke;stroke:#132b37;stroke-width:1.5;stroke-linejoin:round;font-size:23px}
+.broadcast-halo-driver-tab {fill:#142c3d;fill-opacity:.32;stroke:#b2d5df;stroke-opacity:.19;stroke-width:1.4}
+[data-halo-driver=focused] {fill:#edfaff;font-weight:850}
+[data-halo-driver=focused] .broadcast-halo-driver-tab {stroke:var(--halo-team-color,#79c9de);stroke-opacity:.95;stroke-width:2;fill-opacity:.71}
+.broadcast-halo-gear {font-size:27px;text-anchor:middle;fill-opacity:.73}
+[data-gear-active] .broadcast-halo-gear {fill:#fff;fill-opacity:1;font-weight:900;paint-order:stroke;stroke:#ecfaff;stroke-width:.9}
+.broadcast-halo-gear-grain {opacity:.22}
+.broadcast-halo-rpm-tick {fill:#b5ced1;font-size:13px;font-weight:650}
+.broadcast-halo-rpm-base {fill:none;stroke:#91acb4;stroke-width:4.5;opacity:.34}
+.broadcast-halo-rpm-progress {fill:none;stroke:var(--halo-team-color,#ffa754);stroke-width:5.2}
+.broadcast-halo-rpm-scale {fill:none;stroke:#b9d7df;stroke-width:2.55;opacity:.49}
+
+@keyframes broadcast-halo-reveal { from {opacity:0} to {opacity:1} }
+@media (prefers-reduced-motion:no-preference) {
+  /* Update only the instrument paint. Received numbers and state attributes are immediate. */
+  .broadcast-halo-pedal-segment {transition:fill-opacity 95ms linear,fill 95ms linear}
+  .broadcast-halo-pedal-segment[data-filled=true] {transition-duration:65ms}
+  .broadcast-halo-battery-fill {transition:width 140ms ease-out}
+  .broadcast-halo-rpm-progress {transition:stroke-dashoffset 78ms linear}
+  .broadcast-halo-gear {transition:fill-opacity 68ms linear,fill 68ms linear}
+  :is(.broadcast-halo-boost,.broadcast-halo-overtake,.broadcast-halo-boost-marks,.broadcast-halo-mode-text) {
+    transition:fill 65ms ease-out,fill-opacity 65ms ease-out,stroke 65ms ease-out,stroke-opacity 65ms ease-out;
+  }
+  [data-halo-piece][data-active=true] :is(.broadcast-halo-boost,.broadcast-halo-overtake,.broadcast-halo-boost-marks,.broadcast-halo-mode-text) {
+    transition-duration:24ms;
+  }
+  .broadcast-halo-turn-cue {transition:opacity 85ms ease-out,visibility 0s}
+  .broadcast-halo-turn-cue[data-shown=false] {transition-delay:0s,85ms}
+  @supports (d:path("M0 0L1 0")) {
+    .broadcast-halo-aero-mark {transition:d 100ms ease-in-out}
+    .broadcast-halo-energy-fill {transition:d 90ms ease-out}
+  }
+  .broadcast-halo-arch,.broadcast-halo-underarch {animation:broadcast-halo-reveal .32s ease-out both}
+  .broadcast-halo-glass-backing,.broadcast-halo-hub-shell {animation:broadcast-halo-reveal .41s .12s ease-out both}
+  .broadcast-halo-meters,.broadcast-halo-right-glass,.broadcast-halo [data-halo-piece=turn] {
+    animation:broadcast-halo-reveal .38s .32s ease-out both;
+  }
+  .broadcast-halo-speed-readings,.broadcast-halo-drivers,
+  .broadcast-halo [data-halo-piece]:is([data-halo-piece=battery],[data-halo-piece=aero],[data-halo-piece=gears],[data-halo-piece=rpm]) {
+    animation:broadcast-halo-reveal .36s .53s ease-out both;
+  }
+}

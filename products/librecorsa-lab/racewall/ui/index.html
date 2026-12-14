@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0e13">
+  <meta name="color-scheme" content="dark">
+  <title>PITWALL · 赛车工程台</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./wall.css">
+  <link rel="stylesheet" href="./race-timing.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="skip" href="#desk">跳到工程台</a>
+      <div class="identity"><img alt="" width="33" height="33" src="./mark.svg"><span>PITWALL <small>赛车工程台</small></span></div>
+      <div id="link-state" class="link-state" data-state="idle" role="status"><span></span><b id="link-label">未连接</b></div>
+    </div>
+  </header>
+
+  <main class="frame desk" id="desk">
+    <section class="session" aria-label="车手席位">
+      <div class="session-title">
+        <p class="overline">PITWALL RACE <span id="seat-mode">· 工程师席位</span></p>
+        <h1 id="seat-driver">连接车手</h1>
+        <p id="seat-track">在车手端开启席位，使用对方发来的邀请。</p>
+      </div>
+      <div class="join">
+        <form id="join-form">
+          <label for="invite">工程台邀请</label>
+          <div class="join-entry"><input id="invite" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="粘贴邀请链接" required maxlength="240">
+            <button class="primary" type="submit">连接</button></div>
+        </form>
+        <button id="disconnect" type="button" hidden>退出席位</button>
+        <a id="launch-driver" href="/" target="_blank" rel="noreferrer">车手端 ↗</a>
+        <a id="radio-jump" href="#radio-panel" hidden>车队指令 ↓</a>
+      </div>
+      <p id="join-alert" class="join-alert" role="alert" hidden></p>
+    </section>
+
+    <div class="telemetry" id="telemetry">
+      <section class="timing" aria-label="车手计时">
+        <div><h2>当前圈</h2><b id="clock-current">—</b><small id="lap-label">等待遥测</small></div>
+        <div><h2>上一圈</h2><b id="clock-last">—</b><small id="last-valid">—</small></div>
+        <div><h2>最快有效圈</h2><b id="clock-best">—</b><small>本次驾驶</small></div>
+        <div><h2>分段</h2>
+          <div class="sectors"><span>S1 <b id="sector-1">—</b></span><span>S2 <b id="sector-2">—</b></span><span>S3 <b id="sector-3">—</b></span></div>
+        </div>
+      </section>
+
+      <details class="panel" id="official-timing" hidden>
+        <summary>全场实时计时 · Mini Sector</summary>
+        <div id="engineer-live-timing"></div>
+      </details>
+      <div class="data-rail">
+      <section class="panel circuit" aria-labelledby="map-title">
+        <header class="panel-head"><div><p class="overline">实时车阵</p><h2 id="map-title">赛道与车位</h2></div><span id="field-count" class="pill">—</span></header>
+        <dl class="gap-strip">
+          <div><dt>距前车 <span id="gap-ahead-code"></span></dt><dd id="gap-ahead">—</dd></div>
+          <div><dt>距后车 <span id="gap-behind-code"></span></dt><dd id="gap-behind">—</dd></div>
+        </dl>
+        <div class="diagram">
+          <svg id="track-map" viewBox="0 0 580 286" role="img" aria-label="尚无赛道和车位">
+            <path id="track-outline"></path><path id="track-line"></path><path id="pit-line"></path>
+            <circle id="start-dot" r="5" hidden></circle>
+            <g id="field-dots" aria-hidden="true"></g>
+            <circle id="player-glow" r="13" hidden></circle>
+            <circle id="player-dot" r="6.5" hidden></circle>
+          </svg>
+          <p id="map-hint">连上车手后显示赛道与实时车位</p>
+        </div>
+        <div class="map-legend"><span><i class="dot"></i>本车</span><span id="field-legend" hidden><i class="rival-mark"></i>同场车辆</span><span><i class="start-mark"></i>起终点</span><span id="pit-legend" hidden><i class="pit-mark"></i>维修区</span><span class="map-location"><b id="map-position">—</b><span id="track-progress">—</span></span></div>
+        <dl class="car-strip">
+          <div><dt>车速 <small>km/h</small></dt><dd id="car-speed">—</dd></div>
+          <div><dt>挡位</dt><dd id="car-gear">—</dd></div>
+          <div><dt>燃油 <small>kg</small></dt><dd id="car-fuel">—</dd></div>
+          <div><dt>电量</dt><dd id="car-energy">—</dd></div>
+        </dl>
+      </section>
+
+      <section class="panel activity" aria-labelledby="laps-title">
+        <header class="panel-head"><div><p class="overline">同一次驾驶</p><h2 id="laps-title">圈速与进出站记录</h2></div></header>
+        <table class="laps">
+          <thead><tr><th scope="col">圈次</th><th scope="col">圈速</th><th scope="col">状态</th></tr></thead>
+          <tbody id="laps-body"><tr><td colspan="3">尚无完整计时圈</td></tr></tbody>
+        </table>
+        <ol id="pit-log" class="log" aria-label="进出站记录"></ol>
+      </section>
+      </div>
+
+      <div class="control-rail">
+      <section class="panel radio" id="radio-panel" aria-labelledby="radio-title">
+        <header class="panel-head"><div><p class="overline">车手与工程师</p><h2 id="radio-title">车队指令</h2></div><span id="radio-tag" class="pill">未连线</span></header>
+        <div class="pit-status">
+          <span>维修区</span><b id="pit-state">—</b>
+          <small id="pit-details">等待车手遥测</small>
+        </div>
+        <fieldset class="calls" id="calls" disabled>
+          <legend class="sr-only">发送预设指令</legend>
+          <button type="button" data-call="box" class="primary">本圈进站 <small>注意限速</small></button>
+          <button type="button" data-call="stay">留在赛道 <small>本圈不停</small></button>
+          <button type="button" data-call="save">管理轮胎 <small>留意胎温</small></button>
+          <button type="button" data-call="push">可以推进 <small>留意赛道边界</small></button>
+        </fieldset>
+        <p id="radio-message" class="radio-message" role="status">车手开始驾驶后可发指令。</p>
+        <ol id="radio-log" class="log" aria-label="最近指令" tabindex="0"></ol>
+      </section>
+
+      <section class="panel tyres" aria-labelledby="tyre-title">
+        <header class="panel-head"><div><p class="overline">驾驶遥测</p><h2 id="tyre-title">轮胎与踏板</h2></div><span id="tyre-compound" class="pill">—</span></header>
+        <div class="tyres-grid">
+          <table class="rubber">
+            <thead><tr><th scope="col">轮位</th><th scope="col">胎温 <small>°C</small></th><th scope="col">磨损 <small>%</small></th><th scope="col">胎压 <small>psi</small></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">左前</th><td id="temp-0">—</td><td id="wear-0">—</td><td id="pressure-0">—</td></tr>
+              <tr><th scope="row">右前</th><td id="temp-1">—</td><td id="wear-1">—</td><td id="pressure-1">—</td></tr>
+              <tr><th scope="row">左后</th><td id="temp-2">—</td><td id="wear-2">—</td><td id="pressure-2">—</td></tr>
+              <tr><th scope="row">右后</th><td id="temp-3">—</td><td id="wear-3">—</td><td id="pressure-3">—</td></tr>
+            </tbody>
+          </table>
+          <div class="pedals">
+            <div><label for="throttle"><span>油门</span><b id="throttle-val">—</b></label><meter id="throttle" max="1" value="0"></meter></div>
+            <div><label for="brake"><span>制动</span><b id="brake-val">—</b></label><meter id="brake" max="1" value="0"></meter></div>
+            <p><span>气动</span><b id="car-aero">—</b></p>
+          </div>
+        </div>
+      </section>
+
+      </div>
+    </div>
+  </main>
+  <footer class="frame footer"><span>两端联调 · 数据来自车手端，不作为正式比赛成绩。</span><a id="source-link" href="/about/" rel="noreferrer">开源与素材署名</a></footer>
+  <script type="module" src="./desk.mjs"></script>
+</body>
+</html>

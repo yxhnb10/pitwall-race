@@ -1,0 +1,44 @@
+[
+  {
+    "id": "spa_francorchamps_practice",
+    "name": "Spa-Francorchamps",
+    "layout": "Free practice",
+    "country": "Belgium",
+    "city": "Stavelot",
+    "lengthM": 7003,
+    "turns": 19,
+    "direction": "clockwise",
+    "quality": "sim",
+    "type": "permanent",
+    "dataUrl": "/tracks/spa_francorchamps_practice/track_data.json",
+    "credit": {
+      "title": "Ardennen-Spa Reworked for Speed Dreams",
+      "author": "Leandro Vergara (leillo1975), with madbad",
+      "url": "https://codeberg.org/leillo1975/ardennen-spa",
+      "license": "CC BY 4.0 · Track definition GPL-2.0-or-later",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Converted for PITWALL. Notices, original layout and source link: /tracks/spa_francorchamps_practice/NOTICE.txt."
+    }
+  },
+  {
+    "id": "sepang_practice",
+    "name": "Sepang International Circuit",
+    "layout": "Free practice",
+    "country": "Malaysia",
+    "city": "Sepang",
+    "lengthM": 5545.21,
+    "turns": 15,
+    "direction": "clockwise",
+    "quality": "sim",
+    "type": "permanent",
+    "dataUrl": "/tracks/sepang_practice/track_data.json",
+    "credit": {
+      "title": "Sepang International Circuit — open geographic practice reconstruction",
+      "author": "TUMFTM, OpenStreetMap contributors, Tomislav Bacinger, Copernicus GLO-30, and PITWALL",
+      "url": "https://github.com/TUMFTM/racetrack-database",
+      "license": "LGPL-3.0 · ODbL 1.0 · MIT · Copernicus GLO-30",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "note": "Source data and licences: /tracks/sepang_practice/NOTICE.txt."
+    }
+  }
+]

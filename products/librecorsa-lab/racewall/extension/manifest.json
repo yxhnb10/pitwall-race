@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "PITWALL 赛车工程台",
+  "version": "0.1.0",
+  "description": "连接获邀的 PITWALL RACE 车手并发送需要车手确认的比赛指令。",
+  "minimum_chrome_version": "114",
+  "action": { "default_title": "打开赛车工程台" },
+  "permissions": ["sidePanel"],
+  "host_permissions": ["https://race.pitwallf1.tech/*", "http://127.0.0.1/*", "http://localhost/*"],
+  "background": { "service_worker": "worker.js" },
+  "side_panel": { "default_path": "index.html" }
+}

@@ -1,0 +1,903 @@
+{
+  "screen": {
+    "title": "설정",
+    "dialogLabel": "설정",
+    "detailLabel": "표시할 설정 범위",
+    "simple": "간단",
+    "advanced": "고급",
+    "close": "닫기",
+    "categoriesLabel": "설정 카테고리",
+    "sectionsLabel": "{category} 섹션",
+    "paneLabel": "{category}: {tab}",
+    "noAdvancedHere": "이 페이지에는 고급 설정이 없습니다",
+    "moreInAdvanced": "고급 모드에 더 많은 설정이 있습니다",
+    "steeringInAdvanced": "조향 보조는 고급 모드에 있습니다",
+    "categories": {
+      "driving": "주행",
+      "controls": "조작",
+      "ffb": "포스 피드백",
+      "display": "디스플레이",
+      "audio": "오디오",
+      "profile": "프로필 및 데이터"
+    },
+    "tabs": {
+      "driving": {
+        "assists": "주행 보조",
+        "steering": "조향 보조"
+      },
+      "controls": {
+        "device": "장치",
+        "keyboard": "키보드",
+        "controller": "컨트롤러",
+        "wheel": "휠",
+        "touch": "터치"
+      },
+      "ffb": {
+        "main": "포스 피드백"
+      },
+      "display": {
+        "graphics": "그래픽",
+        "hud": "HUD",
+        "camera": "카메라",
+        "interface": "인터페이스",
+        "screens": "화면"
+      },
+      "audio": {
+        "main": "오디오"
+      },
+      "profile": {
+        "driver": "드라이버",
+        "account": "계정",
+        "data": "데이터"
+      }
+    },
+    "prompts": {
+      "move": "이동",
+      "change": "변경",
+      "tabs": "탭",
+      "resetRow": "항목 초기화",
+      "showAdvanced": "고급 표시",
+      "showSimple": "간단 표시",
+      "back": "뒤로"
+    }
+  },
+  "field": {
+    "resetRow": "{setting} 기본값으로 초기화",
+    "reset": "초기화",
+    "resetTitle": "{card}을(를) 초기화하시겠습니까?",
+    "resetConfirm": "초기화",
+    "resetBody": "{what}을(를) 기본값으로 초기화합니다.",
+    "resetBodyDefault": "이 설정들을 기본값으로 초기화합니다.",
+    "showAdvanced": "고급 표시"
+  },
+  "values": {
+    "off": "꺼짐",
+    "linear": "선형",
+    "progressive": "점진 {value}",
+    "aggressive": "공격적 {value}",
+    "raw": "원본",
+    "fullLock": "{value}, 풀 록"
+  },
+  "off": {
+    "triggerPedals": "트리거 페달 필요",
+    "touchScreen": "터치스크린 필요"
+  },
+  "rows": {
+    "assistLevel": {
+      "label": "주행 보조 수준",
+      "options": {
+        "beginner": "입문",
+        "intermediate": "중급",
+        "sim": "시뮬레이션"
+      },
+      "details": {
+        "beginner": "전체 TC 및 ABS, 레이싱 라인, 조향 보조",
+        "intermediate": "TC 및 ABS, 레이싱 라인",
+        "sim": "TC 없음, ABS 없음, 레이싱 라인 없음"
+      }
+    },
+    "assistPreset": {
+      "label": "트랙션 컨트롤 및 ABS",
+      "options": {
+        "pro": "꺼짐",
+        "semi_pro": "TC + ABS",
+        "assisted": "전체"
+      }
+    },
+    "racingLine": {
+      "label": "레이싱 라인",
+      "hint": "{key} 키"
+    },
+    "autoGearbox": {
+      "label": "자동 변속기",
+      "hint": "수동 키: {up} / {down}"
+    },
+    "autoOvertake": {
+      "label": "자동 오버테이크",
+      "hint": "2026 F1: 획득한 오버테이크를 직선에서 자동 사용, {key}를 누를 때보다 낮은 출력"
+    },
+    "autoClutch": {
+      "label": "자동 클러치",
+      "hint": "시동 꺼짐 방지, 수동 클러치 출발을 사용하려면 끄십시오",
+      "off": {
+        "gearbox": "수동 변속기 필요",
+        "wheel": "조작 > 휠에서 클러치를 할당하십시오",
+        "controller": "조작 > 컨트롤러에서 클러치를 할당하십시오",
+        "touch": "터치 조작에서는 사용할 수 없습니다",
+        "keyboard": "조작 > 키보드에서 클러치를 할당하십시오"
+      },
+      "overridden": {
+        "gearbox": "일시적으로 꺼져 있습니다(수동 변속기 필요). 기본값을 복원하려면 켜십시오",
+        "wheel": "일시적으로 꺼져 있습니다(조작 > 휠에서 클러치 할당 필요). 기본값을 복원하려면 켜십시오",
+        "controller": "일시적으로 꺼져 있습니다(조작 > 컨트롤러에서 클러치 할당 필요). 기본값을 복원하려면 켜십시오",
+        "touch": "일시적으로 꺼져 있습니다(터치 조작에서는 사용 불가). 기본값을 복원하려면 켜십시오",
+        "keyboard": "일시적으로 꺼져 있습니다(조작 > 키보드에서 클러치 할당 필요). 기본값을 복원하려면 켜십시오"
+      }
+    },
+    "gamepadAssist": {
+      "label": "컨트롤러 조향 보조",
+      "hint": "조향각을 프런트 타이어 그립 한계 내로 제한하고 슬라이드를 제어합니다"
+    },
+    "exitAssist": {
+      "label": "스로틀 보조",
+      "hint": "리어 슬립 시 스로틀을 조절합니다(키보드, TC 꺼짐)"
+    },
+    "brakeAssist": {
+      "label": "브레이크 보조",
+      "hint": "록업 시 브레이크를 조절합니다(키보드, ABS 꺼짐)"
+    },
+    "realism": {
+      "label": "시뮬레이션 리얼리즘"
+    },
+    "launch": {
+      "label": "출발 방식"
+    },
+    "ghost": {
+      "label": "베스트 랩 고스트"
+    },
+    "steeringPreset": {
+      "label": "프리셋",
+      "custom": "사용자 지정",
+      "options": {
+        "custom": "사용자 지정"
+      }
+    },
+    "pedalAssistStrength": {
+      "label": "페달 보조 강도",
+      "hint": "스로틀 보조와 브레이크 보조가 입력을 얼마나 일찍, 얼마나 강하게 완화할지 설정합니다"
+    },
+    "mouseSteer": {
+      "label": "마우스 조향",
+      "hint": "{key} 키"
+    },
+    "throttleRiseS": {
+      "label": "스로틀 상승 시간"
+    },
+    "brakeRiseS": {
+      "label": "브레이크 상승 시간"
+    },
+    "steerRiseS": {
+      "label": "조향 부드러움",
+      "hint": "낮을수록 반응이 빠릅니다"
+    },
+    "steerReturnS": {
+      "label": "조향 복귀 속도"
+    },
+    "halfThrottle": {
+      "label": "하프 스로틀"
+    },
+    "halfBrake": {
+      "label": "하프 브레이크"
+    },
+    "rumble": {
+      "label": "진동"
+    },
+    "steeringRate": {
+      "label": "조향 속도"
+    },
+    "deadzone": {
+      "label": "내부 데드존"
+    },
+    "outerDeadzone": {
+      "label": "외부 데드존"
+    },
+    "linearity": {
+      "label": "스틱 선형성",
+      "hint": "1보다 높으면 중앙 부근이 부드러워집니다"
+    },
+    "throttleGamma": {
+      "label": "스로틀 곡선",
+      "hint": "1보다 높으면 약한 입력이 부드러워집니다"
+    },
+    "brakeGamma": {
+      "label": "브레이크 곡선",
+      "hint": "1보다 높으면 약한 제동이 부드러워집니다"
+    },
+    "stickPedalDeadzone": {
+      "label": "페달 스틱 데드존",
+      "off": "스틱 페달 필요"
+    },
+    "triggerRumble": {
+      "label": "트리거 진동",
+      "hint": "트리거로 슬립, ABS 및 휠스핀 피드백 전달"
+    },
+    "triggerSlipAlwaysOn": {
+      "label": "ABS/TC 켜짐 시 트리거 슬립 유지",
+      "off": "트리거 진동 필요"
+    },
+    "steerDeadzone": {
+      "label": "중앙 데드존"
+    },
+    "steerSmoothingS": {
+      "label": "입력 필터"
+    },
+    "wheelBrakeGamma": {
+      "label": "브레이크 곡선",
+      "hint": "로드셀은 1.0 · 포텐셔미터는 1.3~1.6 권장"
+    },
+    "touchMode": {
+      "label": "터치 조작",
+      "options": {
+        "auto": "자동",
+        "on": "켜짐",
+        "off": "꺼짐"
+      }
+    },
+    "touchLayout": {
+      "label": "터치 방식",
+      "hint": "아날로그 드래그 슬라이더 또는 디지털 버튼",
+      "off": "터치 조작이 꺼져 있습니다",
+      "options": {
+        "sliders": "슬라이더",
+        "buttons": "버튼"
+      }
+    },
+    "tiltSteer": {
+      "label": "기울여 조향"
+    },
+    "tiltRangeDeg": {
+      "label": "기울기 범위",
+      "off": "기울여 조향 필요"
+    },
+    "ffbEnabled": {
+      "label": "포스 피드백"
+    },
+    "ffbGain": {
+      "label": "강도",
+      "hintPerCar": "아래의 차량별 게인({gain})이 우선 적용됩니다"
+    },
+    "ffbDamping": {
+      "label": "댐핑"
+    },
+    "ffbKerb": {
+      "label": "연석 진동"
+    },
+    "ffbAbs": {
+      "label": "ABS 진동"
+    },
+    "ffbSlip": {
+      "label": "슬립 진동",
+      "hint": "WebHID 전용"
+    },
+    "ffbShift": {
+      "label": "변속 경고",
+      "hint": "WebHID 전용"
+    },
+    "ffbCurve": {
+      "label": "포스 곡선",
+      "hint": "음수는 약한 힘을 증폭 · 양수는 최대 출력 여유 확보"
+    },
+    "ffbMinForce": {
+      "label": "최소 힘",
+      "hint": "중앙 데드존을 제거합니다",
+      "hintPerCar": "차량별 최소 힘이 우선 적용됩니다"
+    },
+    "ffbFilterS": {
+      "label": "부드러움"
+    },
+    "ffbDownforceComp": {
+      "label": "다운포스 보정",
+      "hint": "고속 에어로 클리핑을 줄입니다"
+    },
+    "ffbFriction": {
+      "label": "마찰",
+      "hint": "휠 하드웨어 효과"
+    },
+    "ffbInertia": {
+      "label": "관성",
+      "hint": "휠 하드웨어 효과"
+    },
+    "ffbCollisionGuard": {
+      "label": "충돌 보호",
+      "hint": "충격 시 급격한 힘 증가를 제한합니다"
+    },
+    "revLeds": {
+      "label": "RPM 라이트"
+    },
+    "quality": {
+      "label": "품질",
+      "options": {
+        "low": "낮음",
+        "medium": "보통",
+        "high": "높음"
+      },
+      "details": {
+        "low": "그림자·블룸 없음, 낮은 해상도",
+        "medium": "그림자 켜짐, 블룸 없음",
+        "mediumTouch": "그림자 켜짐, 블룸·MSAA 없음",
+        "high": "모든 효과 적용",
+        "highTouch": "MSAA 제외 모든 효과 적용"
+      }
+    },
+    "sharpLow": {
+      "label": "선명한 낮음",
+      "hint": "낮음 품질을 보통 해상도로 렌더링",
+      "hintAuto": "낮음 품질을 보통 해상도로 렌더링하며 자동 품질이 이를 끌 수 있습니다",
+      "off": "품질을 낮음으로 설정해야 합니다"
+    },
+    "renderScale": {
+      "label": "렌더 해상도"
+    },
+    "sharpen": {
+      "label": "선명하게",
+      "hint": "스케일링 후 윤곽선과 아스팔트를 선명하게 만듭니다"
+    },
+    "fpsCap": {
+      "label": "프레임 레이트",
+      "hint": "30 fps는 모바일 발열을 줄입니다",
+      "options": {
+        "full": "제한 없음",
+        "fps30": "30 fps"
+      }
+    },
+    "autoQuality": {
+      "label": "자동 품질",
+      "hint": "프레임 저하가 지속되면 품질을 자동으로 낮춥니다",
+      "hintLowered": "하향 조정됨: {what}"
+    },
+    "autoQualityMinScale": {
+      "label": "최소 해상도",
+      "hint": "자동 품질이 렌더 해상도를 이 값 아래로 낮추지 않습니다",
+      "hintLow": "해상도가 유지됩니다. 낮음에는 끌 수 있는 효과가 없습니다",
+      "hintEffects": "해상도가 유지되며 효과만 단계적으로 낮아집니다",
+      "off": "자동 품질을 켜야 합니다"
+    },
+    "driverBody": {
+      "label": "드라이버 신체 표시"
+    },
+    "hudScale": {
+      "label": "크기"
+    },
+    "deltaBar": {
+      "label": "델타 바"
+    },
+    "lapSummary": {
+      "label": "랩 요약"
+    },
+    "virtualMirror": {
+      "label": "미러",
+      "options": {
+        "auto": "자동",
+        "always": "항상",
+        "off": "꺼짐"
+      }
+    },
+    "radar": {
+      "label": "근접 레이더"
+    },
+    "showPlayerNames": {
+      "label": "플레이어 이름표"
+    },
+    "preRaceShow": {
+      "label": "커리어 프리 레이스 쇼",
+      "hint": "각 커리어 라운드 전에 음악과 함께 서킷, 날씨, 타이어, 그리드를 보여 줍니다. Space로 건너뛰고 Enter로 시작합니다."
+    },
+    "fullPodium": {
+      "label": "전체 화면 포디움",
+      "hint": "AI 레이스가 끝나면 결과 전에 포디움의 상위 3명, 상위 10명, 패스티스트 랩을 보여 줍니다. 아무 키나 누르면 닫힙니다."
+    },
+    "raceEventCards": {
+      "label": "레이스 이벤트 카드",
+      "hint": "AI 레이스에서 차량이 우승하거나 선두로 나서거나 패스티스트 랩을 기록하거나 피트 스톱을 하거나 리타이어하면 드라이버 카드를, 접전에는 예측과 함께 배틀 스트립을 보여 줍니다."
+    },
+    "boardWidget": {
+      "label": "랩 보드",
+      "options": {
+        "lapEnd": "랩 종료 시",
+        "open": "열림",
+        "closed": "닫힘"
+      }
+    },
+    "engineeringTelemetry": {
+      "label": "서스펜션 및 에어로 텔레메트리",
+      "hint": "실시간 휠 그립, 범프스톱 스트로크, 차고, 에어로 밸런스 및 디퍼렌셜 잠금"
+    },
+    "inputTrace": {
+      "label": "입력 그래프"
+    },
+    "towerGaps": {
+      "label": "타이밍 타워 격차",
+      "options": {
+        "interval": "앞차 간격",
+        "leader": "선두 격차"
+      }
+    },
+    "mapMode": {
+      "label": "맵 모드",
+      "options": {
+        "full": "전체 랩",
+        "local": "확대"
+      }
+    },
+    "splitGaps": {
+      "label": "섹터 격차"
+    },
+    "mfdAutoCollapse": {
+      "label": "MFD 자동 접기"
+    },
+    "camera": {
+      "label": "기본 시점",
+      "hint": "{key} 키"
+    },
+    "cockpitFovDeg": {
+      "label": "시야각(FOV)",
+      "hintCarOwn": "각 차량의 기본값 사용",
+      "hintCarDefault": "차량 기본값: {degrees}°",
+      "valueCar": "{value}°(차량)",
+      "offTrueFov": "화면의 실제 시야각으로 설정됨"
+    },
+    "headMovement": {
+      "label": "시선 흔들림",
+      "options": {
+        "natural": "자연스럽게",
+        "static": "고정"
+      }
+    },
+    "language": {
+      "label": "언어",
+      "options": {
+        "auto": "자동"
+      },
+      "details": {
+        "auto": "브라우저 언어 따름"
+      }
+    },
+    "speedUnit": {
+      "label": "속도"
+    },
+    "temperatureUnit": {
+      "label": "온도"
+    },
+    "pressureUnit": {
+      "label": "타이어 공기압"
+    },
+    "uiScale": {
+      "label": "인터페이스 크기"
+    },
+    "palette": {
+      "label": "색약 팔레트",
+      "options": {
+        "standard": "표준",
+        "protan": "적색약",
+        "deutan": "녹색약",
+        "tritan": "청색약"
+      },
+      "details": {
+        "protan": "제1색맹 및 제1색약",
+        "deutan": "제2색맹 및 제2색약",
+        "tritan": "제3색맹 및 제3색약"
+      }
+    },
+    "volume": {
+      "label": "마스터 볼륨"
+    },
+    "kerbs": {
+      "label": "연석"
+    },
+    "muted": {
+      "label": "음소거",
+      "hint": "{key} 키"
+    },
+    "drsBeep": {
+      "label": "DRS 알림음"
+    },
+    "shiftBeep": {
+      "label": "변속 알림음"
+    },
+    "spotter": {
+      "label": "스포터",
+      "hint": "나란히 달리는 차량 위치를 음성으로 알려 줍니다(영문 음성: car left, car right, three wide, clear)",
+      "off": "스포터가 꺼져 있습니다"
+    },
+    "spotterVolume": {
+      "label": "스포터 볼륨"
+    },
+    "spotterVoice": {
+      "label": "스포터 음성"
+    },
+    "spotterRadio": {
+      "label": "무전 음향",
+      "hint": "매 안내 전 클릭음과 함께 팀 무전처럼 들리게 합니다"
+    },
+    "musicOn": {
+      "label": "음악"
+    },
+    "menuMusic": {
+      "label": "메뉴 음악"
+    },
+    "raceMusicOn": {
+      "label": "주행 중 음악"
+    },
+    "raceMusic": {
+      "label": "레이스 음악",
+      "hint": "곡 건너뛰기: {key}",
+      "off": "주행 중 음악이 꺼져 있습니다"
+    },
+    "replayMusic": {
+      "label": "결과 및 리플레이 음악"
+    },
+    "autoUpload": {
+      "label": "베스트 랩 자동 업로드"
+    },
+    "telemetryOut": {
+      "label": "UDP 텔레메트리",
+      "hint": "로컬 브리지(대시보드, 베이스 셰이커)로 실시간 텔레메트리를 전송합니다"
+    },
+    "practiceDamage": {
+      "label": "연습 손상",
+      "hints": {
+        "off": "연습 및 타임 트라이얼에서 손상 없음",
+        "reduced": "손상 절반 적용; 차량이 파손되면 수리된 상태로 플라잉 랩을 재시작합니다",
+        "full": "레이스 손상 적용; 차량이 파손되면 수리된 상태로 플라잉 랩을 재시작합니다"
+      }
+    },
+    "screensMode": {
+      "label": "화면",
+      "hint": "나란히 배치한 화면 3개가 각자의 시점을 표시하며, 메뉴와 HUD는 중앙 화면에 표시됩니다. NVIDIA Surround 또는 AMD Eyefinity로 게임을 세 화면에 걸쳐 확장하십시오.",
+      "options": {
+        "single": "1개",
+        "triple": "3개"
+      }
+    },
+    "screenSize": {
+      "label": "화면 크기",
+      "hint": "화면 1개의 표시 영역 대각선 길이(제품 표기 크기)",
+      "value": "{value}인치"
+    },
+    "screenDistance": {
+      "label": "화면과의 거리",
+      "hint": "눈에서 중앙 화면까지 정면으로 잰 거리"
+    },
+    "screenBezel": {
+      "label": "베젤",
+      "hint": "화면 1개의 표시 영역 옆 테두리 너비입니다. Surround나 Eyefinity에서 이미 베젤을 보정하면 0, 베젤을 가리는 광학 스트립을 쓰면 음수로 설정하십시오"
+    },
+    "sideAngle": {
+      "label": "측면 화면 각도",
+      "hint": "중앙 화면 기준으로 측면 화면이 안쪽으로 꺾인 각도입니다. {degrees}°에서 화면 중앙이 눈을 정면으로 향합니다",
+      "valueFacing": "{value}°(눈 정면)"
+    },
+    "eyeHeight": {
+      "label": "눈높이",
+      "hint": "화면 중앙보다 눈이 위(+) 또는 아래(−)에 있는 높이"
+    },
+    "trueFov": {
+      "label": "실제 시야각",
+      "hint": "앉은 위치에서 화면이 담는 범위를 운전 시점에 그대로 표시합니다. 꺼짐 시 카메라의 시야각(FOV)을 사용합니다"
+    },
+    "sideScale": {
+      "label": "측면 화면 해상도",
+      "hint": "시야가 덜 집중되는 측면 화면의 디테일을 줄여 초당 프레임을 높입니다"
+    },
+    "screens": {
+      "tripleOnly": "화면 3개 전용"
+    }
+  },
+  "driving": {
+    "drivingAids": "주행 보조",
+    "pedalHelp": "페달 보조",
+    "onTrack": "주행 환경",
+    "keyboardSteering": "키보드 조향",
+    "controllerSteering": "컨트롤러 조향"
+  },
+  "controls": {
+    "activeDevice": "활성 장치",
+    "quickSetup": "빠른 설정",
+    "runSetupWizard": "설정 마법사 실행",
+    "runSetup": "설정 실행",
+    "touch": "터치"
+  },
+  "display": {
+    "layout": {
+      "title": "레이아웃",
+      "resetWhat": "HUD 레이아웃"
+    },
+    "placement": {
+      "title": "크기 및 위치",
+      "resetWhat": "HUD 크기와 이 레이아웃의 패널 위치",
+      "edit": "패널 위치",
+      "editHint": "실제 HUD 위에서 이 레이아웃의 패널을 옮기고 크기를 조절합니다.",
+      "editButton": "레이아웃 편집"
+    },
+    "graphics": {
+      "title": "그래픽",
+      "vr": "VR",
+      "vrOff": "WebXR 헤드셋 필요",
+      "experimental": "실험적",
+      "inVr": "VR 사용 중",
+      "enterVr": "VR 입장"
+    },
+    "hud": {
+      "title": "HUD 표시 항목"
+    },
+    "camera": {
+      "title": "카메라",
+      "freeCamera": "자유 카메라",
+      "freeCameraHint": "드래그 시점 · WASD 이동 · Q/E 고도 · 스크롤 속도 · R 초기화",
+      "freeCameraUnbound": "미지정",
+      "tvCamera": "트랙사이드 TV",
+      "tvCameraUnbound": "미지정",
+      "adjustSeat": "시트 조정",
+      "adjustSeatHint": "트랙에서 {key} 또는 {button} 길게 누르기",
+      "adjustSeatOff": "주행 중 사용 가능({key} 또는 {button} 길게 누르기)",
+      "adjust": "조정",
+      "resetSeats": "시트 위치 초기화",
+      "resetSeatsOff": "이미 기본값입니다",
+      "resetSeatsButton": "초기화",
+      "resetSeatsTitle": "시트 위치를 초기화하시겠습니까?",
+      "resetSeatsConfirm": "모두 초기화",
+      "resetSeatsBody": "모든 차량의 콕핏 및 대시보드 시트 오프셋을 초기화합니다."
+    },
+    "interface": {
+      "language": "언어",
+      "units": "단위",
+      "sizeColour": "크기 및 색상"
+    },
+    "screens": {
+      "title": "화면",
+      "viewTitle": "시야",
+      "diagramTitle": "위에서 본 배치",
+      "diagramLabel": "위에서 본 화면 배치와 각 화면이 표시하는 범위",
+      "picture": "화면 1개: {width} × {height} cm",
+      "trueFov": "실제 시야각: {degrees}°",
+      "total": "화면 3개 합산: {degrees}°",
+      "useFov": "{degrees}° 적용",
+      "useFovHint": "앉은 위치에서 화면이 담는 범위에 맞춰 시야각(FOV)을 설정합니다",
+      "fovNow": "현재 시야각(FOV): {degrees}°",
+      "notWide": "창 너비가 화면 3개 분량이 아닙니다. 각 화면에 개별 시점을 표시하려면 NVIDIA Surround 또는 AMD Eyefinity로 세 화면에 걸쳐 확장한 뒤 전체 화면으로 전환하십시오.",
+      "looksTriple": "창이 나란히 배치한 화면 3개 비율로 보입니다. 각 화면에 개별 시점을 표시하려면 3개를 선택하십시오."
+    }
+  },
+  "audio": {
+    "sound": "사운드",
+    "music": "음악",
+    "menuTracks": "메뉴 곡",
+    "raceTracks": "레이스 곡",
+    "resultsTracks": "결과 및 리플레이 곡",
+    "cockpitCues": "콕핏 알림음"
+  },
+  "profile": {
+    "driver": {
+      "title": "드라이버",
+      "name": "이름",
+      "code": "코드",
+      "colour": "색상",
+      "colourGroup": "색상",
+      "otherColour": "기타 색상",
+      "colours": {
+        "red": "빨간색",
+        "teal": "청록색",
+        "orange": "주황색",
+        "blue": "파란색",
+        "racingGreen": "레이싱 그린",
+        "navy": "네이비",
+        "silver": "실버",
+        "lime": "라임"
+      }
+    },
+    "stats": {
+      "title": "통계",
+      "note": "모든 세션을 합산한 기록입니다. 본인만 볼 수 있습니다.",
+      "timeDriven": "주행 시간",
+      "distance": "주행 거리",
+      "races": "레이스",
+      "wins": "우승",
+      "podiums": "포디움",
+      "fastestLaps": "패스티스트 랩",
+      "averageFinish": "평균 순위",
+      "retirements": "리타이어",
+      "mostDrivenCar": "최다 주행 차량",
+      "mostDrivenCircuit": "최다 주행 서킷",
+      "none": "아직 없음",
+      "hoursMinutes": "{hours}시간 {minutes}분",
+      "minutes": "{minutes}분",
+      "km": "{km} km"
+    },
+    "data": {
+      "driverKey": "드라이버 키",
+      "identityKey": "신원 키",
+      "identityKeyHint": "온라인 랩에 서명합니다. 다른 브라우저에서 쓰려면 백업하십시오",
+      "save": "저장",
+      "load": "불러오기",
+      "telemetry": "텔레메트리",
+      "udpPort": "UDP 포트",
+      "udpPortField": "UDP 포트",
+      "portConflict": "포트 {port}이(가) {app}(기본값 {defaultPort})과(와) 충돌합니다",
+      "portOff": "UDP 텔레메트리 필요",
+      "reset": "초기화",
+      "resetAll": "모든 설정 초기화",
+      "resetAllHint": "조작, 주행 보조, 디스플레이 및 오디오 기본값을 복원합니다",
+      "resetAllButton": "초기화",
+      "resetAllTitle": "모든 설정을 초기화하시겠습니까?",
+      "resetAllConfirm": "모두 초기화",
+      "resetAllBody": "모든 설정, 키 할당 및 보정이 기본값으로 초기화됩니다. 프로필, 셋업, 랩 타임은 유지됩니다.",
+      "clear": "저장된 데이터 지우기",
+      "clearHint": "로컬 설정, 드라이버 키, 랩, 고스트 및 셋업을 삭제합니다",
+      "clearButton": "지우기",
+      "clearTitle": "저장된 데이터를 지우시겠습니까?",
+      "clearConfirm": "모두 지우기",
+      "clearBody": "이 브라우저에서 모든 설정, 드라이버 키, 랩, 고스트, 셋업을 영구적으로 삭제한 뒤 새로고침합니다. 로그인된 기기는 먼저 계정에서 로그아웃되며, 계정과 클라우드 저장 데이터는 그대로 유지됩니다."
+    }
+  },
+  "hudPicker": {
+    "label": "HUD 레이아웃",
+    "thirdParty": "서드파티",
+    "thirdPartyNote": "다른 오픈 소스 HUD 프로젝트를 바탕으로 재현했으며 원제작자를 명시했습니다.",
+    "touchNote": "스마트폰에서는 항상 터치 HUD를 사용합니다.",
+    "description": "{detail}. 제작: {author}",
+    "descriptionSite": "{detail}. 제작: {author} · {site}",
+    "sourceLink": "{author} 제작 {layout} 소스(새 탭에서 열림)",
+    "siteLink": "{site}, {author}의 사이트(새 탭에서 열림)"
+  },
+  "account": {
+    "checking": "계정을 확인하는 중",
+    "unavailable": "지금은 계정 기능을 사용할 수 없습니다. 나중에 다시 시도해 주십시오.",
+    "deleted": "계정이 삭제되었습니다.",
+    "deletedLaps": "계정과 계정의 랩이 삭제되었습니다.",
+    "page": {
+      "intro": "계정은 선택 사항입니다. 계정을 만들면 모든 기기에서 드라이버 이름과 저장 데이터가 유지되며, 이메일은 수집하지 않습니다. 여기서 로그인하면 계정에 저장된 내용을 확인하거나 계정을 삭제할 수 있습니다.",
+      "privacy": "계정에 저장되는 내용은 <link>개인정보 처리 페이지</link>에서 확인할 수 있습니다."
+    },
+    "signedOut": {
+      "titlePage": "로그인",
+      "title": "계정",
+      "description": "로그인하면 모든 기기에서 드라이버 이름과 저장 데이터를 유지할 수 있습니다. 이메일은 수집하지 않습니다.",
+      "codeLabel": "다른 기기의 코드 사용",
+      "codeHint": "로그인된 기기에서 코드 표시를 선택한 뒤 여기에 입력하십시오",
+      "enterCode": "코드 입력",
+      "signInWith": "로그인 방법",
+      "oauthHint": "해당 서비스의 로그인 페이지가 열린 뒤 이곳으로 돌아옵니다",
+      "passkeyHint": "이 기기, 휴대폰 또는 보안 키의 패스키",
+      "passkey": "패스키",
+      "createLabel": "패스키로 계정 만들기",
+      "createHint": "다른 로그인 방법이 필요 없습니다",
+      "create": "만들기",
+      "needsBrowserCode": "{providers} 로그인에는 브라우저가 필요합니다. librecorsa.org/account에서 로그인하고 코드 표시를 선택한 뒤 여기에 코드를 입력하십시오.",
+      "needsBrowser": "{providers} 로그인에는 브라우저가 필요합니다."
+    },
+    "signedIn": {
+      "yourAccount": "내 계정",
+      "signedInWith": "{ways}(으)로 로그인됨",
+      "combineLabel": "합칠 저장 데이터",
+      "combineHint": "이 기기와 계정 모두에 저장 데이터가 있습니다",
+      "choose": "선택",
+      "save": "저장 데이터",
+      "syncing": "동기화 중",
+      "synced": "{ago} 동기화됨",
+      "cloudWritten": "클라우드 저장 데이터는 {ago} 기록되었습니다",
+      "notSynced": "아직 동기화되지 않았습니다",
+      "syncNow": "지금 동기화",
+      "signOut": "로그아웃",
+      "signOutHint": "이 기기는 저장 데이터를 그대로 유지합니다. 다시 로그인하면 내 이름으로 랩을 등록합니다",
+      "lastWay": "마지막 로그인 방법은 삭제할 수 없습니다. 대신 계정을 삭제해 주십시오."
+    },
+    "names": {
+      "title": "드라이버 이름",
+      "description": "이 계정의 모든 기기에서 이 이름으로 랩을 등록할 수 있습니다. 계정이 존재하는 동안 이 이름은 내 것으로 유지됩니다.",
+      "lastLap": "마지막 랩 {ago}",
+      "noLaps": "아직 랩 없음",
+      "none": "아직 드라이버 이름이 없습니다. 첫 랩을 등록하는 이름이 계정에 추가됩니다.",
+      "elsewhere": "{count, plural, other {{names}은(는) 다른 계정에 있습니다.}} 두 계정을 합치려면 아래에서 해당 계정의 로그인 방법을 추가하십시오."
+    },
+    "ways": {
+      "title": "로그인 방법",
+      "description": "각 서비스의 계정 ID만 보관하며, 이메일, 사용자 이름, 사진은 보관하지 않습니다.",
+      "added": "{date} 추가됨",
+      "addedUsed": "{date} 추가됨, {ago} 사용",
+      "notAdded": "추가되지 않음",
+      "remove": "제거",
+      "add": "추가",
+      "passkeyName": "패스키 ({date} 추가됨)",
+      "used": "{ago} 사용",
+      "addPasskey": "패스키 추가",
+      "addPasskeyHint": "이 기기의 화면 잠금, 휴대폰 또는 보안 키로 로그인합니다",
+      "combinePasskey": "패스키가 있는 계정과 합치기",
+      "combinePasskeyHint": "해당 계정의 이름, 기기, 저장 데이터가 이 계정에 합쳐집니다",
+      "usePasskey": "패스키 사용",
+      "desktopOthers": "다른 로그인 방법은 브라우저에서 librecorsa.org/account에서 추가할 수 있습니다."
+    },
+    "devices": {
+      "title": "기기",
+      "description": "이 계정에 로그인된 브라우저와 앱입니다.",
+      "thisBrowser": "이 브라우저",
+      "notJoined": "아직 연결되지 않은 기기",
+      "thisDevice": "현재 기기",
+      "seen": "{date} 로그인, 마지막 접속 {ago}",
+      "signOut": "로그아웃"
+    },
+    "keys": {
+      "title": "드라이버 키",
+      "description": "각 기기는 자체 드라이버 키로 랩에 서명합니다. 여기에 있는 모든 키는 계정의 이름으로 등록할 수 있습니다.",
+      "fallback": "드라이버 키 {id}",
+      "added": "{date} 추가됨",
+      "addedLap": "{date} 추가됨, 마지막 랩 {ago}",
+      "none": "아직 드라이버 키가 없습니다. 기기가 계정에 연결되면 키가 추가됩니다."
+    },
+    "remove": {
+      "identityTitle": "{provider} 로그인을 삭제하시겠습니까?",
+      "identityBody": "{provider}(으)로 더 이상 이 계정에 로그인할 수 없습니다. 나중에 다시 추가할 수 있습니다.",
+      "passkeyTitle": "이 패스키를 삭제하시겠습니까?",
+      "passkeyBody": "더 이상 이 계정에 로그인할 수 없습니다. 패스키를 보관 중인 기기나 비밀번호 관리자에서도 삭제할 수 있습니다.",
+      "keyTitle": "이 드라이버 키를 삭제하시겠습니까?",
+      "keyBody": "{label}의 랩은 더 이상 계정의 이름으로 등록되지 않습니다. 이미 보드에 있는 랩은 그대로 유지됩니다.",
+      "confirm": "제거"
+    },
+    "delete": {
+      "title": "계정 삭제",
+      "label": "이 계정 삭제",
+      "hint": "로그인 방법과 클라우드 저장 데이터가 삭제됩니다. 랩을 남길지는 직접 선택합니다",
+      "button": "삭제",
+      "question": "이 계정을 삭제하시겠습니까?",
+      "confirm": "계정 삭제",
+      "body": "계정, 로그인 방법, 클라우드 저장 데이터가 삭제됩니다. 이 기기에 저장된 내용은 그대로 유지됩니다.",
+      "lapsGo": "드라이버 이름이 랩, 레이스 결과, 배지와 함께 보드에서 삭제되며, 누구나 해당 이름을 사용할 수 있게 됩니다.",
+      "lapsStay": "드라이버 이름과 랩은 보드에 남습니다. 계정이 없으면 랩을 등록하지 않은 지 6개월이 지난 이름은 만료됩니다.",
+      "tick": "보드에서 내 랩과 레이스 결과도 함께 삭제"
+    },
+    "join": {
+      "notNow": "나중에",
+      "join": "연결",
+      "joining": "연결하는 중… 이 기기의 저장 데이터를 계정과 동기화하고 있습니다. 잠시 걸릴 수 있습니다.",
+      "body": "이 기기의 드라이버 이름과 저장 데이터가 해당 계정에 포함됩니다. 나중에를 선택하면 이 기기는 로그아웃됩니다.",
+      "codeBody": "이 기기의 드라이버 이름과 저장 데이터가 해당 계정에 포함됩니다."
+    },
+    "firstSync": {
+      "title": "두 저장 데이터를 합치시겠습니까?",
+      "combine": "합치기",
+      "useCloud": "클라우드 저장 데이터 사용",
+      "keepLocal": "이 기기의 저장 데이터 유지",
+      "notNow": "나중에",
+      "intro": "이 기기와 계정 모두에 저장 데이터가 있습니다.",
+      "thisDevice": "현재 기기",
+      "cloud": "클라우드 저장 데이터",
+      "bestLaps": "{count, plural, other {베스트 랩 <n>#</n>개}}",
+      "setups": "{count, plural, other {저장된 셋업 <n>#</n>개}}",
+      "races": "{count, plural, other {레이스 <n>#</n>회}}",
+      "savedAgoOn": "{device}에서 {ago} 저장됨",
+      "savedAgo": "{ago} 저장됨",
+      "savedOn": "{device}에서 저장됨",
+      "combineExplain": "<b>합치기.</b> 둘 다 유지합니다. 같은 항목이 둘 다 바뀐 경우 더 최근 변경이 적용됩니다.",
+      "cloudExplain": "<b>클라우드 저장 데이터 사용.</b> 이 기기가 계정의 설정, 셋업, 레이스 기록을 가져옵니다. 기존 내용은 대체됩니다.",
+      "localExplain": "<b>이 기기의 저장 데이터 유지.</b> 계정이 이 기기의 설정, 셋업, 레이스 기록을 가져옵니다. 다른 기기는 다음 시작 때 이를 받습니다.",
+      "bestLapsKept": "양쪽의 베스트 랩은 항상 유지됩니다."
+    },
+    "code": {
+      "title": "다른 기기의 코드 사용",
+      "how": "로그인된 기기에서 설정, 프로필 및 데이터, 계정을 차례로 열고 코드 표시를 선택하십시오.",
+      "label": "코드",
+      "continue": "계속",
+      "format": "코드는 영문자와 숫자 8자리이며, ABCD-EFGH 형식입니다"
+    },
+    "showCode": {
+      "label": "다른 기기용 코드 표시",
+      "hint": "데스크톱 앱 같은 다른 기기를 이 계정에 로그인시킵니다",
+      "hide": "숨기기",
+      "new": "새 코드",
+      "show": "코드 표시",
+      "aria": "코드 {code}",
+      "left": "{minutes, plural, =0 {1분 미만 남았습니다. 한 번만 사용할 수 있습니다.} other {#분 남았습니다. 한 번만 사용할 수 있습니다.}}",
+      "expired": "이 코드가 만료되었습니다. 새 코드를 선택해 다시 받으십시오.",
+      "how": "다른 기기에서 설정, 프로필 및 데이터, 계정을 차례로 열고 다른 기기의 코드 사용을 선택한 뒤 이 코드를 입력하십시오."
+    }
+  }
+}

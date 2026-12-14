@@ -1,0 +1,75 @@
+.race-live-timing {
+  --timing-bg:#151b22;
+  --timing-head:#191f27;
+  --timing-line:#3b444d;
+  --timing-muted:#aeb9c6;
+  --timing-best:#dd9cff;
+  --timing-personal:#92ebac;
+  --timing-normal:#f6d978;
+  --timing-neutral:#aeb9c6;
+  min-inline-size:0;
+  max-inline-size:100%;
+  margin-block:8px;
+}
+.race-live-timing [hidden] {display:none}
+.race-timing-info {
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  gap:6px 14px;padding:0 1px 7px;color:var(--timing-muted);font:600 12px/1.4 system-ui,sans-serif
+}
+.race-timing-signal[data-state=connected] {color:var(--timing-personal)}
+.race-timing-session {display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 10px;color:var(--timing-muted);margin-block-end:7px;
+  font:600 12px/1.4 system-ui,sans-serif}
+.race-timing-segment {color:#f5f9fd;letter-spacing:.04em}
+.race-timing-countdown {color:#f5f9fd;font-size:1rem;font-variant-numeric:tabular-nums}
+.race-timing-sc[data-sc-phase] {
+  --timing-sc-accent:#ffdc72;--timing-sc-bg:#2b261a;
+  display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 12px;
+  margin-block-end:7px;padding:7px 9px;border:1px solid var(--timing-line);border-inline-start:3px solid var(--timing-sc-accent);
+  border-radius:5px;background:var(--timing-sc-bg);color:var(--timing-sc-accent);font:600 12px/1.4 system-ui,sans-serif;
+}
+.race-timing-sc[data-sc-flag="green"] {--timing-sc-accent:#b9eb83;--timing-sc-bg:#202c1b}
+.race-timing-sc[data-sc-phase="finish"] {--timing-sc-accent:#e3ebf5;--timing-sc-bg:var(--timing-head)}
+.race-timing-sc-queue {font-variant-numeric:tabular-nums}
+.race-timing-sc-queue:empty {display:none}
+.race-timing-legend {display:flex;flex-wrap:wrap;gap:4px 12px;margin:0;padding:0;list-style:none}
+.race-timing-legend li {display:inline-flex;align-items:center;gap:5px}
+.race-timing-legend li::before {content:"";inline-size:7px;block-size:7px;border-radius:1px;background:var(--timing-color)}
+.race-live-timing [data-color=best] {--timing-color:var(--timing-best)}
+.race-live-timing [data-color=personal] {--timing-color:var(--timing-personal)}
+.race-live-timing [data-color=normal] {--timing-color:var(--timing-normal)}
+.race-live-timing [data-color=neutral] {--timing-color:var(--timing-neutral)}
+.race-timing-scroll {max-inline-size:100%;overflow-x:auto;overscroll-behavior-inline:contain;border:1px solid var(--timing-line);border-radius:8px}
+.race-timing-scroll:focus-visible {outline:2px solid #a8e7a9;outline-offset:3px}
+.race-timing-table {
+  border-collapse:separate;border-spacing:0;inline-size:100%;min-inline-size:48rem;
+  background:var(--timing-bg);color:#eff4f8;font:600 13px/1.35 system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;text-align:end
+}
+.race-timing-caption {position:absolute;inline-size:1px;block-size:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.race-timing-table :is(th,td) {padding:8px;border-block-end:1px solid var(--timing-line);white-space:nowrap}
+.race-timing-table thead th {background:var(--timing-head);color:var(--timing-muted);font-size:11px}
+.race-timing-table tbody tr:last-child > * {border-block-end:none}
+.race-timing-table :is(thead th:first-child,.race-timing-driver) {
+  position:sticky;inset-inline-start:0;z-index:1;text-align:start;min-inline-size:7.75rem;max-inline-size:9rem;
+  background:var(--timing-bg);border-inline-end:1px solid var(--timing-line)
+}
+.race-timing-table thead th:first-child {z-index:2;background:var(--timing-head)}
+.race-timing-rank {display:inline-block;min-inline-size:2ch;margin-inline-end:6px;color:var(--timing-muted)}
+.race-timing-name {display:inline-block;overflow:hidden;max-inline-size:7rem;text-overflow:ellipsis;vertical-align:bottom}
+.race-timing-driver-state {display:block;color:var(--timing-muted);font-size:11px}
+.race-timing-driver-state:empty {display:none}
+.race-timing-table .race-timing-empty {text-align:start;color:var(--timing-muted)}
+.race-timing-mini-cell {min-inline-size:13rem}
+.race-timing-mini {display:flex;align-items:center;gap:5px}
+.race-timing-mini-group {display:grid;flex:var(--count) 1 0;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:1px}
+.race-timing-mini-mark {display:block;block-size:8px;border-radius:1px;background:var(--timing-color,#343d47)}
+.race-timing-mini-mark[data-color] {transition:background-color .1s linear}
+.race-timing-no-mini {color:var(--timing-muted)}
+@media (prefers-reduced-motion:reduce) {.race-timing-mini-mark[data-color]{transition:none}}
+@media (max-width:480px) {
+  .race-timing-table :is(thead th:first-child,.race-timing-driver) {min-inline-size:6.75rem;max-inline-size:7.75rem}
+  .race-timing-name {max-inline-size:5.5rem}
+  .race-timing-legend {gap:4px 9px}
+}
+#official-timing > summary {min-block-size:44px;align-content:center;font-weight:700;cursor:pointer}
+#official-timing .race-timing-scroll {max-block-size:clamp(170px,32dvh,300px)}

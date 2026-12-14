@@ -1,0 +1,559 @@
+{
+  "creator": "PITWALL",
+  "source": "Recording supplied for LC25",
+  "redistribution": "Authorised by PITWALL",
+  "changes": "Period phase-aligned, crossfaded and mapped to LC25 playback RPM anchors.",
+  "limitations": [
+    "Game RPM anchors are playback targets, not measured telemetry.",
+    "Low RPM and throttle-release timbre are approximations from the provided track.",
+    "The mono capture contains no separate cockpit and exterior tracks."
+  ],
+  "files": [
+    {
+      "file": "engine_ext_on_4000.ogg",
+      "sha256": "0d6e2ca921e63dd238dc31c609825186d06c3c133a11f44afd54841dab14365b",
+      "sourceWindowSec": [
+        7.53,
+        7.98
+      ],
+      "trackedCycleHz": 71.923,
+      "pitchRatio": 0.4635,
+      "seconds": 1.38,
+      "decodedSeamJump": 0.032301
+    },
+    {
+      "file": "engine_int_on_4000.ogg",
+      "sha256": "bb36ff21da0b7e855279671a342166a80317be7a4822c46c03c049ae2510c895",
+      "sourceWindowSec": [
+        7.53,
+        7.98
+      ],
+      "trackedCycleHz": 71.923,
+      "pitchRatio": 0.4635,
+      "seconds": 1.38,
+      "decodedSeamJump": 0.020957
+    },
+    {
+      "file": "engine_ext_off_4000.ogg",
+      "sha256": "79920d0e3239855a550407f75b0da134e0022b9ee3ef6896c5fb0708aa4448b9",
+      "sourceWindowSec": [
+        44.76,
+        45.19
+      ],
+      "trackedCycleHz": 69.071,
+      "pitchRatio": 0.4826,
+      "seconds": 1.26,
+      "decodedSeamJump": 0.008182
+    },
+    {
+      "file": "engine_int_off_4000.ogg",
+      "sha256": "7062f2896b5678697844b1969344345aed198ea0d5dd62ba5e09923ea5880bb5",
+      "sourceWindowSec": [
+        44.76,
+        45.19
+      ],
+      "trackedCycleHz": 69.071,
+      "pitchRatio": 0.4826,
+      "seconds": 1.26,
+      "decodedSeamJump": 0.006814
+    },
+    {
+      "file": "engine_ext_on_6000.ogg",
+      "sha256": "1d99f173463b194542e221e0d08c4702ffb4cec397d041e1656d74d24b90258f",
+      "sourceWindowSec": [
+        0.98,
+        1.46
+      ],
+      "trackedCycleHz": 82.068,
+      "pitchRatio": 0.6093,
+      "seconds": 1.24,
+      "decodedSeamJump": 0.057657
+    },
+    {
+      "file": "engine_int_on_6000.ogg",
+      "sha256": "a01089e6a5cb7909115ddb4b4c874330ab4fe1e331955a2affb775a138c98051",
+      "sourceWindowSec": [
+        0.98,
+        1.46
+      ],
+      "trackedCycleHz": 82.068,
+      "pitchRatio": 0.6093,
+      "seconds": 1.24,
+      "decodedSeamJump": 0.045641
+    },
+    {
+      "file": "engine_ext_off_6000.ogg",
+      "sha256": "8bf4a7710ea88ef4c3772fdde76e248fe1b2b9de81f19eca3684cf7a1b62ef4c",
+      "sourceWindowSec": [
+        6.28,
+        6.72
+      ],
+      "trackedCycleHz": 73.953,
+      "pitchRatio": 0.6761,
+      "seconds": 1.44,
+      "decodedSeamJump": 0.017188
+    },
+    {
+      "file": "engine_int_off_6000.ogg",
+      "sha256": "25352f87cb3c2298e1f5fcfd72f91aea2287c5b01d93464de842138d8c2f7962",
+      "sourceWindowSec": [
+        6.28,
+        6.72
+      ],
+      "trackedCycleHz": 73.953,
+      "pitchRatio": 0.6761,
+      "seconds": 1.44,
+      "decodedSeamJump": 0.010073
+    },
+    {
+      "file": "engine_ext_on_8000.ogg",
+      "sha256": "91e230e9e8442f9444798116d96ff7b6e50b00aff663ec3a67589de3270e9d20",
+      "sourceWindowSec": [
+        15.42,
+        15.97
+      ],
+      "trackedCycleHz": 89.086,
+      "pitchRatio": 0.7483,
+      "seconds": 1.2,
+      "decodedSeamJump": 0.008415
+    },
+    {
+      "file": "engine_int_on_8000.ogg",
+      "sha256": "98091ba3d0b1b9cfd0755853d2c6019d7d92b716b00f501c7eaa5bf9b4c14c75",
+      "sourceWindowSec": [
+        15.42,
+        15.97
+      ],
+      "trackedCycleHz": 89.086,
+      "pitchRatio": 0.7483,
+      "seconds": 1.2,
+      "decodedSeamJump": 0.009626
+    },
+    {
+      "file": "engine_ext_off_8000.ogg",
+      "sha256": "426eee739a01a5f663bd1060fd29fe8965e417ba16acd6149fd3fd331318cef2",
+      "sourceWindowSec": [
+        5.04,
+        5.47
+      ],
+      "trackedCycleHz": 90.546,
+      "pitchRatio": 0.7363,
+      "seconds": 1.35,
+      "decodedSeamJump": 0.010851
+    },
+    {
+      "file": "engine_int_off_8000.ogg",
+      "sha256": "f97f9e245091142bc3e9955b6307c84f81f477f4ed405f2e5c01d85ffab0e428",
+      "sourceWindowSec": [
+        5.04,
+        5.47
+      ],
+      "trackedCycleHz": 90.546,
+      "pitchRatio": 0.7363,
+      "seconds": 1.35,
+      "decodedSeamJump": 0.005692
+    },
+    {
+      "file": "engine_ext_on_10000.ogg",
+      "sha256": "63e39d1bb06ca24a3adf2ffb53852c13fd3b33833c807191a5be6a4c5a37acd0",
+      "sourceWindowSec": [
+        56.24,
+        56.82
+      ],
+      "trackedCycleHz": 93.361,
+      "pitchRatio": 0.8926,
+      "seconds": 1.08,
+      "decodedSeamJump": 0.034336
+    },
+    {
+      "file": "engine_int_on_10000.ogg",
+      "sha256": "b8eb1d8ff12c995a34eee5cd92c14c59ef401b05e100f1cbf3b739563e5c0326",
+      "sourceWindowSec": [
+        56.24,
+        56.82
+      ],
+      "trackedCycleHz": 93.361,
+      "pitchRatio": 0.8926,
+      "seconds": 1.08,
+      "decodedSeamJump": 0.035392
+    },
+    {
+      "file": "engine_ext_off_10000.ogg",
+      "sha256": "467e82b125c66031341e9994be276519ad6c04aa159baf22afc58f389256405f",
+      "sourceWindowSec": [
+        26.8,
+        27.36
+      ],
+      "trackedCycleHz": 93.186,
+      "pitchRatio": 0.8943,
+      "seconds": 1.032,
+      "decodedSeamJump": 0.018228
+    },
+    {
+      "file": "engine_int_off_10000.ogg",
+      "sha256": "a320610658b2347f59f3982f412cde3873dfaaca1b03586021c1914d89335209",
+      "sourceWindowSec": [
+        26.8,
+        27.36
+      ],
+      "trackedCycleHz": 93.186,
+      "pitchRatio": 0.8943,
+      "seconds": 1.032,
+      "decodedSeamJump": 0.005708
+    },
+    {
+      "file": "engine_ext_on_12500.ogg",
+      "sha256": "def6c57e717de11aec12aeb3d18eea102e66e673fedbd5168261f89026464365",
+      "sourceWindowSec": [
+        61.84,
+        63.2
+      ],
+      "trackedCycleHz": 94.666,
+      "pitchRatio": 1.1004,
+      "seconds": 2.304,
+      "decodedSeamJump": 0.0221
+    },
+    {
+      "file": "engine_int_on_12500.ogg",
+      "sha256": "b46b90534895a81c651f91677a0b9f7ea5e020d8da46573357cf071c94b415b4",
+      "sourceWindowSec": [
+        61.84,
+        63.2
+      ],
+      "trackedCycleHz": 94.666,
+      "pitchRatio": 1.1004,
+      "seconds": 2.304,
+      "decodedSeamJump": 0.013172
+    },
+    {
+      "file": "engine_ext_off_12500.ogg",
+      "sha256": "1344dd5725ac6e2fe4f30fd5f47fde254af0651ee4ac849acf0f119437a35379",
+      "sourceWindowSec": [
+        24.81,
+        25.43
+      ],
+      "trackedCycleHz": 94.535,
+      "pitchRatio": 1.1019,
+      "seconds": 1.44,
+      "decodedSeamJump": 0.010782
+    },
+    {
+      "file": "engine_int_off_12500.ogg",
+      "sha256": "e6a84318d1f1d306b5a720d1cbc71890cb562a69aacbeed61b278d590183edd9",
+      "sourceWindowSec": [
+        24.81,
+        25.43
+      ],
+      "trackedCycleHz": 94.535,
+      "pitchRatio": 1.1019,
+      "seconds": 1.44,
+      "decodedSeamJump": 0.008357
+    }
+  ],
+  "previousBank": {
+    "creator": "Geoff Bremner Audio",
+    "sources": {
+      "752264": {
+        "title": "live formula 1 racing",
+        "path": "geoff-bremner-752264-hq-preview.mp3",
+        "sha256": "b437fe1a621ff629e4b71a86476985a5ccd200d4cea1b55ba06627cfbc095eb6",
+        "page": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/752264/",
+        "download": "https://cdn.freesound.org/previews/752/752264_10643461-hq.mp3"
+      },
+      "752118": {
+        "title": "live formula 1 racing 4",
+        "path": "geoff-bremner-752118-hq-preview.mp3",
+        "sha256": "2f1c41d7c13eca9231f3d041d291df7ad781ad758d821cc788396581fcbc44b8",
+        "page": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/752118/",
+        "download": "https://cdn.freesound.org/previews/752/752118_10643461-hq.mp3"
+      }
+    },
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "restrictions": "Noncommercial use with attribution. No association or endorsement implied.",
+    "changes": "Trackside passes trimmed, pitch stabilized and remapped to game RPM, phase-matched loops and cabin/light-load EQ.",
+    "limitations": "Actual Formula 1 race audio, recording season and cars undisclosed. Cabin, rev and throttle curves are modeled; no claim of an LC25 or LC26 recording.",
+    "files": [
+      {
+        "file": "engine_ext_on_4000.ogg",
+        "sha256": "e01372fc03d78f7c9c9ff09291a23e4912dc3f381dcde3dbed75cc47ce518136",
+        "bytes": 16560,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          2.1,
+          2.48
+        ],
+        "sourcePatternHz": 246.05,
+        "sourceLoopCycles": 84,
+        "seconds": 1.68,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_on_6000.ogg",
+        "sha256": "9c2e70c4642489cce9d9154f946801b7ec274e57a70897934689fc7c52f887fb",
+        "bytes": 14527,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          3.94,
+          4.35
+        ],
+        "sourcePatternHz": 244.01,
+        "sourceLoopCycles": 92,
+        "seconds": 1.22667,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_on_8000.ogg",
+        "sha256": "c0d8b40dfab0539a52fdc1c7f47b012b055527508dc6bdc1eeb0c01fb5e945ff",
+        "bytes": 11385,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          0.88,
+          1.27
+        ],
+        "sourcePatternHz": 241.05,
+        "sourceLoopCycles": 84,
+        "seconds": 0.84,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_on_10000.ogg",
+        "sha256": "a1936b28c03606c5a440efb70acd9818acd4c90a5080433a1fae43c729dd3213",
+        "bytes": 12238,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          2.95,
+          3.3
+        ],
+        "sourcePatternHz": 249.39,
+        "sourceLoopCycles": 78,
+        "seconds": 0.936,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_on_12500.ogg",
+        "sha256": "d5176b45e986575c82d26dc74b0e6c5d5cbb55e3a47346e593e62b68e749d66f",
+        "bytes": 12739,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          2.75,
+          3.16
+        ],
+        "sourcePatternHz": 255.38,
+        "sourceLoopCycles": 97,
+        "seconds": 0.93119,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_off_4000.ogg",
+        "sha256": "df8dd0a3a439fbebf7b0e4e10e29f8b18ae94c7b5f1fed8fc80eb0526c7c9863",
+        "bytes": 13899,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          2.47,
+          2.85
+        ],
+        "sourcePatternHz": 245.74,
+        "sourceLoopCycles": 84,
+        "seconds": 1.68,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_off_6000.ogg",
+        "sha256": "7d75b17c905d1af90f42487ba3be19282320fbfe86b9ffa725645b6ea34732a3",
+        "bytes": 12285,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          6.08,
+          6.5
+        ],
+        "sourcePatternHz": 254.3,
+        "sourceLoopCycles": 97,
+        "seconds": 1.29333,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_off_8000.ogg",
+        "sha256": "54a9e20d2bc2db553c52c89d4c6561591e8149504da67ed840e479ae09945b46",
+        "bytes": 12116,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          4.31,
+          4.69
+        ],
+        "sourcePatternHz": 238.98,
+        "sourceLoopCycles": 81,
+        "seconds": 1.215,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_off_10000.ogg",
+        "sha256": "8bc67aba659ea200ad0d529ce50283e688634dd5e5a3538e61080cbf5f14251c",
+        "bytes": 11653,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          3.56,
+          3.88
+        ],
+        "sourcePatternHz": 251.54,
+        "sourceLoopCycles": 71,
+        "seconds": 1.136,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_ext_off_12500.ogg",
+        "sha256": "26b57b9655dba71db940fd2d8be58e8bec1cd6944c651ce0f65275313b43b48b",
+        "bytes": 10747,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          2.17,
+          2.6
+        ],
+        "sourcePatternHz": 246.41,
+        "sourceLoopCycles": 96,
+        "seconds": 0.92163,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_on_4000.ogg",
+        "sha256": "831f398d67cbd720d9e22f7ad75812d9ddb5a9c6b8539c6403f2cc3ebc6e636b",
+        "bytes": 14798,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          2.1,
+          2.48
+        ],
+        "sourcePatternHz": 246.05,
+        "sourceLoopCycles": 84,
+        "seconds": 1.68,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_on_6000.ogg",
+        "sha256": "c9527862a1d1cfe6b7f632b46758d191e585d8655c25cf7e89d8b557fc61abc7",
+        "bytes": 12615,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          3.94,
+          4.35
+        ],
+        "sourcePatternHz": 244.01,
+        "sourceLoopCycles": 92,
+        "seconds": 1.22667,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_on_8000.ogg",
+        "sha256": "54403bbec46bca7c8fe1a778098cded41fe009d0e3d14e9e1092c30d45b0d783",
+        "bytes": 9974,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          0.88,
+          1.27
+        ],
+        "sourcePatternHz": 241.05,
+        "sourceLoopCycles": 84,
+        "seconds": 0.84,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_on_10000.ogg",
+        "sha256": "93387de35945009c4796be6bfc3d24a1491e1d94e5c7adeda74312329e7f39d4",
+        "bytes": 10397,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          2.95,
+          3.3
+        ],
+        "sourcePatternHz": 249.39,
+        "sourceLoopCycles": 78,
+        "seconds": 0.936,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_on_12500.ogg",
+        "sha256": "72f7f126d5f6a28a997202c8f8aeb46336776f7c58a8bd1fca9b20f37557ae8c",
+        "bytes": 10672,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          2.75,
+          3.16
+        ],
+        "sourcePatternHz": 255.38,
+        "sourceLoopCycles": 97,
+        "seconds": 0.93119,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_off_4000.ogg",
+        "sha256": "2f195847c92318f5e84332cbe7da85c33b28edb5df922f6269434b9b6abbfcca",
+        "bytes": 12125,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          2.47,
+          2.85
+        ],
+        "sourcePatternHz": 245.74,
+        "sourceLoopCycles": 84,
+        "seconds": 1.68,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_off_6000.ogg",
+        "sha256": "bb85d0518b714d43e4e7fafc2f4cbcd4f45e0f4e8657c6752bb2e8b03d04c7c2",
+        "bytes": 10365,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          6.08,
+          6.5
+        ],
+        "sourcePatternHz": 254.3,
+        "sourceLoopCycles": 97,
+        "seconds": 1.29333,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_off_8000.ogg",
+        "sha256": "216ed2e8dcb47c8833519d1d8f82e67a62da22b1872f75e714b564dcb5e13e0d",
+        "bytes": 9919,
+        "sourceId": "752118",
+        "sourceWindowS": [
+          4.31,
+          4.69
+        ],
+        "sourcePatternHz": 238.98,
+        "sourceLoopCycles": 81,
+        "seconds": 1.215,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_off_10000.ogg",
+        "sha256": "332e2bf5485b6e18d689492bc1adde6e256e93a4cdbdfe87cd4868202d427dac",
+        "bytes": 9607,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          3.56,
+          3.88
+        ],
+        "sourcePatternHz": 251.54,
+        "sourceLoopCycles": 71,
+        "seconds": 1.136,
+        "seamJump": 0.0
+      },
+      {
+        "file": "engine_int_off_12500.ogg",
+        "sha256": "583f0d8d7ad92fc61837b803a3f116e99e23f90b922b15c97a6756949e163f0c",
+        "bytes": 8895,
+        "sourceId": "752264",
+        "sourceWindowS": [
+          2.17,
+          2.6
+        ],
+        "sourcePatternHz": 246.41,
+        "sourceLoopCycles": 96,
+        "seconds": 0.92163,
+        "seamJump": 0.0
+      }
+    ]
+  }
+}

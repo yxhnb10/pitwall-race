@@ -1,0 +1,1013 @@
+{
+  "sky": {
+    "clear": "Klar",
+    "lightClouds": "Leicht bewölkt",
+    "partiallyCloudy": "Teils bewölkt",
+    "mostlyCloudy": "Überwiegend bewölkt",
+    "overcast": "Bedeckt",
+    "cloudyDrizzle": "Bewölkt, Nieselregen",
+    "cloudyLightRain": "Bewölkt, leichter Regen",
+    "overcastLightRain": "Bedeckt, leichter Regen",
+    "overcastRain": "Bedeckt, Regen",
+    "overcastHeavyRain": "Bedeckt, Starkregen",
+    "overcastStorm": "Bedeckt, Gewitter"
+  },
+  "weather": {
+    "nodeStart": "Start",
+    "nodeFinish": "Ziel",
+    "clear": "Klar",
+    "clearDetail": "Trocken, sonnig",
+    "overcast": "Bedeckt",
+    "overcastDetail": "Trocken, grauer Himmel, kühlere Strecke",
+    "lightRain": "Leichter Regen",
+    "lightRainDetail": "Nasse Strecke, Intermediates",
+    "heavyRain": "Starkregen",
+    "heavyRainDetail": "Stehendes Wasser, Regenreifen",
+    "drying": "Abtrocknend",
+    "dryingDetail": "Regen hat aufgehört, eine trockene Linie entsteht",
+    "dynamic": "Dynamisch",
+    "dynamicDetail": "Ändert sich während der Session"
+  },
+  "timeOfDay": {
+    "dawn": "Morgengrauen",
+    "morning": "Morgen",
+    "noon": "Mittag",
+    "afternoon": "Nachmittag",
+    "goldenHour": "Goldene Stunde",
+    "dusk": "Abenddämmerung",
+    "night": "Nacht"
+  },
+  "raceStart": {
+    "assisted": "Assistiert",
+    "manual": "Manuell",
+    "assistedHint": "Bis „Lichter aus“ in der Startaufstellung gehalten",
+    "manualHint": "Kupplung und Drehzahl halten, bei „Lichter aus“ loslassen (+5 s / +10 s Frühstartstrafe)"
+  },
+  "realism": {
+    "casual": "Casual",
+    "casualDetail": "Kein Reifenverschleiß, nachsichtige Reifentemperaturen, mildere Nässe",
+    "standard": "Standard",
+    "standardDetail": "Reifenverschleiß an, abgeschwächte Reifentemperaturen, Großteil der Nässe",
+    "full": "Voll",
+    "fullDetail": "Komplettes Reifen- und Nässemodell, kalte Reifen und Bremsen beim Verlassen der Box"
+  },
+  "raceRules": {
+    "auto": "Auto",
+    "openWheel": "Formel",
+    "endurance": "Langstrecke",
+    "autoHint": "Formelregeln für Einsitzer, Langstreckenregeln für den Rest",
+    "openWheelHint": "Streckenlimits nach Verstößen: bei 4 gibt es +5 s, bei 8 +10 s, bei 12 die Disqualifikation",
+    "enduranceHint": "Streckenlimits nach gewichteten Punkten: bei 5 gibt es +5 s, bei 10 +10 s, bei 15 die Disqualifikation",
+    "trackLimitsOn": "An",
+    "trackLimitsOff": "Aus"
+  },
+  "damage": {
+    "off": "Aus",
+    "reduced": "Reduziert",
+    "full": "Voll"
+  },
+  "raceSetup": {
+    "gridBack": "Hinten",
+    "gridMiddle": "Mitte",
+    "gridPole": "Pole",
+    "gridRandom": "Zufällig",
+    "aiGridPace": "Nach Tempo",
+    "aiGridQualifying": "Qualifying",
+    "aiGridReversed": "Umgekehrt",
+    "startAuto": "Auto",
+    "startStanding": "Stehend",
+    "startRolling": "Fliegend",
+    "standingStart": "stehender Start",
+    "rollingStart": "fliegender Start",
+    "aggressionClean": "Sauber",
+    "aggressionNormal": "Normal",
+    "aggressionHard": "Hart"
+  },
+  "grip": {
+    "green": "Grün",
+    "greenDetail": "Frisch abgespülter Asphalt, kaum Gummi",
+    "light": "Leicht",
+    "lightDetail": "Gummiaufbau zu Beginn des Wochenendes",
+    "medium": "Mittel",
+    "mediumDetail": "Mäßig mit Gummi belegte Spur",
+    "natural": "Natürlich",
+    "naturalDetail": "Übliche renntaugliche Gummispur",
+    "heavy": "Stark",
+    "heavyDetail": "Stark mit Gummi belegte Langstrecken-Ideallinie",
+    "saturated": "Gesättigt",
+    "saturatedDetail": "Komplett gesättigte dunkle Gummispur"
+  },
+  "aiSkill": {
+    "rookie": "Rookie",
+    "amateur": "Amateur",
+    "pro": "Pro",
+    "alien": "Alien"
+  },
+  "challenge": {
+    "conditions": "Trockene Strecke · {tyres} · Wenig Kraftstoff",
+    "tyresSuperSoft": "Supersoft-Reifen",
+    "tyresSoft": "Soft-Reifen",
+    "tyresStreet": "Straßenreifen",
+    "tyresVintageSlicks": "Vintage-Slicks",
+    "tyresSlicks": "Slicks",
+    "timeLeftDays": "{days} d {hours} h",
+    "timeLeftHours": "{hours} h {minutes} min",
+    "timeLeftMinutes": "{minutes} min",
+    "placeNoTime": "Noch keine Zeit",
+    "placeFirst": "P1 · diese Woche am schnellsten",
+    "placeFirstPermanent": "P1 · am schnellsten auf der Liste",
+    "place": "P{place}",
+    "placeGap": "P{place} · {gap} auf P{above}"
+  },
+  "board": {
+    "conditions": "{assists} · {realism} · {surface}",
+    "assistsPro": "Keine Fahrhilfen",
+    "assistsSemiPro": "Einige Fahrhilfen",
+    "assistsAssisted": "Assistiert",
+    "realismCasual": "Casual",
+    "realismStandard": "Standard",
+    "realismFull": "Voll",
+    "surfaceDry": "Trocken",
+    "surfaceWet": "Nass",
+    "physics": "Physik {version}",
+    "physicsNew": "Physik {version} (neu)",
+    "physicsOlderLaps": "Physik {version} · Ältere Runden",
+    "renameUnreachable": "Die Online-Bestenliste ist nicht erreichbar. Versuche es gleich noch einmal",
+    "renameFailed": "Der Name konnte nicht geändert werden (HTTP {status})",
+    "errors": {
+      "unreachable": "Die Online-Bestenliste ist nicht erreichbar, ich versuche es weiter",
+      "unreachableGaveUp": "Die Online-Bestenliste ist nicht erreichbar",
+      "olderPhysics": "Diese Runde stammt aus einer älteren Version der Physik oder der Strecke, und diese Bestenliste ist schreibgeschützt",
+      "olderPhysicsReload": "Diese Runde stammt aus einer älteren Version der Physik oder der Strecke. Lade das Spiel neu, um mit der neuen Version zu fahren",
+      "modLap": "Runden mit Mod-Autos oder auf Mod-Strecken bleiben außerhalb der Online-Bestenlisten",
+      "unknownCircuit": "Runden auf Strecken, die nicht zum Spiel gehören, bleiben außerhalb der Online-Bestenlisten",
+      "boardOff": "Die Online-Bestenliste ist gerade nicht verfügbar",
+      "invalidRecording": "Die Rundenaufzeichnung ist ungültig",
+      "olderGame": "Diese Runde wurde mit einer älteren Version des Spiels aufgezeichnet",
+      "tooManyUploads": "Zu viele Uploads, versuch es später noch einmal",
+      "tooManyChanges": "Zu viele Änderungen, versuch es später noch einmal",
+      "nameTaken": "Dieser Name ist vergeben. Melde dich bei dem Konto an, zu dem er gehört, importiere deinen Fahrerschlüssel unter Rundenzeiten oder fahre unter einem anderen Namen",
+      "pickName": "Wähle einen anderen Namen",
+      "challengeEnded": "Diese Wochenchallenge ist vorbei",
+      "challengeRules": "Diese Runde wurde nicht nach den Regeln der Wochenchallenge gefahren",
+      "permanentChallengeRules": "Diese Runde wurde nicht nach den Regeln dieser Challenge gefahren",
+      "tooFewSamples": "Die Aufzeichnung hat zu wenige Messpunkte",
+      "lapNotClosed": "Die Runde endet nicht dort, wo sie begonnen hat",
+      "standingStartRun": "Ein Punkt-zu-Punkt-Zeitlauf muss mit einem stehenden Start beginnen",
+      "speedsVsDistance": "Die aufgezeichneten Geschwindigkeiten passen nicht zur gefahrenen Strecke",
+      "distanceVsLength": "Die gefahrene Strecke passt nicht zur Rundenlänge",
+      "gainsTooFast": "Das Auto gewinnt schneller an Tempo, als es kann",
+      "banned": "Dieser Fahrer darf nicht in die Online-Bestenlisten eintragen",
+      "impliedSpeed": "Die Positionen ergeben eine Geschwindigkeit über 420 km/h"
+    }
+  },
+  "badges": {
+    "weeklyGold": "Wochen-Gold",
+    "weeklySilver": "Wochen-Silber",
+    "weeklyBronze": "Wochen-Bronze",
+    "fastestLap": "Schnellste Runde",
+    "og": "OG-Fahrer",
+    "bulb": "Ideengeber",
+    "times": "{badge} ×{count}",
+    "withNote": "{badge} – {note}",
+    "medalDetail": "{place, select, first {Erster} second {Zweiter} other {Dritter}} in einer Wochenchallenge",
+    "medalDetailWeeks": "{place, select, first {Erster} second {Zweiter} other {Dritter}} in einer Wochenchallenge: {weeks}",
+    "recordDetailCount": "Hält die Schnellste Runde auf {count, plural, one {einer offenen Liste} other {# offenen Listen}}",
+    "recordCar": "{car} ×{count}",
+    "recordManual": "+{count} manuell",
+    "recordDetail": "{boards} – tippen, um Strecken zu sehen",
+    "ogDetail": "Fuhr LibreCorsa auf Physik V1",
+    "bulbDetailNote": "Ideengeber: {note}",
+    "bulbDetail": "Idee oder Beitrag der Community",
+    "creator": "Entwickler",
+    "creatorDetail": "Hat LibreCorsa entwickelt",
+    "goat": "GOAT",
+    "goatDetail": "Fahrer mit den meisten Medaillen in der Hall of Fame. Bei Gleichstand an der Spitze teilen sich alle das Abzeichen.",
+    "stig": "S.T.I.G.",
+    "stigDetail": "Stock Trim, Infinite Grip: am schnellsten auf dem Middle Gear Lap Board."
+  },
+  "camera": {
+    "chaseClose": "Verfolger nah",
+    "chaseCloseDetail": "Dicht hinter dem Auto",
+    "chase": "Verfolger",
+    "chaseDetail": "Hinter dem Auto",
+    "chaseFar": "Verfolger weit",
+    "chaseFarDetail": "Weit hinter dem Auto",
+    "chaseLow": "Verfolger tief",
+    "chaseLowDetail": "Tief hinter dem Heckflügel",
+    "tvPod": "T-Cam",
+    "tvPodDetail": "Über dem Helm",
+    "cockpitShoulder": "Schulter",
+    "cockpit": "Cockpit",
+    "cockpitDetail": "Fahreraugen",
+    "dash": "Armaturenbrett",
+    "dashDetail": "Vor dem Lenkrad, Armaturenbrett im Bild",
+    "nose": "Front",
+    "helicopter": "Helikopter",
+    "tvSide": "Trackside-TV",
+    "free": "Freie Kamera",
+    "freeDetail": "Frei um die Strecke fliegen"
+  },
+  "music": {
+    "poolMenu": "Menü",
+    "poolRace": "Rennen",
+    "poolResults": "Ergebnisse und Replay",
+    "poolShow": "Vorprogramm"
+  },
+  "carQuality": {
+    "ownBadge": "EIGENE PHYSIK",
+    "own": "Eigene Physik",
+    "ownDetail": "Fährt mit einer speziell für dieses Auto entwickelten Physik.",
+    "sharedBadge": "GETEILTE PHYSIK",
+    "shared": "Geteilte Physik",
+    "sharedDetail": "Fährt mit der Physik eines anderen Autos derselben Klasse und Ära und hat daher dessen Fahrverhalten statt eines eigenen.",
+    "eraBadge": "2026-PHYSIK",
+    "era": "Ältere Autos",
+    "eraDetail": "Fährt mit der 2026-Physik, verhält sich also wie ein 2026er-Auto und nicht wie in seiner eigenen Saison.",
+    "modBadge": "MOD",
+    "mod": "Installierte Mods",
+    "modDetail": "Aus einem Mod-Paket, das du installiert hast, auf einem der Fahrzeugmodelle des Spiels. LibreCorsa hat es nicht geprüft, und seine Runden bleiben außerhalb der Online-Bestenlisten."
+  },
+  "carClass": {
+    "f1": "Formel",
+    "f1Detail": "Einsitzer · DRS / aktive Aero",
+    "gt3Detail": "Geschlossene Räder · ABS / TC",
+    "proto": "Prototypen",
+    "protoDetail": "Geschlossene Räder · hoher Abtrieb · TC",
+    "classic": "Klassische GT & Tourenwagen",
+    "classicDetail": "Sportprototypen, Group 4, Group A und JGTC · 1966–1998",
+    "road": "Straßenautos",
+    "roadDetail": "Straßenzulassung · Straßenreifen"
+  },
+  "circuitQuality": {
+    "originalBadge": "ORIGINAL",
+    "original": "LibreCorsa-Originale",
+    "originalDetail": "Für LibreCorsa gebaut, mit eigenen Oberflächen, Kerbs, Höhenprofil und Streckenumgebung.",
+    "simBadge": "SIM-GRADE",
+    "sim": "Sim-Grade-Strecken",
+    "simDetail": "Eine handgebaute Sim-Strecke mit eigenen Straßen-, Kerb- und Banden-Meshes und Oberflächenphysik.",
+    "scanBadge": "SCAN",
+    "scan": "Konvertierte Scans",
+    "scanDetail": "Automatisch aus einem 3D-Modell der Community konvertiert: Straße, Kerbs, Auslaufzonen und Banden werden aus dem Mesh nachgezeichnet, Details können also von der echten Strecke abweichen.",
+    "modBadge": "MOD",
+    "mod": "Installierte Mods",
+    "modDetail": "Aus einem Mod-Paket, das du installiert hast. LibreCorsa hat es nicht geprüft, und seine Runden bleiben außerhalb der Online-Bestenlisten."
+  },
+  "circuitType": {
+    "permanent": "Permanent",
+    "street": "Stadtkurs",
+    "oval": "Oval",
+    "hillclimb": "Bergrennen"
+  },
+  "livery": {
+    "grid2026": "Grid 2026",
+    "retro": "Retro",
+    "colourChalk": "Kreide",
+    "colourCarbon": "Carbon",
+    "colourAlloy": "Alu",
+    "colourVermilion": "Zinnober",
+    "colourPapaya": "Papaya",
+    "colourGold": "Gold",
+    "colourVolt": "Volt",
+    "colourEmerald": "Smaragd",
+    "colourCyan": "Cyan",
+    "colourCobalt": "Kobalt",
+    "colourIndigo": "Indigo",
+    "colourMagenta": "Magenta"
+  },
+  "keyActions": {
+    "throttle": "Gas",
+    "brake": "Bremse",
+    "steerLeft": "Links lenken",
+    "steerRight": "Rechts lenken",
+    "boostHold": "Boost (halten)",
+    "boostLatch": "Boost (umschalten)",
+    "overtake": "Überholen",
+    "aero": "Aktive Aero X / Z",
+    "shiftUp": "Hochschalten",
+    "shiftDown": "Runterschalten",
+    "neutral": "Leerlauf",
+    "camera": "Kamera (halten: Sitz & Kamera)",
+    "freeCamera": "Freie Kamera",
+    "tvCamera": "Trackside-TV-Kamera",
+    "racingLine": "Ideallinie",
+    "mute": "Stummschalten",
+    "nextTrack": "Nächster Musiktitel",
+    "autopilot": "Autopilot",
+    "mouseSteer": "Mauslenkung",
+    "restart": "Neustart",
+    "flyingLap": "Runde neu starten (fliegender Start)",
+    "throttleHalf": "Halbgas (halten)",
+    "brakeHalf": "Halbe Bremse (halten)",
+    "clutch": "Kupplung (halten)",
+    "replay": "Sofort-Replay",
+    "mfdPage": "Nächste MFD-Seite",
+    "mfd": "MFD öffnen / schließen",
+    "hud": "HUD ein- / ausblenden",
+    "board": "Bestenliste öffnen / schließen",
+    "headlights": "Scheinwerfer an / aus",
+    "headlightFlash": "Lichthupe (halten)",
+    "pitLimiter": "Boxenlimiter"
+  },
+  "padActions": {
+    "shiftUp": "Hochschalten",
+    "shiftDown": "Runterschalten",
+    "neutral": "Leerlauf",
+    "boost": "Boost",
+    "overtake": "Überholen",
+    "aero": "Aktive Aero X / Z",
+    "camera": "Kamera (halten: Sitz & Kamera)",
+    "freeCamera": "Freie Kamera",
+    "tvCamera": "Trackside-TV-Kamera",
+    "racingLine": "Ideallinie",
+    "restart": "Neustart",
+    "flyingLap": "Runde neu starten (fliegender Start)",
+    "pause": "Pausenmenü",
+    "mfd": "MFD öffnen / schließen",
+    "mfdPage": "Nächste MFD-Seite",
+    "mfdUp": "MFD-Wert +",
+    "mfdDown": "MFD-Wert −",
+    "mfdPrev": "Vorheriger MFD-Regler",
+    "mfdNext": "Nächster MFD-Regler",
+    "hud": "HUD ein- / ausblenden",
+    "board": "Bestenliste öffnen / schließen",
+    "headlights": "Scheinwerfer (tippen: Lichthupe, halten: an / aus)",
+    "headlightFlash": "Lichthupe (halten)",
+    "pitLimiter": "Boxenlimiter"
+  },
+  "pedals": {
+    "throttle": "Gas",
+    "brake": "Bremse",
+    "clutch": "Kupplung",
+    "notSet": "nicht belegt",
+    "trigger": "Trigger",
+    "stick": "{side, select, left {linker} other {rechter}} Stick {way, select, up {hoch} down {runter} left {links} other {rechts}}",
+    "pressThrottle": "Gas geben",
+    "holdButton": "{button} halten",
+    "pushStick": "Den {side, select, left {linken} other {rechten}} Stick {way, select, up {nach oben} down {nach unten} left {nach links} other {nach rechts}} drücken",
+    "clutchPedal": "Kupplungspedal",
+    "button": "Taste {number}"
+  },
+  "padLayouts": {
+    "gt": "GT-Stil",
+    "gtClassic": "GT klassisch",
+    "f1": "Formel-Stil",
+    "forza": "Forza-Stil",
+    "bumper": "Schaltung auf Schultertasten"
+  },
+  "wheelSupport": {
+    "moza": "Verbindet sich, lenkt und gibt Force Feedback über WebHID aus",
+    "hidPid": "Ungetestet; nutzt dieselben Standard-Force-Feedback-Reports",
+    "directDrive": "Ungetestet; ohne HID-PID-Force-Feedback wechselt die Seite zur Bridge",
+    "pxn": "Ungetestet; HID PID mit eigenen Set-Effect-Werten, die bisher auf keinem PXN-Lenkrad bestätigt wurden",
+    "logitechClassic": "Ungetestet; startet über WebHID mit den klassischen Logitech-Befehlen, wie sie Linux hid-lg4ff sendet, inklusive Drehzahl-LEDs beim G27 und G29",
+    "logitechHidpp": "Ungetestet; startet über WebHID mit HID++ Force Feedback, wie es Linux hid-logitech-hidpp sendet, sobald Logitech G HUB das Lenkrad in den PC-Modus geschaltet hat",
+    "logitechBridgeOnly": "Ungetestet; nur Bridge: Kein Mainline-Linux-Treiber steuert das G923 für PlayStation oder das G PRO an, und der Browser kann die Lenkachse des DFP nicht skalieren",
+    "thrustmaster": "Ungetestet; die Befehle von Linux hid-tmff2, sobald ein Treiber das Lenkrad aus seinem Startmodus geschaltet hat. Falls nicht oder falls Windows die Befehle ablehnt, übernimmt die Bridge",
+    "thrustmasterPid": "Ungetestet; der Treiber für HID PID, sofern der Browser die HID-PID-Reports des Lenkrads sieht (Chrome unter Windows tut das). Ohne sie übernimmt die Bridge",
+    "thrustmasterBridgeOnly": "Ungetestet; nur Bridge: hid-tmff2 deckt das T500RS nicht ab",
+    "fanatecCslElite": "Ungetestet; ohne HID-PID-Force-Feedback wechselt die Seite zur Bridge",
+    "tested": "Getestet",
+    "expected": "Erwartet",
+    "unknown": "Unbekannt",
+    "no": "Nein"
+  },
+  "hudLayouts": {
+    "blade": "Klinge",
+    "bladeDetail": "Ein flaches Instrument, der Rest aus dem Weg",
+    "trackside": "Streckenrand",
+    "tracksideDetail": "Anzeigen in den Ecken, ein Drehzahlmesser",
+    "pitWall": "Boxenmauer",
+    "pitWallDetail": "Zeitentabellen und Details zum Blättern, keine Rundinstrumente",
+    "endurance": "Langstrecke",
+    "enduranceDetail": "Ganze Wertung, Reifenverschleiß, Rundinstrument und Autostatus",
+    "racingLine": "Ideallinie",
+    "racingLineDetail": "Relativ, Deltabalken und ein kompaktes Kombiinstrument",
+    "telemetry": "Telemetrie",
+    "telemetryDetail": "Das Display plus Reifen, G, Leistung und Eingaben",
+    "minimal": "Minimal",
+    "minimalDetail": "Nur Tempo, Gang und Runde",
+    "touring": "GT-Like",
+    "touringDetail": "Zentrale Rundenuhr, zwei Rundinstrumente, Rundenliste, Reifen",
+    "formula": "F1-Like",
+    "formulaDetail": "Rennturm, Zeitenfelder, Energieanzeige, Autostatus",
+    "irdashiesDetail": "Wertung, Rundentimer, Eingaben und Schaltlichter",
+    "racevisionDetail": "Wertung, Relativ, Eingabeanzeige und Graph",
+    "h2hDetail": "Die Autos davor und dahinter, Abstände und Rundendeltas",
+    "retroDetail": "Warme Instrumente: Rundinstrument, Deltabalken, Runden",
+    "blocksDetail": "Eckige dunkle Blöcke: Zeiten, Sektoren, Reifen, Kraftstoff",
+    "grandPrixDetail": "Zeitenturm, rundes Kombiinstrument, Gang und Eingaben"
+  },
+  "steeringAssist": {
+    "selfSteerStrength": "Selbstlenkung & Gegenlenken",
+    "selfSteerStrengthHint": "Wie stark die Räder der Fahrtrichtung folgen und Heckrutscher abfangen",
+    "dampingStrength": "Gierdämpfung",
+    "dampingStrengthHint": "Beruhigt Zurückschnappen und Pendeln, wenn ein Rutscher abklingt",
+    "speedSensitivity": "Ruhe bei hohem Tempo",
+    "speedSensitivityHint": "Wie stark die Lenkung bei Tempo langsamer wird, damit kleine Eingaben sanft bleiben",
+    "slipLimitMargin": "Reifenschlupf-Reserve",
+    "slipLimitMarginHint": "Negativ: ein sicheres Untersteuer-Polster · Positiv: lässt die Vorderreifen über ihren Schlupfhöchstwert hinaus",
+    "maxSelfSteerAngleDeg": "Max. Gegenlenkwinkel",
+    "maxSelfSteerAngleDegHint": "Größter Radwinkel, den die Hilfe von selbst einlenkt, um einen Rutscher abzufangen",
+    "presetBalanced": "Ausgewogen",
+    "presetStable": "Stabil",
+    "presetLoose": "Locker",
+    "presetDrift": "Drift",
+    "presetCalm": "Ruhig bei Tempo",
+    "fullLock": "voller Einschlag",
+    "presetDetail": "Selbstlenkung {selfSteer}, Gierdämpfung {damping}, Ruhe bei Tempo {calm}, Vorderreifen bei {grip} % ihres Schlupfhöchstwerts, Gegenlenken bis {cap}"
+  },
+  "support": {
+    "donatePayPal": "Per PayPal spenden",
+    "supportOn": "Auf {site} unterstützen",
+    "donateToVia": "An {maker} über {site} spenden",
+    "supportOnSite": "{maker} auf {site} unterstützen",
+    "donateTo": "An {maker} spenden",
+    "supportMaker": "{maker} unterstützen"
+  },
+  "setupSheet": {
+    "tcSlip": "TC-Schlupf",
+    "tc1": "TC 1",
+    "tcCut": "TC-Eingriff",
+    "tc2": "TC 2",
+    "tcSlipAngle": "TC-Schlupfwinkel",
+    "abs": "ABS",
+    "engineMap": "Motor-Map",
+    "motorDeployment": "Motoreinsatz",
+    "regeneration": "Rekuperation",
+    "startingFuel": "Starttank",
+    "frontWing": "Frontflügel",
+    "rearWing": "Heckflügel",
+    "diffOnThrottle": "Differenzial unter Last",
+    "diffOffThrottle": "Differenzial im Schub",
+    "engineBraking": "Motorbremse",
+    "frontToe": "Spur vorne",
+    "rearToe": "Spur hinten",
+    "frontSuspension": "Fahrwerk vorne",
+    "rearSuspension": "Fahrwerk hinten",
+    "frontAntiRollBar": "Stabilisator vorne",
+    "rearAntiRollBar": "Stabilisator hinten",
+    "frontRideHeight": "Fahrhöhe vorne",
+    "rearRideHeight": "Fahrhöhe hinten",
+    "brakePressure": "Bremsdruck",
+    "frontBrakeBias": "Bremsbalance vorne",
+    "brakeMigration": "Bremsbalance-Verlagerung",
+    "brakePower": "Bremskraft",
+    "brakeBias": "Bremsbalance",
+    "steeringRatio": "Lenkübersetzung",
+    "frontBumpStopRange": "Anschlagpuffer-Weg vorne",
+    "rearBumpStopRange": "Anschlagpuffer-Weg hinten",
+    "diffPreload": "Differenzial-Vorspannung",
+    "gearSet": "Getriebesatz",
+    "frontThirdPacker": "Hub-Packer vorne",
+    "rearThirdPacker": "Hub-Packer hinten",
+    "frontBrakeDucts": "Bremsbelüftung vorne",
+    "rearBrakeDucts": "Bremsbelüftung hinten",
+    "radiatorOpening": "Kühleröffnung",
+    "frontBump": "Druckstufe vorne",
+    "rearBump": "Druckstufe hinten",
+    "frontFastBump": "Schnelle Druckstufe vorne",
+    "rearFastBump": "Schnelle Druckstufe hinten",
+    "frontRebound": "Zugstufe vorne",
+    "rearRebound": "Zugstufe hinten",
+    "frontFastRebound": "Schnelle Zugstufe vorne",
+    "rearFastRebound": "Schnelle Zugstufe hinten",
+    "frontThirdSpring": "Hubfeder vorne",
+    "rearThirdSpring": "Hubfeder hinten",
+    "frontThirdBump": "Hub-Druckstufe vorne",
+    "rearThirdBump": "Hub-Druckstufe hinten",
+    "frontThirdFastBump": "Schnelle Hub-Druckstufe vorne",
+    "rearThirdFastBump": "Schnelle Hub-Druckstufe hinten",
+    "frontThirdRebound": "Hub-Zugstufe vorne",
+    "rearThirdRebound": "Hub-Zugstufe hinten",
+    "frontThirdFastRebound": "Schnelle Hub-Zugstufe vorne",
+    "rearThirdFastRebound": "Schnelle Hub-Zugstufe hinten",
+    "frontCornerPackers": "Rad-Packer vorne",
+    "rearCornerPackers": "Rad-Packer hinten",
+    "frontWheelRate": "Radrate vorne",
+    "rearWheelRate": "Radrate hinten",
+    "frontBumpStopRate": "Anschlagpuffer-Rate vorne",
+    "rearBumpStopRate": "Anschlagpuffer-Rate hinten",
+    "frontCamber": "Sturz vorne",
+    "rearCamber": "Sturz hinten",
+    "frontLeftPressure": "Druck vorne links",
+    "frontRightPressure": "Druck vorne rechts",
+    "rearLeftPressure": "Druck hinten links",
+    "rearRightPressure": "Druck hinten rechts",
+    "tyreBlankets": "Reifenwärmer",
+    "detached": "Entkoppelt",
+    "toeIn": "{angle} ein",
+    "toeOut": "{angle} aus",
+    "dialOff": "AUS",
+    "blanketsOn": "An",
+    "blanketsOff": "Aus",
+    "engineMapMax": "1 · Max",
+    "engineMapRace": "2 · Rennen",
+    "engineMapSmooth": "3 · Sanft",
+    "engineMapLean": "4 · Mager",
+    "engineMapSave": "5 · Sparen"
+  },
+  "setupGroups": {
+    "fuel": "Kraftstoff",
+    "aerodynamics": "Aerodynamik",
+    "aerodynamicsShort": "Aero",
+    "transmission": "Getriebe",
+    "transmissionShort": "Getr.",
+    "suspensionGeometry": "Fahrwerksgeometrie",
+    "suspensionGeometryShort": "Geom.",
+    "suspension": "Fahrwerk",
+    "suspensionShort": "Fahrw.",
+    "dampers": "Dämpfer",
+    "brakes": "Bremsen",
+    "tyres": "Reifen",
+    "electronics": "Elektronik",
+    "electronicsShort": "Elektr.",
+    "mechanicalGrip": "Mechanischer Grip",
+    "mechanicalGripShort": "Mech.",
+    "thirdElements": "Hubelemente",
+    "thirdElementsShort": "Hub",
+    "aero": "Aero",
+    "fuelShort": "Kraftst.",
+    "dampersShort": "Dämpfer",
+    "brakesShort": "Bremsen",
+    "tyresShort": "Reifen",
+    "aeroShort": "Aero"
+  },
+  "setupFx": {
+    "frontWing": {
+      "more": "Mehr Grip vorne bei Tempo, lockereres Heck",
+      "less": "Ruhigeres Heck, mehr Untersteuern bei hohem Tempo"
+    },
+    "rearWing": {
+      "more": "Mehr Stabilität und Traktion, mehr Luftwiderstand",
+      "less": "Schneller auf Geraden, nervöses Heck"
+    },
+    "diffOn": {
+      "more": "Mehr Vortrieb, Leistungsübersteuern",
+      "less": "Schonender für die Hinterreifen, kurveninneres Rad dreht durch"
+    },
+    "diffOff": {
+      "more": "Stabil im Schub, bremst das Einlenken",
+      "less": "Dreht beim Einlenken, kann sich locker anfühlen"
+    },
+    "engineBraking": {
+      "more": "Mehr Bremswirkung hinten beim Lupfen, dreht ein",
+      "less": "Ruhiger beim Lupfen, längere Bremswege"
+    },
+    "camberFront": {
+      "more": "Mehr Grip vorne in der Kurvenmitte",
+      "less": "Besser beim Bremsen, gleichmäßiger Verschleiß"
+    },
+    "camberRear": {
+      "more": "Mehr Seitenhalt hinten",
+      "less": "Bessere Traktion aus langsamen Kurven"
+    },
+    "toeFront": {
+      "more": "Ruhiger auf Geraden, trägeres Einlenken",
+      "less": "Schärferes Einlenken, zappelig bei Tempo"
+    },
+    "toeRear": {
+      "more": "Stabiles Heck, etwas mehr Luftwiderstand",
+      "less": "Dreht mehr, weniger stabil"
+    },
+    "springFront": {
+      "more": "Direkteres Ansprechen, weniger Grip auf Bodenwellen",
+      "less": "Mehr Grip vorne auf Bodenwellen"
+    },
+    "springRear": {
+      "more": "Dreht mehr, weniger Traktion",
+      "less": "Mehr Traktion, trägeres Eindrehen"
+    },
+    "arbFront": {
+      "more": "Schnelle Richtungswechsel, Untersteuern",
+      "less": "Mehr Grip vorne in der Kurvenmitte"
+    },
+    "arbRear": {
+      "more": "Mehr Eindrehen, weniger Traktion beim Herausbeschleunigen",
+      "less": "Mehr Grip hinten, mehr Untersteuern"
+    },
+    "rideFront": {
+      "more": "Sicherer über Kerbs, weniger Abtrieb",
+      "less": "Mehr Abtrieb, Unterboden kann abreißen"
+    },
+    "rideRear": {
+      "more": "Mehr Rake: schärfer, lockereres Heck",
+      "less": "Ruhigeres Heck, mehr Untersteuern"
+    },
+    "brakePressure": {
+      "more": "Kürzere Bremswege, blockiert früher",
+      "less": "Leichter zu dosieren, längere Bremswege"
+    },
+    "bias": {
+      "more": "Stabiles Bremsen, Vorderräder blockieren zuerst",
+      "less": "Dreht beim Einlenken, Hinterräder blockieren zuerst"
+    },
+    "migration": {
+      "more": "Dreht beim Anbremsen in die Kurve",
+      "less": "Balance bleibt beim Lösen der Bremse"
+    },
+    "coldPsi": {
+      "more": "Wärmt schneller auf, weniger Spitzengrip",
+      "less": "Mehr Grip, wärmt langsamer auf"
+    },
+    "blankets": {
+      "more": "Warme Reifen ab der ersten Kurve",
+      "less": "Kalt aus der Box, auf der Outlap aufwärmen"
+    },
+    "tc": {
+      "more": "Weniger Wheelspin, langsamere Kurvenausgänge",
+      "less": "Schnellere Kurvenausgänge, Heck kann ausbrechen"
+    },
+    "tc2": {
+      "more": "Harter Eingriff: fängt Rutscher entschlossen ab",
+      "less": "Weicher Eingriff: behält mehr Vortrieb"
+    },
+    "abs": {
+      "more": "Kein Blockieren, längere Bremswege",
+      "less": "Kürzere Bremswege, wenn du präzise bist"
+    },
+    "map": {
+      "more": "Weicheres Gas, weniger Leistung",
+      "less": "Volle Leistung, schärferes Gas"
+    },
+    "steerRatio": {
+      "more": "Langsamere Lenkung, weniger Einschlag",
+      "less": "Schnellere Lenkung, mehr Einschlag"
+    },
+    "wheelRateFront": {
+      "more": "Direktere Front, weniger Grip auf Bodenwellen",
+      "less": "Mehr Grip vorne auf Bodenwellen"
+    },
+    "wheelRateRear": {
+      "more": "Dreht mehr, weniger Traktion",
+      "less": "Mehr Traktion, trägeres Eindrehen"
+    },
+    "bumpStopRate": {
+      "more": "Härter beim Aufsetzen auf den Anschlägen",
+      "less": "Weicheres Aufsetzen auf den Anschlägen"
+    },
+    "bumpStopRange": {
+      "more": "Mehr Federweg bis zu den Anschlägen",
+      "less": "Setzt früher auf, flachere Plattform"
+    },
+    "preload": {
+      "more": "Stabil in schnellen Kurven, schiebt in langsamen",
+      "less": "Dreht beim Einlenken, lockerere Ausgänge"
+    },
+    "bump": {
+      "more": "Karosserie bewegt sich weniger, härter auf Bodenwellen",
+      "less": "Schluckt Bodenwellen, Plattform bewegt sich mehr"
+    },
+    "fastBump": {
+      "more": "Straff über Kerbs",
+      "less": "Schluckt Kerbs"
+    },
+    "rebound": {
+      "more": "Gewicht kehrt langsam zurück, ruhige Ausgänge",
+      "less": "Reifen folgen der Straße besser"
+    },
+    "fastRebound": {
+      "more": "Rad setzt nach Kerbs langsamer wieder auf",
+      "less": "Rad fällt schnell zurück"
+    },
+    "ductFront": {
+      "more": "Kühlere Vorderbremsen, mehr Luftwiderstand",
+      "less": "Heißere Vorderbremsen, weniger Luftwiderstand"
+    },
+    "ductRear": {
+      "more": "Kühlere Hinterbremsen, mehr Luftwiderstand",
+      "less": "Heißere Hinterbremsen, weniger Luftwiderstand"
+    },
+    "radiator": {
+      "more": "Kühlerer Motor, mehr Luftwiderstand",
+      "less": "Weniger Luftwiderstand, der Motor läuft heiß"
+    },
+    "gearSet": {
+      "more": "Lange Gänge: Höchstgeschwindigkeit auf langen Geraden",
+      "less": "Kurze Gänge: schneller aus langsamen Kurven"
+    },
+    "heaveSpring": {
+      "more": "Flachere Plattform bei Tempo, härter auf Bodenwellen",
+      "less": "Schluckt Bodenwellen, der Unterboden bewegt sich mehr"
+    },
+    "heavePacker": {
+      "more": "Mehr Federweg bis zum Packer",
+      "less": "Der Packer stützt den Unterboden früher"
+    },
+    "cornerPacker": {
+      "more": "Die Anschläge greifen früher, flacher in Kurven",
+      "less": "Mehr freier Federweg, mehr Wanken"
+    },
+    "tcSlipAngle": {
+      "more": "Greift früher ein, wenn das Heck rutscht",
+      "less": "Lässt das Heck unter Last weiter rutschen"
+    },
+    "motorDeploy": {
+      "more": "Mehr elektrischer Schub, leert die Batterie",
+      "less": "Spart Ladung, weniger Schub"
+    },
+    "regen": {
+      "more": "Mehr Ladung zurück, mehr Bremswirkung hinten",
+      "less": "Ruhigeres Heck beim Bremsen, weniger Ladung"
+    },
+    "fuel": {
+      "more": "Längerer Stint, schwerer und langsamer",
+      "less": "Leichter und schneller, kürzerer Stint"
+    }
+  },
+  "padFeel": {
+    "smooth": "Sanft",
+    "smoothDetail": "Langsamere, ruhigere Lenkung",
+    "default": "Standard",
+    "defaultDetail": "Ausgewogenes Ansprechen",
+    "sharp": "Direkt",
+    "sharpDetail": "Schnelles Einlenken"
+  },
+  "tyres": {
+    "street": "Straßenreifen"
+  },
+  "setupShare": {
+    "aeroLow": "Wenig Luftwiderstand",
+    "aeroBalanced": "Ausgewogene Aero",
+    "aeroHigh": "Hoher Abtrieb",
+    "supersoft": "Supersoft",
+    "soft": "Soft",
+    "medium": "Medium",
+    "hard": "Hart",
+    "intermediate": "Inter",
+    "wet": "Regen",
+    "chassisChanges": "{count, plural, one {# Chassis-Änderung} other {# Chassis-Änderungen}}",
+    "brakeBias": "BB {bias} %",
+    "baseline": "Basis-Setup",
+    "factoryLowDrag": "Wenig Luftwiderstand"
+  },
+  "trackLimits": {
+    "flashbackDeleted": "Flashback · Runde gestrichen",
+    "currentAndNextInvalid": "Aktuelle und nächste Runde ungültig",
+    "currentInvalid": "Aktuelle Runde ungültig",
+    "courseCutDeleted": "Streckenabkürzung · Runde gestrichen",
+    "penaltyOnceBack": "Zeitstrafe, sobald du wieder auf der Strecke bist",
+    "leftLapRoad": "Straße der Runde verlassen",
+    "noTimeGained": "Keine Zeit gewonnen",
+    "courseCutPenalty": "Streckenabkürzung · +{seconds} s Zeitstrafe",
+    "secondsGained": "{seconds} s gewonnen",
+    "lapDeleted": "Runde gestrichen",
+    "wallDeleted": "Wandkontakt · Runde gestrichen",
+    "rodeWallBeforeLine": "Vor der Linie an der Wand entlanggefahren",
+    "limitsDeleted": "Streckenlimits · Runde gestrichen",
+    "offBeforeLine": "Vor der Linie neben der Strecke",
+    "nextLapToo": "Nächste Runde auch",
+    "offTrack": "Neben der Strecke",
+    "touchedBarrier": "Bande berührt",
+    "rodeWall": "An der Wand entlanggefahren",
+    "positionHandedBack": "Position zurückgegeben",
+    "advantageGivenBack": "Vorteil zurückgegeben",
+    "noFurtherAction": "Keine weitere Maßnahme",
+    "trackLimits": "Streckenlimits",
+    "noAdvantage": "Kein Vorteil · keine Maßnahme",
+    "timePenalty": "+{seconds} s Zeitstrafe",
+    "limitsGained": "Streckenlimits · {seconds} s gewonnen",
+    "limitsCutMetres": "Streckenlimits · {metres} m abgekürzt",
+    "limitsMajorCut": "Streckenlimits · große Abkürzung",
+    "why": "{reason, select, illegal_overtake {Illegales Überholen · Position nicht zurückgegeben} corner_cut {Kurve abgekürzt} not_lifted {Nicht gelupft} other {Zeit gewonnen}}",
+    "limitsWhy": "Streckenlimits · {reason, select, illegal_overtake {illegales Überholen · Position nicht zurückgegeben} corner_cut {Kurve abgekürzt} not_lifted {nicht gelupft} other {Zeit gewonnen}}",
+    "warningCount": "Streckenlimits · Verwarnung {count}/{max}",
+    "points": "{points} Pkt.",
+    "strikes": "{count, plural, one {# Verstoß} other {# Verstöße}}",
+    "disqualified": "Disqualifiziert · Streckenlimits",
+    "limitsPoints": "Streckenlimits · {points}",
+    "blackWhiteFlag": "Schwarz-weiße Flagge",
+    "nextPenalty": "{why} · als Nächstes +{seconds} s",
+    "nextDisqualification": "{why} · als Nächstes die Disqualifikation",
+    "warning": "Streckenlimits · Verwarnung",
+    "warningDetail": "{why} · {points}"
+  },
+  "flags": {
+    "yellow": "Gelbe Flagge",
+    "trackClear": "Strecke frei",
+    "carStopped": "Auto steht voraus",
+    "slowCar": "Langsames Auto voraus",
+    "wrongWay": "Auto in falscher Richtung",
+    "carOffTrack": "Auto neben der Strecke voraus",
+    "incident": "Zwischenfall voraus"
+  },
+  "connection": {
+    "raceClosed": "Das Rennen startet gleich. Du bist rechtzeitig für das nächste.",
+    "raceFull": "Das Rennen ist voll. Tritt dem nächsten bei.",
+    "raceStarted": "Das Rennen hat ohne dich begonnen. Tritt dem nächsten bei.",
+    "raceTaken": "Du bist bereits in einem anderen Fenster in diesem Rennen.",
+    "raceBad": "Beitritt zum Rennen fehlgeschlagen. Lade das Spiel neu und versuche es erneut.",
+    "raceUpdate": "LibreCorsa wurde aktualisiert. Lade die Seite neu, um dem Rennen beizutreten.",
+    "versionMismatch": "Dieser Raum läuft mit einer anderen Version von LibreCorsa. Alle darin müssen die Seite neu laden.",
+    "roomServerUnreachable": "Der Raumserver ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut, oder nutze unter Erweitert eine manuelle Verbindung.",
+    "idle": "Hoste einen Raum und sende den Link, oder tritt mit dem Code eines Freundes bei.",
+    "openingRoom": "Raum {code} wird geöffnet…",
+    "reconnectingRoom": "Raum {code} wird neu verbunden…",
+    "roomOpen": "Raum {code} ist offen • wartet auf Spieler",
+    "sessionActive": "Diese Sitzungs-ID ist im Raum bereits aktiv. Warte einen Moment und versuche das Hosten erneut.",
+    "roomOpenElsewhere": "Raum {code} ist bereits auf einem anderen Gerät offen. Drücke Beitreten, um darin zu fahren, oder hoste einen neuen Raum.",
+    "joiningRoom": "Raum {code} wird betreten…",
+    "roomNotFound": "Raum {code} nicht gefunden. Prüfe den Code und bitte den Host, das Spiel auf dem Bildschirm geöffnet zu lassen.",
+    "playerIdTaken": "Diese Spieler-ID ist bereits im Raum. Warte einen Moment und versuche den Beitritt erneut.",
+    "roomFull": "Raum {code} ist voll.",
+    "connectedPlayers": "{count, plural, one {Mit # Spieler verbunden} other {Mit # Spielern verbunden}}",
+    "peerFailed": "Verbindung zum anderen Spieler fehlgeschlagen. Versuche es erneut oder nutze dasselbe WLAN.",
+    "peerBlocked": "Verbindung fehlgeschlagen: Eines eurer Netzwerke blockiert direkte Verbindungen. Nutzt dasselbe WLAN oder versucht ein anderes Netzwerk.",
+    "lostHost": "Host verloren. Tritt erneut bei.",
+    "hostingTabs": "Rennen für die Tabs dieses Browsers wird gehostet",
+    "playerLeft": "Spieler hat die Verbindung getrennt. Erstelle ein neues Angebot, um dich erneut zu verbinden.",
+    "connected": "Verbunden",
+    "joiningRace": "Nächstem Rennen wird beigetreten…",
+    "inNextRace": "Im nächsten Rennen",
+    "makingOffer": "Angebot wird erstellt…",
+    "offerReady": "Angebot bereit. Sende es an den anderen Spieler und füge dann seine Antwort ein.",
+    "answerReady": "Antwort bereit. Sende sie zurück an den Host.",
+    "answerAccepted": "Antwort akzeptiert • Verbindung wird aufgebaut…",
+    "raceServerUnreachable": "Der Rennserver ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.",
+    "racesOff": "Geplante Rennen laufen gerade nicht.",
+    "raceLost": "Verbindung zum Rennen verloren.",
+    "ready": "Bereit. Tabs in diesem Browser finden sich selbst; andere Geräte treten mit einem Raumcode bei."
+  },
+  "downloads": {
+    "windowsZipNote": "Entpacke es an einem Ort, an dem du schreiben darfst (nicht Program Files), und starte LibreCorsa.exe im Ordner LibreCorsa. Bis die Codesignierung über SignPath Foundation genehmigt ist, kann SmartScreen es anhalten: Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.",
+    "windowsZipLabel": ".zip herunterladen",
+    "windowsZipDetail": "Windows x64",
+    "macosDmgNote": "Öffne die .dmg und ziehe LibreCorsa in den Ordner „Programme“. Apple hat die App noch nicht beglaubigt, deshalb hält macOS sie beim ersten Mal an: Öffne Systemeinstellungen > Datenschutz & Sicherheit und klicke auf „Dennoch öffnen“.",
+    "macosArm64Label": "Apple Silicon (.dmg)",
+    "macosArm64Detail": "Apple-Silicon-Macs",
+    "macosX64Label": "Intel (.dmg)",
+    "macosX64Detail": "Intel-x64-Macs",
+    "linuxTarNote": "Entpacke es an einem beliebigen Ort und starte librecorsa im Ordner LibreCorsa. Der erste Start fügt LibreCorsa deinem App-Menü hinzu:",
+    "linuxTarLabel": ".tar.gz herunterladen",
+    "linuxX64Detail": "Linux x64",
+    "androidInstallNote": "Signierte Release-APK. Erlaube die Installation aus deinem Browser, wenn du dazu aufgefordert wirst; sie wird gegen librecorsa.org geprüft und öffnet sich ohne Adressleiste.",
+    "androidApkLabel": ".apk herunterladen",
+    "androidApkDetail": "Android 7+ (universal)"
+  },
+  "loading": {
+    "circuit": "Strecke",
+    "car": "Auto",
+    "opponents": "Gegner",
+    "shaders": "Shader"
+  },
+  "session": {
+    "wheelDisconnected": "Lenkrad getrennt. Verbinde es erneut oder setze fort, um mit der übrigen Steuerung weiterzufahren.",
+    "bigJumpStart": "Frühstart · weit von der Startposition weg",
+    "jumpStart": "Frühstart",
+    "clutchGearUp": "Hochschalten",
+    "clutchPaddle": "Hochschaltwippe"
+  },
+  "vr": {
+    "paused": "Pausiert",
+    "resumeHint": "A oder rechter Trigger: weiterfahren",
+    "recenterHint": "Y: Ansicht zentrieren",
+    "leaveHint": "B: VR verlassen",
+    "pauseHint": "B halten zum Pausieren",
+    "menusOutside": "Die Menüs erscheinen außerhalb des Headsets",
+    "lap": "Runde {lap}",
+    "run": "Lauf {lap}",
+    "outLap": "Outlap",
+    "lapOf": "Runde {lap}/{total}",
+    "last": "Letzte",
+    "best": "Beste"
+  },
+  "driverKey": {
+    "notAKeyFile": "Das ist keine Fahrerschlüssel-Datei",
+    "blocked": "Dieser Browser blockiert das Speichern"
+  },
+  "simulator": {
+    "formulaTeamCars": "Formel-Teamautos",
+    "lapNoLongerSaved": "Diese Runde ist hier nicht mehr gespeichert",
+    "nameNotChanged": "Der Name konnte nicht geändert werden",
+    "setupLoadFailed": "Setup von {driver} konnte nicht geladen werden, versuche es erneut",
+    "setupMissing": "Kein Setup mit der Runde von {driver} gespeichert",
+    "setupApplied": "Setup von {driver} angewendet ({summary})",
+    "keySaved": "Schlüssel gespeichert. Jeder mit der Datei kann unter deinem Namen einreichen.",
+    "noKeyYet": "Noch kein Schlüssel: Dein erster Upload erstellt ihn.",
+    "keyImportedFor": "Schlüssel für {name} importiert. Uploads von hier nutzen ihn.",
+    "keyImported": "Schlüssel importiert. Uploads von hier nutzen ihn.",
+    "launchWheel": "Gas zum Losfahren",
+    "launchWheelSeat": "Gas zum Losfahren · Kamera halten für Sitz",
+    "launchPad": "{press} zum Losfahren",
+    "launchPadSeat": "{press} zum Losfahren · {button} halten für Sitz",
+    "launchTouch": "Gas halten zum Losfahren",
+    "launchKey": "{key} halten zum Losfahren · Esc Menü",
+    "noRacesOnHillClimb": "Keine Rennen bei einem Bergrennen",
+    "backToRaces": "Zurück zu den Rennen",
+    "backToCareer": "Zurück zur Karriere",
+    "restartMulligan": "{count, plural, one {Kostet einen Mulligan: # übrig} other {Kostet einen Mulligan: # übrig}}",
+    "carAutoSwitched": "Zu {car} gewechselt: Lobby auf {rule} beschränkt",
+    "carBlockedByLobby": "Auto in dieser Lobby auf {rule} beschränkt"
+  },
+  "telemetryHud": {
+    "menu": "Menü",
+    "calibratePedals": "Pedale kalibrieren",
+    "holdForLightsOut": "Gas halten bis „Lichter aus“",
+    "mouseSteering": "Mauslenkung · {key} zum Beenden",
+    "keyMenu": "Menü",
+    "keyCamera": "Kamera",
+    "keyLine": "Linie",
+    "keyRestart": "Neustart",
+    "keyBoard": "Liste",
+    "keyLights": "Licht",
+    "replay": "Replay"
+  },
+  "trackGate": {
+    "safeStart": "Sicherer Start aktiv nach GPU-Reset.",
+    "graphicsLow": "Grafik nach GPU-Reset auf Niedrig gesetzt.",
+    "loadFailedStaying": "Laden der Strecke fehlgeschlagen. {circuit} bleibt geladen.",
+    "loadFailedDefault": "Laden der Strecke fehlgeschlagen. {circuit} geladen."
+  },
+  "source": {
+    "sourceOf": "Quelle von {title}",
+    "source": "Quelle",
+    "reportIssue": "Problem melden"
+  },
+  "playError": {
+    "title": "Der Simulator wurde gestoppt",
+    "body": "WebGL oder die Physik konnte nicht gestartet werden. Meist hilft es, Browser oder Grafiktreiber zu aktualisieren oder die Hardwarebeschleunigung einzuschalten.",
+    "detail": "Fehlerdetails",
+    "restart": "Simulator neu starten"
+  },
+  "dash": {
+    "yellowFlag": "Gelbe Flagge",
+    "terminalDamage": "Totalschaden",
+    "puncture": "Platten",
+    "punctureCorner": "Platten {corner}",
+    "steeringDamage": "Lenkungsschaden",
+    "suspensionDamage": "Fahrw.-Schaden",
+    "aeroDamage": "Aero-Schaden",
+    "damage": "Schaden"
+  },
+  "account": {
+    "checking": "Dein Konto wird geprüft",
+    "passkey": "Passkey",
+    "aPasskey": "einem Passkey",
+    "justNow": "gerade eben",
+    "join": {
+      "named": "Dem Konto von {name} beitreten ({ways})?",
+      "namedOnly": "Dem Konto von {name} beitreten?",
+      "this": "Diesem Konto beitreten ({ways})?",
+      "thisOnly": "Diesem Konto beitreten?"
+    },
+    "notices": {
+      "signedIn": "Du bist angemeldet.",
+      "created": "Dein Konto ist bereit, und du bist angemeldet.",
+      "linked": "Diese Anmeldung gehört jetzt zu deinem Konto.",
+      "merged": "Die beiden Konten sind jetzt eins. Ihre Spielstände werden bei der nächsten Synchronisierung zusammengeführt.",
+      "alreadyLinked": "Diese Anmeldung gehörte schon zu deinem Konto.",
+      "cancelled": "Anmeldung abgebrochen. Nichts wurde geändert.",
+      "failed": "Die Anmeldung hat nicht geklappt. Versuch es gleich noch einmal.",
+      "deleted": "Dein Konto wurde gelöscht.",
+      "deletedLaps": "Dein Konto wurde gelöscht. {count, plural, one {# Runde wurde} other {# Runden wurden}} aus den Bestenlisten entfernt."
+    },
+    "errors": {
+      "notReady": "Konten sind noch nicht verfügbar",
+      "keyElsewhere": "Der Fahrerschlüssel dieses Geräts gehört zu einem anderen Konto. Melde dich auch hier bei diesem Konto an, um die beiden zusammenzuführen.",
+      "noPasskeys": "Dieser Browser unterstützt keine Passkeys.",
+      "passkeyNotUsed": "Der Passkey wurde nicht verwendet.",
+      "passkeyKnown": "Dieser Passkey gehört schon zu einem Konto.",
+      "passkeyFailed": "Der Passkey hat nicht funktioniert. Versuch es noch einmal.",
+      "deferred": "Synchronisiert. Änderungen deiner anderen Geräte werden beim nächsten Start des Spiels geladen.",
+      "firstDeferred": "Synchronisiert. Der Spielstand des Kontos wird beim nächsten Start des Spiels geladen.",
+      "chooseFirst": "Wähle zuerst, was behalten werden soll.",
+      "noStorage": "Dieser Browser lässt keinen Spielstand zu, daher ist keine Synchronisierung möglich.",
+      "newerSave": "Dein Cloud-Spielstand stammt von einer neueren Version des Spiels. Lade die Seite neu, um zu aktualisieren.",
+      "tooBig": "Dein Spielstand ist zu groß für die Synchronisierung.",
+      "busy": "Ein anderes Gerät hat gleichzeitig gespeichert. Das Spiel versucht es gleich noch einmal.",
+      "unreachable": "Der Server ist nicht erreichbar. Prüfe die Verbindung und versuch es noch einmal.",
+      "signedOut": "Du bist auf diesem Gerät abgemeldet.",
+      "serverProblem": "Auf dem Server ist ein Fehler aufgetreten. Versuch es gleich noch einmal.",
+      "tooMany": "Zu viele Versuche. Warte eine Minute und versuch es noch einmal.",
+      "unavailable": "Konten sind gerade nicht verfügbar.",
+      "badCode": "Ein Code besteht aus 8 Buchstaben und Ziffern, zum Beispiel ABCD-EFGH."
+    },
+    "server": {
+      "signInFirst": "Melde dich zuerst an",
+      "missingKey": "Fahrerschlüssel fehlt. Lade das Spiel neu und versuch es noch einmal",
+      "deviceSignedOut": "Dieses Gerät ist bereits abgemeldet",
+      "keyNotHere": "Dieser Fahrerschlüssel gehört nicht zu diesem Konto",
+      "passkeyNotHere": "Dieser Passkey gehört nicht zu diesem Konto",
+      "signInNotHere": "Diese Anmeldung gehört nicht zu diesem Konto",
+      "lastWayIn": "Das ist die letzte Anmeldemöglichkeit für dein Konto. Füge zuerst eine weitere hinzu oder lösche das Konto",
+      "noCode": "Es konnte kein Code erstellt werden. Versuch es noch einmal",
+      "wrongCode": "Dieser Code ist falsch oder abgelaufen. Lass dir auf dem anderen Gerät einen neuen anzeigen",
+      "codeFormat": "Ein Code besteht aus 8 Buchstaben und Ziffern, zum Beispiel ABCD-EFGH",
+      "tooManyTries": "Zu viele Versuche, warte eine Minute",
+      "tooManySyncs": "Zu viele Synchronisierungen, warte eine Minute",
+      "serverProblem": "Auf dem Kontoserver ist ein Fehler aufgetreten. Versuch es gleich noch einmal",
+      "signOutFirst": "Melde dich ab, bevor du ein neues Konto erstellst",
+      "tookTooLong": "Das hat zu lange gedauert. Versuch es noch einmal",
+      "passkeyTaken": "Dieser Passkey gehört schon zu einem Konto",
+      "passkeyUnknown": "Dieser Passkey gehört hier zu keinem Konto. Melde dich anders an oder erstelle damit ein Konto",
+      "passkeyUnchecked": "Der Passkey konnte nicht überprüft werden. Versuch es noch einmal",
+      "saveTooLarge": "Der Spielstand ist größer als 1 MB",
+      "saveChanged": "Der Cloud-Spielstand wurde auf einem anderen Gerät geändert",
+      "tooManyLaps": "Die Cloud speichert bis zu {count} beste Runden"
+    }
+  },
+  "pit": {
+    "speeding": "Zu schnell in der Boxengasse (über {limit} km/h)",
+    "stopMissed": "{count, plural, one {Pflichtstopp nicht absolviert} other {# Pflichtstopps nicht absolviert}}"
+  }
+}

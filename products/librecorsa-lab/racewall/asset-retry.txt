@@ -1,0 +1,18 @@
+class RetryGltfLoader extends GLTFLoader {
+  override async loadAsync(url: string, onProgress?: (event: ProgressEvent) => void): Promise<Awaited<ReturnType<GLTFLoader["loadAsync"]>>> {
+    try {
+      return await super.loadAsync(url, onProgress);
+    } catch (cause) {
+      const u = new URL(url, document.baseURI);
+      // Do not retry a missing file, decoder failure, or a request to another origin.
+      if (u.origin !== location.origin || !u.pathname.endsWith(".glb")) throw cause;
+      const error = cause as { response?: Response; name?: string; message?: string } | null;
+      const status = error?.response?.status;
+      const retry = status === 408 || status === 429 || (typeof status === "number" && status >= 500 && status < 600) ||
+        (typeof status !== "number" && (error?.name === "NetworkError" || /^(Failed to fetch|Load failed|NetworkError when attempting to fetch resource\.?|network error)$/i.test(error?.message || "")));
+      if (!retry) throw cause;
+      await new Promise<void>(resolve => setTimeout(resolve, 450));
+      return super.loadAsync(url, onProgress);
+    }
+  }
+}

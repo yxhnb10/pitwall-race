@@ -1,0 +1,28 @@
+import assert from "node:assert/strict";
+import { RedQueueService } from "./racewall/red-service.ts";
+
+const service = new RedQueueService();
+const combined = { compound: "hard", repair: true };
+assert(!service.start(combined, 3));
+service.sync("r1:1", true);
+assert(service.start(combined, 3));
+assert(!service.start({ compound: "soft", repair: false }, 1));
+assert.equal(service.step(2), null);
+assert.equal(service.remainingS, 1);
+assert.deepEqual(service.sync("r1:1", false), combined);
+assert.equal(service.sync("r1:1", false), null);
+assert.equal(service.step(10), null);
+assert(!service.done);
+service.sync("r1:1", true);
+assert(service.start(combined, 3));
+assert.deepEqual(service.step(3), combined);
+assert(service.done && !service.busy);
+assert(!service.start(combined, 3));
+service.sync("r1:2", true);
+assert(!service.done);
+assert(service.start({ compound: null, repair: true }, 2));
+assert.deepEqual(service.step(2), { compound: null, repair: true });
+service.sync("r2:1", true);
+assert(service.start({ compound: "medium", repair: false }, 2));
+assert.deepEqual(service.step(2), { compound: "medium", repair: false });
+console.log("Red service job lifecycle verified");

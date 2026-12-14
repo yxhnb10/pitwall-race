@@ -1,0 +1,196 @@
+{
+  "source": "Engine recording provided by PITWALL, adapted for LC25",
+  "sampleRate": 48000,
+  "loopSeconds": 1.2,
+  "engine": {
+    "ext": [
+      {
+        "file": "engine_ext_on_4000.ogg",
+        "layer": "on",
+        "rpm": 4000,
+        "channels": 1,
+        "rms": 0.16
+      },
+      {
+        "file": "engine_ext_off_4000.ogg",
+        "layer": "off",
+        "rpm": 4000,
+        "channels": 1,
+        "rms": 0.1
+      },
+      {
+        "file": "engine_ext_on_6000.ogg",
+        "layer": "on",
+        "rpm": 6000,
+        "channels": 1,
+        "rms": 0.16
+      },
+      {
+        "file": "engine_ext_off_6000.ogg",
+        "layer": "off",
+        "rpm": 6000,
+        "channels": 1,
+        "rms": 0.1
+      },
+      {
+        "file": "engine_ext_on_8000.ogg",
+        "layer": "on",
+        "rpm": 8000,
+        "channels": 1,
+        "rms": 0.16
+      },
+      {
+        "file": "engine_ext_off_8000.ogg",
+        "layer": "off",
+        "rpm": 8000,
+        "channels": 1,
+        "rms": 0.1
+      },
+      {
+        "file": "engine_ext_on_10000.ogg",
+        "layer": "on",
+        "rpm": 10000,
+        "channels": 1,
+        "rms": 0.16
+      },
+      {
+        "file": "engine_ext_off_10000.ogg",
+        "layer": "off",
+        "rpm": 10000,
+        "channels": 1,
+        "rms": 0.1
+      },
+      {
+        "file": "engine_ext_on_12500.ogg",
+        "layer": "on",
+        "rpm": 12500,
+        "channels": 1,
+        "rms": 0.16
+      },
+      {
+        "file": "engine_ext_off_12500.ogg",
+        "layer": "off",
+        "rpm": 12500,
+        "channels": 1,
+        "rms": 0.1
+      }
+    ],
+    "int": [
+      {
+        "file": "engine_int_on_4000.ogg",
+        "layer": "on",
+        "rpm": 4000,
+        "channels": 1,
+        "rms": 0.135
+      },
+      {
+        "file": "engine_int_off_4000.ogg",
+        "layer": "off",
+        "rpm": 4000,
+        "channels": 1,
+        "rms": 0.083
+      },
+      {
+        "file": "engine_int_on_6000.ogg",
+        "layer": "on",
+        "rpm": 6000,
+        "channels": 1,
+        "rms": 0.135
+      },
+      {
+        "file": "engine_int_off_6000.ogg",
+        "layer": "off",
+        "rpm": 6000,
+        "channels": 1,
+        "rms": 0.083
+      },
+      {
+        "file": "engine_int_on_8000.ogg",
+        "layer": "on",
+        "rpm": 8000,
+        "channels": 1,
+        "rms": 0.135
+      },
+      {
+        "file": "engine_int_off_8000.ogg",
+        "layer": "off",
+        "rpm": 8000,
+        "channels": 1,
+        "rms": 0.083
+      },
+      {
+        "file": "engine_int_on_10000.ogg",
+        "layer": "on",
+        "rpm": 10000,
+        "channels": 1,
+        "rms": 0.135
+      },
+      {
+        "file": "engine_int_off_10000.ogg",
+        "layer": "off",
+        "rpm": 10000,
+        "channels": 1,
+        "rms": 0.083
+      },
+      {
+        "file": "engine_int_on_12500.ogg",
+        "layer": "on",
+        "rpm": 12500,
+        "channels": 1,
+        "rms": 0.135
+      },
+      {
+        "file": "engine_int_off_12500.ogg",
+        "layer": "off",
+        "rpm": 12500,
+        "channels": 1,
+        "rms": 0.083
+      }
+    ]
+  },
+  "turbo": [],
+  "transmission": [],
+  "oneshots": [],
+  "silentEvents": [
+    "limiter",
+    "blowoff"
+  ],
+  "throttleCurve": {
+    "ext": [
+      [
+        0,
+        0
+      ],
+      [
+        0.19,
+        0.12
+      ],
+      [
+        0.55,
+        0.68
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "int": [
+      [
+        0,
+        0
+      ],
+      [
+        0.19,
+        0.1
+      ],
+      [
+        0.55,
+        0.65
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  }
+}

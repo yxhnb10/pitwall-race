@@ -1,0 +1,72 @@
+[
+  {
+    "index": {
+      "id": "spa_francorchamps_practice",
+      "name": "Spa-Francorchamps",
+      "layout": "Free practice",
+      "country": "Belgium",
+      "city": "Stavelot",
+      "lengthM": 7003,
+      "turns": 19,
+      "direction": "clockwise",
+      "quality": "sim",
+      "type": "permanent",
+      "dataUrl": "/tracks/spa_francorchamps_practice/track_data.json",
+      "credit": {
+        "title": "Ardennen-Spa Reworked for Speed Dreams",
+        "author": "Leandro Vergara (leillo1975), with madbad",
+        "url": "https://codeberg.org/leillo1975/ardennen-spa",
+        "license": "CC BY 4.0 · Track definition GPL-2.0-or-later",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "note": "Converted for PITWALL. Notices, original layout and source link: /tracks/spa_francorchamps_practice/NOTICE.txt."
+      }
+    },
+    "hashes": {
+      "spa_francorchamps_practice.glb": "33a8d2760c66c42b28d1e0f265e7234ab78cf1e1c4ecac7c0c6e744a6b54e7a1",
+      "track_data.json": "80daa6c7d644320e7f92cd8842fcec342f8282e0a1aaabbf3804f0f2ad6e975f",
+      "NOTICE.txt": "931e6e6265497cce6d0246844d7ecca21abba1388a9098a0a145d97106c00093",
+      "LICENSE-CC-BY-4.0.txt": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973",
+      "LICENSE-GPL-2.0-or-later.txt": "498d32907f132c2cd7d3ae269f304aed87156293f63e724b83d9f62ed787d55a",
+      "speed-dreams-readme.txt": "df4c14b78522c91d582552d920ab994bee084a132f2fb9b98332a607302e2358",
+      "speed-dreams-license.txt": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+      "source/ardennen-spa.xml": "f386ecb151bb1e9f3eaff5ded349932482e12b672027c36817de3c8999a0efc7",
+      "LICENSE-FAL-1.3.txt": "2007e035254d083e55196a030bd270703edbc6e9b33004dcd2b3a638a63974a0"
+    }
+  },
+  {
+    "index": {
+      "id": "sepang_practice",
+      "name": "Sepang International Circuit",
+      "layout": "Free practice",
+      "country": "Malaysia",
+      "city": "Sepang",
+      "lengthM": 5545.21,
+      "turns": 15,
+      "direction": "clockwise",
+      "quality": "sim",
+      "type": "permanent",
+      "dataUrl": "/tracks/sepang_practice/track_data.json",
+      "credit": {
+        "title": "Sepang International Circuit — open geographic practice reconstruction",
+        "author": "TUMFTM, OpenStreetMap contributors, Tomislav Bacinger, Copernicus GLO-30, and PITWALL",
+        "url": "https://github.com/TUMFTM/racetrack-database",
+        "license": "LGPL-3.0 · ODbL 1.0 · MIT · Copernicus GLO-30",
+        "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "note": "Source data and licences: /tracks/sepang_practice/NOTICE.txt."
+      }
+    },
+    "hashes": {
+      "LICENSE-Bacinger-MIT.txt": "f093960027c8ebcc3220000b8316ec29cc6f9149b7625ebad02524bf44ebf2f3",
+      "LICENSE-GPL-3.0.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "LICENSE-LGPL-3.0.txt": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+      "NOTICE.txt": "53348970a33825a27dc9465fdfbe918f82971d781741270301bf336a2e9b09db",
+      "sepang-profile.csv": "b06882a423b15007aac3c8b25025eb22ef2a8bb168d72f36cc3757fe218fb3cd",
+      "sepang_practice.glb": "07fb6a7557809409de797d47d9706a63fcdd154fe222baf40127eac107aa0a70",
+      "source/my-1999.geojson": "79b46ccbc5f668f042f8b82f9cf4450a85a3c711c5e52e3b0a031ea5a64a4fef",
+      "source/Sepang-raceline.csv": "21c433dd6eb34ec647ece6380414c8c27c23a9fb68941adb57673fcebf7e50c8",
+      "source/Sepang.csv": "89ee026fd439e9b41311fc742b44efb120c3c1148f55e5963b38b62971352eaf",
+      "source/TUM-README.md": "a19623b908df5b12d1d92288682a52c7f5ae0a3c148a260910b63e41212a7c8d",
+      "track_data.json": "e9f6576a7d85a43eab399143003279ec78c2910a26cc78e28915ed40d4f8bf81"
+    }
+  }
+]

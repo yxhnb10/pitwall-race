@@ -1,0 +1,186 @@
+.race-broadcast{
+  --watch-bg:#101316;--watch-panel:#181c21;--watch-rule:#303740;--watch-muted:#9da7b3;
+  --watch-fg:#f1f4f6;--watch-red:#ff684e;--watch-size:clamp(12px,2.4vw,36px);
+  box-sizing:border-box;min-height:100dvh;max-height:100dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--watch-bg);color:var(--watch-fg);font:400 14px/1.5 var(--font-geist),system-ui,sans-serif;
+  padding:0 max(var(--watch-size),env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(var(--watch-size),env(safe-area-inset-left));
+}
+.broadcast-header{
+  min-height:46px;display:flex;align-items:center;gap:13px;padding-block-start:env(safe-area-inset-top);
+  border-bottom:1px solid var(--watch-rule)
+}
+.broadcast-brand{font:italic 700 23px/1 var(--font-chakra),sans-serif;color:var(--watch-fg);text-decoration:none;white-space:nowrap}
+.broadcast-brand span span{color:var(--watch-red);margin-inline:3px}
+.broadcast-product{color:var(--watch-muted);border-inline-start:1px solid var(--watch-rule);padding-inline-start:13px}
+.broadcast-edition{
+  margin-inline-start:auto;padding:5px 8px;border:1px solid var(--watch-rule);
+  font-size:12px;color:var(--watch-muted);border-radius:4px;white-space:nowrap
+}
+.broadcast-racebar{
+  display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:14px;min-width:0;
+  padding:14px 0 12px
+}
+.broadcast-kicker{font:600 11px/1 var(--font-geist-mono),monospace;letter-spacing:.14em;color:var(--watch-red);margin:0 0 8px}
+.broadcast-racebar h1,.broadcast-entry h1{font:700 clamp(22px,3vw,37px)/1.16 var(--font-chakra),system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
+.broadcast-racefacts{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-variant-numeric:tabular-nums}
+.broadcast-handoff{display:inline-flex;align-items:center;min-height:44px;padding:4px 10px;border:1px solid var(--watch-rule);border-radius:4px;color:var(--watch-fg);font-size:12px;font-weight:675}
+.broadcast-handoff:hover{background:var(--watch-panel)}
+.broadcast-flag{min-inline-size:0}
+.broadcast-timing-detail {min-inline-size:0;margin-block-start:14px;color:#e6edf3}
+.broadcast-timing-detail summary {padding:10px 0;min-block-size:40px;cursor:pointer;font-weight:700}
+.broadcast-lap small{color:var(--watch-muted);font-size:12px}
+.broadcast-time{font-family:var(--font-geist-mono),monospace;color:#bfc8d2}
+.broadcast-session-clock{display:inline-flex;align-items:baseline;gap:6px;white-space:nowrap;color:var(--watch-muted);font-size:12px}
+.broadcast-session-clock output{color:var(--watch-fg);font:700 clamp(16px,2.5vw,20px)/1.2 var(--font-geist-mono),monospace}
+.race-tv-frame {
+  --tv-inset-inline:4.7%;--tv-inset-block:4%;--tv-pylon-width:clamp(118px,12.8%,204px);
+  --tv-pylon-end:calc(var(--tv-inset-inline) + var(--tv-pylon-width) + 8px);
+  --tv-pit-width:clamp(106px,13%,184px);
+  --tv-fg:#f5f7fb;--tv-blue:#071b2d;
+}
+.broadcast-composition{
+  position:relative;min-inline-size:0;container-type:inline-size;
+  --tv-scene-height:min(calc((100vw - 2 * var(--watch-size)) * .5625), max(210px, calc(100dvh - 168px)));
+}
+@supports (width:1cqi) {
+  .broadcast-composition {--tv-scene-height:min(56.25cqi, max(210px, calc(100dvh - 168px)))}
+}
+.broadcast-stage{
+  position:relative;isolation:isolate;inline-size:100%;block-size:var(--tv-scene-height);min-block-size:210px;
+  overflow:hidden;overflow:clip;background:#171e26;
+}
+.broadcast-scene,.broadcast-canvas{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.broadcast-canvas canvas{display:block;width:100%;height:100%}
+.broadcast-load{position:absolute;inset:40% 12px auto;text-align:center;color:#bbc4ce;font-size:13px}
+.race-tv-frame[data-tv-onboard=true] {--tv-mirror-clearance:calc(clamp(65px,6.5cqi,115px) + 18px)}
+.race-tv-direction {
+  position:absolute;z-index:3;inset-block-start:max(var(--tv-inset-block),var(--tv-mirror-clearance,0px));inset-inline:max(22%,var(--tv-pylon-end)) 22%;
+  display:grid;justify-items:center;pointer-events:none;
+}
+.race-tv-direction .race-tv-control {
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:stretch;min-inline-size:58%;
+  max-inline-size:100%;border:0;border-radius:0;background:linear-gradient(100deg,#102b40,var(--tv-blue) 65%);
+  color:var(--tv-fg);box-shadow:0 1px 4px #0005;font:600 clamp(10px,1.2vw,16px)/1.17 var(--font-chakra),system-ui,sans-serif;
+}
+.race-tv-direction .race-tv-control[data-tone=investigation] {min-inline-size:75%}
+.race-tv-direction .race-tv-control:is([data-tone=yellow],[data-tone=vsc],[data-tone=investigation]) {--strap-fill:#e0eb51}
+.race-tv-control-mark {
+  display:grid;place-items:center;align-self:center;margin:4px 0 4px 8px;line-height:1;
+  padding:4px 3px;border:1px solid #ccdfedc7;border-radius:40%;letter-spacing:-.075em;
+  color:#edf6ff;font-style:italic;font-weight:800;
+}
+.race-tv-control-copy {display:grid;align-content:center;min-inline-size:0;padding:4px 9px 5px;overflow-wrap:anywhere}
+.race-tv-control-copy strong {font-weight:800;letter-spacing:.015em}
+.race-tv-control-copy > span {font-weight:550}
+.race-tv-control-signal {
+  display:grid;place-items:center;min-inline-size:clamp(22px,2.75vw,41px);padding-inline:5px;
+  color:var(--strap-ink);background:var(--strap-fill);font-weight:850;font-size:1.62em;white-space:nowrap;
+}
+.race-tv-control-signal small {font:850 .56em/1 var(--font-geist-mono),ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.race-tv-sr {position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.broadcast-ident{
+  position:absolute;inset:auto calc(var(--tv-inset-inline) + var(--tv-pit-width) + 6px) var(--tv-inset-block) var(--tv-pylon-end);
+  display:flex;flex-wrap:wrap;align-items:center;gap:2px 7px;inline-size:fit-content;max-inline-size:100%;
+  border-inline-start:2px solid #ff684e;padding:4px 7px;background:#0a1320e8;color:#f4f7fb;
+  font:600 11px/1.25 var(--font-geist),system-ui,sans-serif;z-index:2;
+}
+.broadcast-ident strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.broadcast-start-lamps{position:absolute;z-index:3;inset-block-start:calc(max(var(--tv-inset-block),var(--tv-mirror-clearance,0px)) + 62px);inset-inline-start:50%;transform:translateX(-50%);pointer-events:none}
+.broadcast-ident span{color:#bec8d0;white-space:nowrap}
+.race-tv-frame .race-picture-aux {position:absolute;z-index:1;inset:0;min-inline-size:0;pointer-events:none}
+.race-tv-frame .race-picture-aux:empty {display:none}
+.race-tv-frame .race-tv-pit {
+  position:absolute;inset-inline-end:var(--tv-inset-inline);inset-block-end:var(--tv-inset-block);inline-size:var(--tv-pit-width);
+}
+.race-tv-frame .race-tv-cockpit {
+  position:absolute;inset-block-start:clamp(28%,var(--halo-camera-top,37.7%),54%);
+  inset-inline-start:clamp(43%,var(--halo-camera-x,58.5%),70%);
+  transform:translateX(-50%) rotate(clamp(-13deg,var(--halo-camera-roll,0deg),13deg));transform-origin:50% 0;
+  inline-size:min(clamp(39%,var(--halo-camera-width,57%),69%),calc(var(--tv-scene-height) * 1.2));max-inline-size:none;
+}
+.broadcast-tools{
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:var(--watch-panel,#091421e9);
+  border:1px solid var(--watch-rule,#303b4a);border-block-start:0;padding:4px;
+}
+.broadcast-tools button,.race-broadcast .broadcast-entry button{
+  min-height:32px;min-width:0;padding:4px 8px;color:#f1f4f6;border-radius:4px;cursor:pointer;
+  font:600 13px/1.25 var(--font-geist),system-ui,sans-serif
+}
+.broadcast-tools button{color:#c1cad3}
+.broadcast-tools button[aria-pressed=true]{background:#372a28;box-shadow:inset 0 -2px #ff684e;color:#ffd1c8}
+.broadcast-tools button:hover,.race-broadcast button:hover{background-color:#2d343d}
+.broadcast-tools button:focus-visible,.race-broadcast :is(a,button,input):focus-visible{outline:2px solid #ffb5a7;outline-offset:1px}
+.broadcast-note{color:var(--watch-muted);margin:8px 1px;font-size:12px;min-height:18px}
+.race-tv-frame .broadcast-stage-pylon{
+  position:absolute;z-index:2;inset-block-start:var(--tv-inset-block);inset-inline-start:var(--tv-inset-inline);
+  max-block-size:calc(100% - 2 * var(--tv-inset-block));inline-size:var(--tv-pylon-width);pointer-events:auto;
+  --pylon-row-height:clamp(17px,calc((var(--tv-scene-height) * .9 - 104px) / 24),29px);
+}
+.ai-drill-hud.race-tv-frame {
+  inset:0;display:block;isolation:isolate;--tv-scene-height:100dvh;
+  --tv-inset-inline:max(4.7%,env(safe-area-inset-left),env(safe-area-inset-right));
+  --tv-inset-block:max(4%,env(safe-area-inset-top),env(safe-area-inset-bottom));
+}
+.ai-drill-hud.race-tv-frame > .race-picture-aux {position:absolute;inset:0}
+.ai-drill-hud.race-tv-frame > .broadcast-ident {inset-block-end:calc(var(--tv-inset-block) + 37px)}
+.ai-drill-hud.race-tv-frame > .broadcast-tools {
+  position:absolute;z-index:3;inset-block-end:max(8px,env(safe-area-inset-bottom));
+  inset-inline:max(23%,var(--tv-pylon-end)) max(23%,calc(var(--tv-inset-inline) + var(--tv-pit-width) + 8px));
+  pointer-events:auto;
+}
+.race-tv-operator {
+  position:absolute;z-index:4;inset-block-start:var(--tv-inset-block);inset-inline-end:var(--tv-inset-inline);
+  display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;max-inline-size:22%;pointer-events:none;
+}
+.race-tv-operator .ai-drill-view-controls {min-inline-size:0;border:0;border-radius:0;background:#091421ee}
+.race-tv-operator .ai-drill-details[open] {position:static;inline-size:auto;max-inline-size:100%}
+.race-tv-operator .ai-drill-board {min-inline-size:0}
+.broadcast-entry{max-width:45ch;margin:clamp(60px,13vh,140px) auto}
+.broadcast-entry p[role=status]{color:#c5ced7;margin:14px 0 22px}
+.broadcast-entry label{display:block;margin-bottom:6px;color:#d3dae1}
+.broadcast-entry form div{display:flex;gap:7px}
+.broadcast-entry input{
+  min-height:44px;min-width:0;flex:1;padding:5px 10px;border:1px solid var(--watch-rule);
+  color:var(--watch-fg);background-color:var(--watch-panel);border-radius:4px;font-size:16px
+}
+.race-broadcast .broadcast-entry button{min-block-size:44px;background:#f8644c;color:#170e0d}
+.broadcast-entry button:hover{background:#ff947e}
+@media(max-width:480px){
+  .broadcast-header{min-height:44px}
+  .broadcast-brand{font-size:19px}
+  .broadcast-racebar{padding-block:14px 10px;gap:10px}
+  .broadcast-racefacts{gap:9px}
+}
+@media(max-width:640px) and (orientation:portrait), (max-width:500px) {
+  /* Phone portrait: the picture owns the screen and the tower scrolls beneath it.
+     Locking the stage to 16:9 of a 390 px width left it 206 px tall. */
+  .broadcast-composition {
+    --tv-inset-inline:8px;--tv-pylon-end:var(--tv-inset-inline);
+    --tv-scene-height:clamp(240px, 46dvh, 560px);
+  }
+  .broadcast-stage{min-block-size:170px}
+  .broadcast-stage .race-tv-direction {inset-inline:var(--tv-inset-inline);justify-items:center}
+  .race-tv-frame[data-tv-onboard=true] {--tv-mirror-clearance:0px}
+  .broadcast-composition > .broadcast-stage-pylon{
+    position:relative;inset:auto;inline-size:100%;margin-block-start:0;max-block-size:min(44dvh,420px);
+    --pylon-row-height:36px;--pylon-touch-row-height:44px;--pylon-rank-width:44px;--pylon-value-width:78px;--pylon-tyre-width:37px;
+  }
+  .broadcast-composition .broadcast-stage-pylon .race-pylon-top{padding-inline:10px;min-block-size:42px}
+  .broadcast-composition .broadcast-stage-pylon .race-pylon-top button{min-block-size:44px;font-size:12px}
+  .race-broadcast .broadcast-tools button{min-height:44px;padding-inline:3px}
+  .ai-drill-hud.race-tv-frame {--tv-inset-inline:max(7px,env(safe-area-inset-left),env(safe-area-inset-right))}
+  .ai-drill-hud .race-tv-direction {inset-inline:var(--tv-pylon-end) var(--tv-inset-inline);inset-block-start:calc(var(--tv-inset-block) + 45px)}
+  .ai-drill-hud .race-tv-operator {max-inline-size:calc(100% - var(--tv-pylon-end) - var(--tv-inset-inline))}
+  .ai-drill-hud .race-tv-cockpit {
+    inset-inline-start:clamp(calc((100% + var(--tv-pylon-end) - var(--tv-inset-inline)) / 2),var(--halo-camera-x,58.5%),78%);
+    inline-size:min(clamp(39%,var(--halo-camera-width,57%),69%),calc(100% - var(--tv-pylon-end) - var(--tv-inset-inline)));
+  }
+  .ai-drill-hud.race-tv-frame > .broadcast-tools {inset-inline:var(--tv-pylon-end) var(--tv-inset-inline)}
+  .ai-drill-hud .broadcast-tools button {font-size:11px;padding-inline:3px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .broadcast-stage{min-block-size:min(55dvh,230px)}
+  .race-tv-frame {--tv-inset-inline:3%;--tv-inset-block:3%;--tv-pylon-width:clamp(112px,15.5%,144px)}
+  .race-tv-frame .broadcast-stage-pylon {--pylon-touch-row-height:23px}
+  .race-tv-direction {inset-inline:max(20%,var(--tv-pylon-end)) 20%}
+}

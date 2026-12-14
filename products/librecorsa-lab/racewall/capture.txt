@@ -1,0 +1,48 @@
+    let physics = createCar(vehicleNow, null);
+    // Called by the standalone radio bridge on its own timer. Never writes to the car or the race clock.
+    const wallSession = crypto.randomUUID?.() ?? String(performance.now());
+    Object.assign(window, { __lcRaceWallCapture: (includeLine = false) => {
+      if (disposed) return null;
+      const t = physics.telemetry;
+      const phase = appPhaseNow !== "driving" ? (appPhaseNow === "title" ? "title" : "loading")
+        : this.snapshot.replay.active ? "replay" : this.snapshot.paused || this.snapshot.gpuLost ? "paused" : "driving";
+      const official = multiplayerSync.pitwallOnline ? multiplayerSync.pitwallRoom : null;
+      const timed = timedSession(official);
+      const officialSelf = timed ? official?.drivers.find(d => d.id === official.self) : null;
+      const mode = timed ?? (t.qualifying ? "qualifying" : t.race ? (t.race.multiplayer ? "multiplayer" : "ai-race") : t.timeTrial ? "time-trial" : "practice");
+      const standings = new Map(t.race?.standings.map((row, index) => [row.driverCode, { row, rank: index + 1 }]));
+      const field = appPhaseNow === "driving" ? [
+        ...(aiFieldOf(raceNow())?.peers() ?? []), ...latestRemotePeers,
+      ].filter(p => !p.ghost && !p.stale && (!p.trackId || p.trackId === trackId)).map(p => {
+        const standing = standings.get(p.driverCode);
+        const officialDriver = timed ? official?.drivers.find(d => d.id === p.peerId) : null;
+        return { id: p.peerId, code: p.driverCode, name: p.name,
+          rank: timed ? officialDriver?.position : standing?.rank, pit: standing?.row.inPit,
+          retired: timed ? officialDriver?.retired || officialDriver?.dq : standing?.row.retired || standing?.row.dq,
+          location: [p.position.x, p.position.z], ai: p.isAiPeer };
+      }) : [];
+      const splits = !timed && t.race?.phase === "racing" ? t.race.splits : undefined;
+      const frame = { circuit: trackId, phase, mode, epoch: wallSession + ":" + runId, manual: !physics.aiAutopilot,
+        timingCode: official?.timingCode,
+        location: [physics.worldPosition.x, physics.worldPosition.z], s: t.trackDistanceM,
+        speed: t.speedKmh, gear: t.gear, lap: t.lapCount, sector: t.currentSector, racePosition: timed ? officialSelf?.position : t.race?.position,
+        field, splits,
+        outLap: t.outLap, lapMs: t.currentLapTimeMs, lastMs: timed ? officialSelf?.lastLapMs ?? null : t.lastLapTimeMs,
+        bestMs: timed ? officialSelf?.bestLapMs ?? null : t.bestLapTimeMs,
+        valid: typeof t.lapInvalid === "boolean" ? !t.lapInvalid : null, lastValid: t.lastLapValid, sectors: t.sectorTimesMs,
+        fuel: t.fuelKg, energy: t.ersBatteryPercent, temps: t.tireTempsC, wear: t.tireWearPct, pressures: t.tirePressuresPsi, compound: physics.tireCompound,
+        throttle: t.throttle, brake: t.brake, aero: t.activeAeroMode, pit: Boolean(t.pitLane),
+        limiter: t.pit?.limiterOn, pitLimit: t.pit?.limitKmh ?? track.pitLane?.limitKmh,
+        inLimitZone: t.pitLane?.inLimitZone, pitPhase: t.pit?.phase, serviceLeft: t.pit?.serviceLeftS, stops: t.pit?.stopsMade };
+      if (!includeLine) return { frame };
+      const line = Array.from({ length: 144 }, (_, i) => {
+        const point = track.getSampleAtDistance(track.totalLengthM * i / 144).position;
+        return [Number(point.x.toFixed(2)), Number(point.z.toFixed(2))];
+      });
+      const lane = track.pitLane;
+      const pitLine = lane ? Array.from({ length: 36 }, (_, i) => {
+        const j = Math.round((lane.px.length - 1) * i / 35);
+        return [Number(lane.px[j].toFixed(2)), Number(lane.pz[j].toFixed(2))];
+      }) : [];
+      return { frame, circuit: { id: trackId, lengthM: track.totalLengthM, line, pitLine } };
+    } });
