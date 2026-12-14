@@ -83,6 +83,15 @@ const bundle = await require("esbuild").build({
         assert.equal(frame(820).pedals.throttle,1);
         assert.equal(lane.boxes.length,33);
         for (const box of lane.boxes) {
+          tracker.reset();
+          assert(sample(345), 'approach detected');
+          for (let d=-45;d<=32;d+=.5) {
+            const a=Math.min(1,Math.max(0,d<0 ? (45+d)/32 : 1-d/32));
+            const offset=-Math.abs(box.offsetM)*a*a*(3-2*a);
+            const observed=sample(box.laneM+d,offset);
+            assert(observed,'lost pit lane near box '+(1+box.index)+' at '+d+' m');
+            assert.equal(observed.inLimitZone,observed.laneM <= 818);
+          }
           const spot=lane.locate(box.x,box.z,12);
           assert(spot?.inLimitZone,'all garage aprons must remain in the lane');
           assert(ground!.query(box.x,box.z,box.y+1,hit));

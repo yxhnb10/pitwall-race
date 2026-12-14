@@ -32,7 +32,9 @@ export function pitEntryCaptureSourcePatch(source) {
       if (!this.garageApron) return null;
       const [ax,az,tx,tz,span,depth] = this.garageApron;
       const u = (x-ax)*tx + (z-az)*tz, v = (x-ax)*tz - (z-az)*tx;
-      if (u < 0 || u > span || v < 0 || v > depth) return null;
+      // The first and last stalls need a turn-in transition onto the apron
+      // before/after the garage doors. Match the relay's inPit boundary.
+      if (u < -24 || u > span + 24 || v < 0 || v > depth) return null;
     }`);
   return out;
 }

@@ -110,7 +110,8 @@ export function inPit(layout, pos, s, includeApproach = false) {
   if (layout.garageApron) {
     const [ax, az, tx, tz, span, depth] = layout.garageApron;
     const u = (x-ax)*tx + (z-az)*tz, v = (x-ax)*tz - (z-az)*tx;
-    if (u >= 0 && u <= span && v >= 0 && v <= depth) min = Infinity;
+    // Cover the turn-in and pull-out at the end stalls, only on the garage side.
+    if (u >= -24 && u <= span + 24 && v >= 0 && v <= depth) min = Infinity;
   }
   for (const { a, b, dx, dz, length, at } of layout.lane) {
     const f = Math.max(0, Math.min(1, ((x - a) * dx + (z - b) * dz) / (length * length)));
