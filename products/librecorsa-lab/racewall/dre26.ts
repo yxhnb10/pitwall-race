@@ -165,6 +165,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
   window.addEventListener('blur',()=>{keys.clear();if(v>0&&!paused)pause()});
   const down=(binding:string[])=>Number(binding.some(code=>keys.has(code)));
   // Dry Hoosier R20 starting calibration. Grip, CG, tyre stiffness, inertia and aero are estimates.
+  const rackLockRad=.365,yokeRatio=T.MathUtils.degToRad(128)/rackLockRad;
   const mass=207+68, radius=.202;
   const wheelbase=1.53,frontArm=.81,rearArm=wheelbase-frontArm,inertia=116;
   function step(dt:number) {
@@ -187,14 +188,12 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
       :clamp((verge+.15)/1.25,0,1);
     const mu=mix(1.45,.65,loose)*Math.pow(weight/load,.08);
 
-    // Slow slalom: small corrections around neutral, with full travel for a hairpin.
-    // At speed keep enough rack angle for tyre slip in addition to geometric lock.
-    const fast=T.MathUtils.smoothstep(v,9,19);
-    const progressive=input*mix(.43+.57*input*input,.925+.075*input*input,fast);
-    const rate=digital?mix(6.4,15,fast):!input?25:padSteer?clamp((38+12*fast)*settings.padTuning.steeringRate,10,44):19;
+    // Fixed steering geometry and response at all speeds, including on the apron.
+    // Only tyre forces and the drivetrain assist below depend on road speed.
+    const progressive=input*(.43+.57*input*input);
+    const rate=digital?6.4:!input?25:padSteer?clamp(38*settings.padTuning.steeringRate,10,44):19;
     steerCommand=mix(steerCommand,progressive,1-Math.exp(-dt*rate));
-    const lock=Math.min(.365,Math.atan(wheelbase*mu*load/(mass*Math.max(v*v,1)))+mix(.006,.081,fast)-.015*T.MathUtils.smoothstep(v,23,36));
-    steer=steerCommand*lock;
+    steer=steerCommand*rackLockRad;
 
     // Ramp pressure on application, release promptly for trail braking. Reduce
     // front demand as lock builds and apportion brake torque by dynamic load.
@@ -205,7 +204,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     const rearUsage=brakeDemand*(.925-.135*turn);
     const frontLimit=load*mu*frontShare,rearLimit=load*mu*(1-frontShare);
     // Reserve lateral capacity when the driver keeps the accelerator pinned in a corner.
-    const driveScale=1-.52*fast*steerCommand*steerCommand;
+    const driveScale=1-.52*T.MathUtils.smoothstep(v,9,19)*steerCommand*steerCommand;
     const perMotorW=limitKw*1000/4;
     const demand=4*Math.min(880,perMotorW/Math.max(v,.1))*gas*driveScale;
     const frontSlip=steer-Math.atan2(lateralSpeed+frontArm*yawRate,Math.max(4,v));
@@ -298,7 +297,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     update({map,setLimit,touch:settings.touch,paused,reset,pause,cycle,circuit,message,valid,t:{
       dre26:true,limitKw,downforceN:Math.round(downforce),speedKmh:speed,mgukPowerKw:kw,gear:1,rpm:v/radius*30/Math.PI,
       f12026:{hasErs:false,hasDrs:false},overtakingRules:'none',
-      throttle:gas,brake,steering:steer/.365,steerInput:input,steerLockDeg:128,
+      throttle:gas,brake,steering:steer/rackLockRad,steerInput:input,steerLockDeg:128,
       trackProgress:T.MathUtils.euclideanModulo(s,length)/length,trackDistanceM:s,
       currentLapTimeMs:lap,lapCount:completed+1,lap:completed+1,lapNumber:completed+1,
       bestLapTimeMs:best||null,lastLapTimeMs:previous,lastLapValid:previousValid,
@@ -328,7 +327,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     }
     const r=sample(s,offset);
     car.position.set(worldX,r.y+.003,worldZ);car.rotation.set(r.pitch,yaw,r.roll,'YXZ');
-    wheels[0].hub.rotation.y=wheels[1].hub.rotation.y=-steer;yoke.rotation.z=-steer*6.12;
+    wheels[0].hub.rotation.y=wheels[1].hub.rotation.y=-steer;yoke.rotation.z=-steer*yokeRatio;
     camera.position.copy(car.localToWorld(cam===0?eye.set(0,1.56,4.45):cam===1?eye.set(0,.87,.146):eye.set(0,1.27,.42)));
     // Seat movement with load. Keep the chassis and wheel contact patches on the road.
     const heave=Math.min(.022,downforce/94000);
