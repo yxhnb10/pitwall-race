@@ -8,7 +8,7 @@ export function electricHud(name, source) {
     for(const [cell,label,value,unit] of [
       ["Tyre","Hoosier",'"R20"',"SLICK"],
       ["Fuel","输出功率","t.mgukPowerKw","kW"],
-      ["Electronics","驱动",'"4WD"',"EV"]
+      ["Electronics","下压力","t.downforceN","N"]
     ]){
       const tag='<'+cell+'Cell t={t} '+(cell==="Tyre"?'compound={compound} ':'')+'w={w} />';
       edit(tag,'{t.dre26 ? <div className={CELL+" items-center"}><span className={UNIT}>'+label+

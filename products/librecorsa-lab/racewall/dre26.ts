@@ -87,6 +87,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
   const keys=new Set<string>();
   const settings=loadPlayerSettings(), devices=new DeviceInputReader();
   let padGas=0,padBrake=0,padSteer=0,hasPad=false;
+  let pedal=0,downforce=0;
   let lateralSpeed=0,yawRate=0,acceleration=0,steerCommand=0;
   function pollDevices(dt:number){
     const dev=devices.read(document.hasFocus()?connectedPads():[],settings,dt);
@@ -104,7 +105,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
   function reset() {
     keys.clear();s=grid;offset=v=watts=lap=steer=0;yaw=sample(s,0).yaw;valid=true;notice=0;
     resetTouchInput();
-    lateralSpeed=yawRate=acceleration=steerCommand=0;
+    pedal=downforce=lateralSpeed=yawRate=acceleration=steerCommand=0;
     completed=gas=brake=input=0;previous=null;splits=[];message='';
   }
   reset();
@@ -141,17 +142,31 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     brake=Math.max(padBrake,down(settings.keys.brake),Number(keys.has('Space')||touchInput.brakeBtn),touchInput.brake);
     gas=brake>.01?0:Math.max(padGas,down(settings.keys.throttle),Number(touchInput.throttleBtn),touchInput.throttle);
     const verge=Math.abs(offset)-road.half;
-    const load=mass*9.81+1.6*v*v;
-    const mu=mix(1.45,.65,clamp((verge+.15)/1.25,0,1))*Math.pow(mass*9.81/load,.08);
-    // Filter the requested lock, not the speed-dependent angle. Return faster than turn-in.
-    const rate=digital?10:input===0||input*steerCommand<0?24:padSteer?clamp(34*settings.padTuning.steeringRate,9,38):18;
-    steerCommand=mix(steerCommand,input,1-Math.exp(-dt*rate));
-    const lock=Math.min(.52,Math.atan(wheelbase*mu*load/(mass*Math.max(v*v,1)))+.021);
+    // Approximate dry-car force areas, m². Pitch transfer comes from the tyre
+    // contact forces. Drag at CG height does not pitch the car into the ground.
+    const pressure=.5*1.225*v*v;
+    downforce=pressure*1.8;
+    const drag=pressure*1.30,weight=mass*9.81,load=weight+downforce;
+    const frontLoad=clamp(weight*rearArm/wheelbase+.47*downforce-mass*.218*acceleration/wheelbase,.28*load,.74*load);
+    const frontShare=frontLoad/load;
+    const mu=mix(1.45,.65,clamp((verge+.15)/1.25,0,1))*Math.pow(weight/load,.08);
+
+    // Slow slalom: small corrections around neutral, with full travel for a hairpin.
+    // At speed keep enough rack angle for tyre slip in addition to geometric lock.
+    const fast=T.MathUtils.smoothstep(v,8,23);
+    const progressive=input*mix(.43+.57*input*input,.70+.30*input*input,fast);
+    const rate=digital?mix(6.4,10,fast):!input?25:padSteer?clamp(38*settings.padTuning.steeringRate,10,40):19;
+    steerCommand=mix(steerCommand,progressive,1-Math.exp(-dt*rate));
+    const lock=Math.min(.365,Math.atan(wheelbase*mu*load/(mass*Math.max(v*v,1)))+mix(.006,.061,fast));
     steer=steerCommand*lock;
 
-    // Right-positive single track. Transfer load under braking, then use each axle's
-    // remaining friction circle for side force. Never subtract steering from the brake pedal.
-    const frontShare=clamp(rearArm/wheelbase-mass*.235*acceleration/(wheelbase*load),.27,.71);
+    // Ramp pressure on application, release promptly for trail braking. Reduce
+    // front demand as lock builds and apportion brake torque by dynamic load.
+    pedal=mix(pedal,brake,1-Math.exp(-dt*(brake>pedal?26:52)));
+    const brakeDemand=pedal*(.82+.18*pedal);
+    const turn=Math.min(1,Math.abs(steerCommand)*1.65);
+    const frontUsage=brakeDemand*(.976-.21*turn);
+    const rearUsage=brakeDemand*(.925-.135*turn);
     const frontLimit=load*mu*frontShare,rearLimit=load*mu*(1-frontShare);
     const demand=motorLimits.reduce((sum,p)=>sum+Math.min(880,p/Math.max(v,.1)),0)*gas;
     const frontSlip=steer-Math.atan2(lateralSpeed+frontArm*yawRate,Math.max(4,v));
@@ -159,14 +174,14 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     const axle=(limit:number,slip:number,stiffness:number,bias:number)=>{
       const usage=Math.tanh(stiffness*slip);
       const drive=Math.min(demand*.5,limit*Math.sqrt(1-.94*usage*usage));
-      const longitudinal=drive-limit*brake*bias;
+      const longitudinal=drive-limit*bias;
       return {drive,longitudinal,side:usage*Math.sqrt(Math.max(0,limit*limit-longitudinal*longitudinal))};
     };
-    const f=axle(frontLimit,frontSlip,15.6,.94),r=axle(rearLimit,rearSlip,19.2,.85);
+    const f=axle(frontLimit,frontSlip,15.6,frontUsage),r=axle(rearLimit,rearSlip,19.2,rearUsage);
     const fy=f.side*Math.cos(steer)+f.longitudinal*Math.sin(steer);
     const fx=f.longitudinal*Math.cos(steer)-f.side*Math.sin(steer)+r.longitudinal;
-    const resistance=42+.86*v*v+mass*9.81*Math.sin(road.pitch)+clamp(verge,0,1)*650;
-    acceleration=mix(acceleration,(fx-resistance)/mass,1-Math.exp(-dt*16));
+    const resistance=42+drag+mass*9.81*Math.sin(road.pitch)+clamp(verge,0,1)*650;
+    acceleration=mix(acceleration,fx/mass,1-Math.exp(-dt*23));
     const oldV=v;
     v=!gas&&(v===0||(brake&&v<.08))?0:clamp(v+((fx-resistance)/mass+lateralSpeed*yawRate)*dt,0,45);
     watts=Math.min(80000,(f.drive+r.drive)*oldV);
@@ -177,7 +192,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     // Stability assist. Limit yaw to the available cornering acceleration after
     // braking and drive torque, so the rear axle can still follow the front.
     const usage=clamp(Math.abs(f.longitudinal+r.longitudinal)/(load*mu),0,1);
-    const yawLimit=.92*load*mu*Math.sqrt(1-usage*usage)/(mass*Math.max(v,3));
+    const yawLimit=.99*load*mu*Math.sqrt(1-usage*usage)/(mass*Math.max(v,3));
     yawRate=clamp(yawRate,-yawLimit,yawLimit);
     yaw-=yawRate*dt;
     const angle=T.MathUtils.euclideanModulo(yaw-road.yaw+Math.PI,2*Math.PI)-Math.PI;
@@ -232,9 +247,9 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     }
     const speed=Math.round(v*3.6),kw=Math.round(watts/1000);
     update({map,touch:settings.touch,paused,reset,pause,cycle,circuit,message,valid,t:{
-      dre26:true, speedKmh:speed,mgukPowerKw:kw,gear:1,rpm:v/radius*30/Math.PI,
+      dre26:true,downforceN:Math.round(downforce),speedKmh:speed,mgukPowerKw:kw,gear:1,rpm:v/radius*30/Math.PI,
       f12026:{hasErs:false,hasDrs:false},overtakingRules:'none',
-      throttle:gas,brake,steering:steer/.52,steerInput:input,steerLockDeg:128,
+      throttle:gas,brake,steering:steer/.365,steerInput:input,steerLockDeg:128,
       trackProgress:T.MathUtils.euclideanModulo(s,length)/length,trackDistanceM:s,
       currentLapTimeMs:lap,lapCount:completed+1,lap:completed+1,lapNumber:completed+1,
       bestLapTimeMs:best||null,lastLapTimeMs:previous,lastLapValid:previousValid,
@@ -264,9 +279,12 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     }
     const r=sample(s,offset);
     car.position.set(r.x,r.y+.003,r.z);car.rotation.set(r.pitch,yaw,r.roll,'YXZ');
-    wheels[0].hub.rotation.y=wheels[1].hub.rotation.y=-steer;yoke.rotation.z=-steer*4.3;
+    wheels[0].hub.rotation.y=wheels[1].hub.rotation.y=-steer;yoke.rotation.z=-steer*6.12;
     camera.position.copy(car.localToWorld(cam===0?eye.set(0,1.56,4.45):cam===1?eye.set(0,.87,.146):eye.set(0,1.27,.42)));
-    camera.rotation.set(r.pitch-(cam===0?.177:cam===1?.253:.25),yaw,r.roll*.75,'YXZ');
+    // Seat movement with load. Keep the chassis and wheel contact patches on the road.
+    const heave=Math.min(.022,downforce/94000);
+    camera.position.y-=heave;
+    camera.rotation.set(r.pitch+clamp(acceleration*.00094,-.02,.014)-(cam===0?.177:cam===1?.253:.25),yaw,r.roll*.75,'YXZ');
     if(t>=hud){instruments();hud=t+42}
     renderer.render(scene,camera);requestAnimationFrame(frame);
   }
