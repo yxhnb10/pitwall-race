@@ -1010,7 +1010,54 @@ import { hasTimedHandoff, timedSession, type RaceLobbySetup, type RaceSessionInf
     grandPrix: source => edit(source, [
       ['standings.slice(0, 20).map((e, i) => {', 'standings.slice(0, 24).map((e, i) => {'],
     ]),
+    cars: source => edit(source, [
+      ["export const CarBrowser: React.FC<{", `export const CarBrowser: React.FC<{
+  offerDre?: boolean;`],
+      ["}> = ({ carId, onChangeCar, selectedLivery", "}> = ({ offerDre, carId, onChangeCar, selectedLivery"],
+      ['      items={CARS}', '      items={offerDre ? [...CARS, dreEntry] : CARS}'],
+      ['const byName = ', `// The optional catalogue item never enters the LC vehicle registry or network protocol.
+const dreEntry = { id:"dre26", title:"DRe26", classId:"f1", sub:"电动 · 四电机 · 80 kW · Hoosier R20", badge:"FSAE", year:2026, quality:"own", credit:{author:"DRe26"} } as CarDefinition;
+const dreImage = (padding:string) => <img src="/drive/dre26/thumb.png" alt="" className={"size-full object-contain " + padding} />;
+const byName = `],
+      ['        media: <CarThumb car={c}', '        media: c === dreEntry ? dreImage("p-2.5 pt-9") : <CarThumb car={c}'],
+      ['        const own = carTakesPhysicsSwitch(c.id)', `        if(c === dreEntry) return <>
+          <span className="relative -mx-1 -mt-1 block aspect-video overflow-hidden rounded-lc-tile bg-lc-well">{dreImage("p-2")}</span>
+          <h3 className="lc-h3 m-0">DRe26</h3>
+          <p className="lc-body m-0">2026 · 电动方程式 · 单人计时</p>
+          <span className="flex flex-wrap gap-1.5"><CarClassTag car={c}/><CarQualityBadge car={c} size="sm"/></span>
+          <p className="lc-body">四电机 · 整车 80 kW<br/>Hoosier R20 · 干地模拟<br/>轴距 1,530 mm · 轮距 1,200 mm</p>
+          <span className="text-lc-fog">选用后在「赛道」中可选雪邦、斯帕或骆岗公园。</span>
+          <small>车辆美术资源 · All Rights Reserved</small>
+        </>;
+        const own = carTakesPhysicsSwitch(c.id)`],
+    ]),
     menu: source => edit(source, [
+      ['  const vehicle = carById(props.carId);', `  const [dreSelected, setDreSelected] = useState(() => new URLSearchParams(location.search).get("car")==="dre26");
+  const offerDre = document.documentElement.hasAttribute("data-dre26") &&
+    !new URLSearchParams(location.search).has("event") && !props.pitwallLeague && !props.lobby &&
+    !props.raceRunning && !props.telemetry.race?.multiplayer && !returnToRef.current;
+  const dreActive = dreSelected && offerDre;
+  const startDre = () => location.assign("/drive/dre26/?track=" + encodeURIComponent(trackId));
+  const vehicle = carById(props.carId);`],
+      ['                      carId={props.carId}', `                      offerDre={offerDre}
+                      carId={dreActive ? "dre26" : props.carId}`],
+      ['                        props.onChangeCar(id);',`                        if (offerDre && id === "dre26") {
+                          setDreSelected(true);
+                          closePanel();
+                          return;
+                        }
+                        setDreSelected(false);
+                        props.onChangeCar(id);`],
+      ['carLocked ? t("carLocked", { car: vehicle.title }) : vehicle.title', 'dreActive ? "DRe26" : carLocked ? t("carLocked", { car: vehicle.title }) : vehicle.title'],
+      ['<span className="line-clamp-2 text-end">{vehicle.title}</span>', '<span className="line-clamp-2 text-end">{dreActive ? "DRe26" : vehicle.title}</span>'],
+      ['      data-title-menu=""', '      data-title-menu=""\n      style={dreActive ? {background:panel ? "#101218" : "url(/drive/dre26/thumb.png) center 53% / min(52vw,850px) auto no-repeat, radial-gradient(ellipse at 50% 56%,#384052,#0a0d14 68%)"} : undefined}'],
+      ['<dt className="lc-hint">{tn("assists")}</dt>', `{dreActive ? <>
+                  <dt className="lc-hint">动力</dt><dd className="m-0 text-end">四电机 · 80 kW</dd>
+                  <dt className="lc-hint">轮胎</dt><dd className="m-0 text-end">Hoosier R20</dd>
+                  <dt className="lc-hint">高速避障</dt><dd className="m-0 text-end"><a href="/drive/dre26/?track=luogang" className="underline">骆岗公园 2023 ↗</a></dd>
+                </> : <><dt className="lc-hint">{tn("assists")}</dt>`],
+      ['                </dd>\n              </dl>\n            </Sheet>', '                </dd></>}\n              </dl>\n            </Sheet>'],
+      ['{livery ? (','{livery && !dreActive ? ('],
       ['export interface TitleMenuProps extends PauseMenuProps {', 'export interface TitleMenuProps extends PauseMenuProps {\n  pitwallLeague?: boolean;\n  pitwallDrill?: boolean;\n  pitwallLobbySlot?: (element: HTMLDivElement | null) => void;'],
       ['      data-title-menu=""', '      data-title-menu=""\n      data-pitwall-race-lobby={props.pitwallLobbySlot ? "" : undefined}'],
       ['        {panel ? (\n          /* Panel view: slim rail', `        {props.pitwallLobbySlot && !panel ? (
@@ -1019,14 +1066,12 @@ import { hasTimedHandoff, timedSession, type RaceLobbySetup, type RaceSessionInf
           /* Panel view: slim rail`],
       ['            <ShellPrompts prompts={prompts} phonePrompts={phonePrompts} />',
        '            {(!props.pitwallLobbySlot || panel) && <ShellPrompts prompts={prompts} phonePrompts={phonePrompts} />}'],
-      ...["md", "lg"].map(size => {
-        const line = 'byId(["race", "career", "multiplayer", "challenge"]).map((item) => row(item, "' + size + '"';
-        return [line, line.replace('["race",', '["race", "dre26",')];
-      }),
       ['  const panelItems = items.filter((i) => i.panel);', `  const focusLeague = () => document.querySelector<HTMLElement>(".league-lobby input, .league-lobby button:not(:disabled)")?.focus();
-  if (!props.pitwallLeague && !new URLSearchParams(location.search).has("event") && document.documentElement.hasAttribute("data-dre26")) {
-    items.splice(2, 0, { id: "dre26", label: "DRe26", detail: "四电机 · 80 kW · 单人计时",
-      icon: "drive", run: () => location.assign("/drive/dre26/?track=" + encodeURIComponent(trackId)) });
+  if (dreActive) {
+    const unsupported = new Set(["race", "garage", "conditions", "leaderboard"]);
+    items.splice(0, items.length, ...items.filter(item => !unsupported.has(item.id)));
+    const drive = items.find(item => item.id === "drive")!;
+    Object.assign(drive,{detail:"DRe26 · 四电机 · 80 kW · 单人计时",run:startDre});
   }
   if (props.pitwallLeague) {
     const unavailable = new Set(["race", "circuit", "car", "garage", "conditions", "leaderboard"]);
@@ -1037,7 +1082,7 @@ import { hasTimedHandoff, timedSession, type RaceLobbySetup, type RaceSessionInf
   }
   const panelItems = items.filter((i) => i.panel);`],
       ['    onStart: raceOpen ? onRaceAi : panel ? undefined : onDrive,',
-       '    onStart: raceOpen ? onRaceAi : panel ? undefined : props.pitwallLeague ? focusLeague : onDrive,'],
+       '    onStart: raceOpen ? onRaceAi : panel ? undefined : props.pitwallLeague ? focusLeague : dreActive ? startDre : onDrive,'],
     ]),
     types: source => edit(source, [
       ["export interface RaceStatus {", "export interface RaceStatus {\n  stewardsRed?: boolean;\n  stewardsVsc?: boolean;"],

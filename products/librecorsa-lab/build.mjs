@@ -411,6 +411,7 @@ const edits = {
     ];
     return league.simulator(replacements.reduce((code, [from, to]) => once(code, from, to), source));
   },
+  "components/menu/CarBrowser.tsx": source => league.cars(source),
   "components/menu/TitleMenu.tsx": source => league.menu(once(
     once(source,
       "  ];\n  const panelItems = items.filter((i) => i.panel);",
@@ -574,6 +575,8 @@ const adapter = {
       const input = readFileSync(args.path, "utf8").replaceAll("\r\n", "\n");
       let contents = transform ? transform(input) : input;
       if (name === "lib/sim/CarAudio.ts") contents=contents.replace(/const F1_SAMPLE_LAYERS: SampleLayerDef\[\] = \[[\s\S]*?\n\];/,"const F1_SAMPLE_LAYERS: SampleLayerDef[] = [];");
+      contents = electricHud(name,contents);
+      if (name === "components/menu/CircuitBrowser.tsx") contents=contents.replace('"pitwall-park-line"',JSON.stringify(path.join(here,"racewall/luogang-line.json")));
       if (name === "components/menu/TitleMenu.tsx") contents=contents.replace(/<CreditRow title=\{tx\("sceneryTitle"\)\}[\s\S]*?<\/CreditRow>/,'<a href="/about/" target="_blank" rel="noreferrer">PITWALL RACE · Powered by LibreCorsa</a>');
       if (name === "lib/model-source.ts") contents=contents.replace(/const RISE_SOURCE:[\s\S]*?\n};/,"")
         .replace('track.quality === "original" ? RISE_SOURCE : null','null');
@@ -691,14 +694,12 @@ if (process.env.PITWALL_DRE26_MODEL) {
   const dir = path.join(dist, "dre26");
   mkdirSync(dir);
   writeFileSync(path.join(dir, "exterior.glb"), art);
-  cpSync(path.join(here, "racewall/dre26.html"), path.join(dir, "index.html"));
-  await build({
-    nodePaths: bundleOptions.nodePaths, entryPoints: [path.join(here, "racewall/dre26.ts")],
-    bundle: true, minify: true, platform: "browser", format: "esm", target: "es2022",
-    outfile: path.join(dir, "run.js"), legalComments: "inline",
-  });
+  const thumb = readFileSync(path.join(path.dirname(process.env.PITWALL_DRE26_MODEL), "thumb.png"));
+  assert.equal(createHash("sha256").update(thumb).digest("hex"), "307a09c108bed38997a6462f9ae23bc84d3452129d1809f4ea9130f6b2bfceba");
+  writeFileSync(path.join(dir, "thumb.png"), thumb);
   const index = path.join(dist, "index.html");
   writeFileSync(index, readFileSync(index, "utf8").replace("<html ", "<html data-dre26 "));
+  writeFileSync(path.join(dir, "index.html"), readFileSync(index, "utf8").replace('<head>', '<head><base href="/drive/">'));
 }
 
 mkdirSync(path.join(dist, "media"), { recursive: true });
@@ -727,3 +728,5 @@ writeFileSync(path.join(dist,"UPSTREAM.txt"),
 writeFileSync(path.join(output,"build.json"),JSON.stringify({ revision, physicsFidelity: fidelity, localPhysicsOverride: !!fidelityFlag, digests, files: readdirSync(dist,{recursive:true}).length,
   inputs:Object.keys(result.metafile.inputs).length },null,2)+"\n");
 console.log("LibreCorsa local build:",dist);
+
+import { electricHud } from "./racewall/dre-native-port.mjs";

@@ -135,6 +135,9 @@ function LocalDrive() {
   );
 }
 
+import { DreDrive } from "./racewall/dre-native";
+const driveElectric = document.documentElement.hasAttribute('data-dre26') &&
+  !new URLSearchParams(location.search).has('event') && location.pathname.startsWith('/drive/dre26/');
 preferLandscape();
 initSafeArea();
 if (document.fonts?.load) {
@@ -145,4 +148,4 @@ if (document.fonts?.load) {
       if (faces.every(face => face.length > 0)) document.documentElement.dataset.pitwallLocalBroadcastFont = "";
     }, () => {});
 }
-createRoot(document.getElementById("root")!).render(<I18nProvider>{raceView.enabled ? <RaceBroadcast /> : <LocalDrive />}</I18nProvider>);
+createRoot(document.getElementById("root")!).render(<I18nProvider>{raceView.enabled ? <RaceBroadcast /> : driveElectric ? <DreDrive /> : <LocalDrive />}</I18nProvider>);

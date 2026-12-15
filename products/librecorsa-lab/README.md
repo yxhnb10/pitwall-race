@@ -98,4 +98,6 @@ node products/librecorsa-lab/preview.mjs 4282
 
 ## DRe26
 
-The optional electric time trial uses separately licensed exterior art (All Rights Reserved). For authorized builds set PITWALL_DRE26_MODEL to the approved exterior GLB before running build.mjs. Without it the base game builds without this menu entry. The simulation and UI sources are included. Tyre and power delivery curves are simulation estimates.
+The optional electric time trial uses separately licensed exterior art (All Rights Reserved). For authorized builds set PITWALL_DRE26_MODEL to the approved exterior GLB (with its approved thumb.png alongside) before running build.mjs. Without it the base game builds without this menu entry. The simulation and UI sources are included. Tyre and power delivery curves are simulation estimates.
+
+The Luogang Park autocross is a reconstruction. The smoothed driving path follows the 2023 FSC competition handbook, printed p. 30 (https://img.sae-china.org/web/2023/11/2023FSECFSAC%E7%AB%9E%E8%B5%9B%E6%89%8B%E5%86%8C%281%29.pdf#page=40). Scale is approximate, using the ~1.04 km length reported at https://steamcommunity.com/workshop/filedetails/?id=3151857260 . Cone placement, terrain and surrounding facilities are illustrative. No third-party game models are included.
