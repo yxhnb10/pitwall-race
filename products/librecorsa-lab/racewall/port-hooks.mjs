@@ -1019,7 +1019,15 @@ import { hasTimedHandoff, timedSession, type RaceLobbySetup, type RaceSessionInf
           /* Panel view: slim rail`],
       ['            <ShellPrompts prompts={prompts} phonePrompts={phonePrompts} />',
        '            {(!props.pitwallLobbySlot || panel) && <ShellPrompts prompts={prompts} phonePrompts={phonePrompts} />}'],
+      ...["md", "lg"].map(size => {
+        const line = 'byId(["race", "career", "multiplayer", "challenge"]).map((item) => row(item, "' + size + '"';
+        return [line, line.replace('["race",', '["race", "dre26",')];
+      }),
       ['  const panelItems = items.filter((i) => i.panel);', `  const focusLeague = () => document.querySelector<HTMLElement>(".league-lobby input, .league-lobby button:not(:disabled)")?.focus();
+  if (!props.pitwallLeague && !new URLSearchParams(location.search).has("event") && document.documentElement.hasAttribute("data-dre26")) {
+    items.splice(2, 0, { id: "dre26", label: "DRe26", detail: "四电机 · 80 kW · 单人计时",
+      icon: "drive", run: () => location.assign("/drive/dre26/?track=" + encodeURIComponent(trackId)) });
+  }
   if (props.pitwallLeague) {
     const unavailable = new Set(["race", "circuit", "car", "garage", "conditions", "leaderboard"]);
     items.splice(0, items.length, ...items.filter(item => !unavailable.has(item.id)));

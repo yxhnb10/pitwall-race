@@ -95,3 +95,7 @@ node products/librecorsa-lab/preview.mjs 4282
 ```
 
 上游版本：[LibreCorsa 0f7d2d6](https://github.com/librecorsa/librecorsa/tree/0f7d2d68dc87df2175b15112b744fedc395a8b74)。本地适配随代码按 AGPL-3.0-or-later 提供。2026 原型车模型来自 Qvist Designs（CC BY 4.0），方向盘模型来自 DeX（CC BY 4.0）。赛道素材的来源及使用条件详见 `web/CREDITS.md`（源码包中是 `upstream/CREDITS.md`）及赛道授权文件。
+
+## DRe26
+
+The optional electric time trial uses separately licensed exterior art (All Rights Reserved). For authorized builds set PITWALL_DRE26_MODEL to the approved exterior GLB before running build.mjs. Without it the base game builds without this menu entry. The simulation and UI sources are included. Tyre and power delivery curves are simulation estimates.

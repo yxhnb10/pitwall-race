@@ -684,6 +684,23 @@ for (const [relative, source] of stockFiles) {
 cpSync(path.join(stockRoot,"CAR-MODEL-CREDITS.md"), path.join(dist,"CAR-MODEL-CREDITS.md"));
 cpSync(path.join(here, "race.webmanifest"), path.join(dist, "race.webmanifest"));
 cpSync(path.join(here, "index.html"), path.join(dist, "index.html"));
+// Optional rights-reserved art is supplied separately from the source tree.
+if (process.env.PITWALL_DRE26_MODEL) {
+  const art = readFileSync(process.env.PITWALL_DRE26_MODEL);
+  assert.equal(createHash("sha256").update(art).digest("hex"), "5d291314dc45a34a398a6429ecd72fa153cba2219e5d9945a2ff8f07e0b8045b");
+  const dir = path.join(dist, "dre26");
+  mkdirSync(dir);
+  writeFileSync(path.join(dir, "exterior.glb"), art);
+  cpSync(path.join(here, "racewall/dre26.html"), path.join(dir, "index.html"));
+  await build({
+    nodePaths: bundleOptions.nodePaths, entryPoints: [path.join(here, "racewall/dre26.ts")],
+    bundle: true, minify: true, platform: "browser", format: "esm", target: "es2022",
+    outfile: path.join(dir, "run.js"), legalComments: "inline",
+  });
+  const index = path.join(dist, "index.html");
+  writeFileSync(index, readFileSync(index, "utf8").replace("<html ", "<html data-dre26 "));
+}
+
 mkdirSync(path.join(dist, "media"), { recursive: true });
 cpSync(path.join(here, "racewall/media/lobby-audio-check.m4a"), path.join(dist, "media/lobby-audio-check.m4a"));
 cpSync(path.join(here, "racewall/ui"), path.join(dist,"engineer"),{recursive:true});

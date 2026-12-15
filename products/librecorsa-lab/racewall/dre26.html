@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="../branding/pitwall-mark.webp"><title>DRe26 · 单人计时 | PITWALL RACE</title>
+<style>
+*{box-sizing:border-box;touch-action:none;-webkit-user-select:none;user-select:none}
+body{margin:0;overflow:hidden;color:white;background:#0a0e15;font:600 14px system-ui;font-variant-numeric:tabular-nums}
+#road{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+header,nav,footer,#controls,.pitwall-turn-phone{position:fixed;display:flex;gap:6px;align-items:center}
+header,nav{top:max(3vh,env(safe-area-inset-top))}header,#controls{left:max(2vw,env(safe-area-inset-left))}
+nav{right:max(2vw,env(safe-area-inset-right))}button,a,header,footer,#message,.pitwall-turn-phone{color:inherit;background:#09131fee;text-decoration:none;padding:11px 15px;border:none;border-radius:5px}
+a,button{font:inherit;cursor:pointer}button:active,a:hover,button:hover,.held{background:#c51c34}
+header{gap:17px;border-left:4px solid #ff2d48}small{display:block;font-size:11px;color:#b3c3d4}
+strong{font:bold italic 23px Arial;letter-spacing:-1px}strong span{color:#ff4154}
+#lap{font-size:19px}#map{position:fixed;top:14vh;right:2vw;width:min(20vw,225px);filter:drop-shadow(0 1px 4px #000)}
+#message,.pitwall-turn-phone{position:fixed;left:50%;transform:translateX(-50%);top:21%;text-align:center;white-space:nowrap}
+#message:empty,[hidden]{display:none!important}#message small{margin-top:6px}
+footer{bottom:3vh;left:50%;transform:translateX(-50%);gap:18px;padding:9px 21px;white-space:nowrap}
+#speed{font:italic 900 37px Arial}#kw{color:#41efc1}meter{display:block;width:86px;height:10px}
+#controls{display:none;bottom:5vh;width:96vw}#controls button{width:12vw;height:16vh;font-size:19px;background:#111b2bd9;border:1px solid #ffffff55}
+#controls .held{background:#e4314a}#controls [data-key=KeyS]{margin-left:auto}#controls [data-key=KeyW]{border-bottom:4px solid #26f0a2}
+.pitwall-turn-phone{top:45%;z-index:3}
+@media(pointer:coarse),(max-width:860px){#controls{display:flex}body{font-size:12px}header,footer,nav{gap:7px}header,a,button,footer{padding:7px}#speed{font-size:24px}meter{width:55px}#help,#compound{display:none}#message{top:25%}#map{top:19vh}}
+@media(max-width:580px){nav{top:auto;bottom:25vh}#controls button{height:10vh}#message{white-space:normal;width:85vw}footer{bottom:17vh}#map{top:10vh}}
+</style>
+<canvas id="road"></canvas>
+<header><div><strong>DRe<span>26</span></strong><small id="track">单人计时</small></div><div><small id="label">当前圈</small><b id="lap">–:––.–––</b></div><div><small>个人最佳</small><b id="best">–:––.–––</b></div></header>
+<nav><button id="cam">视角 C</button><button id="reset">重置 R</button><button id="pause">暂停</button><a id="change"></a><a href="/drive/">车库</a><a href="/about/">关于</a></nav>
+<canvas id="map" width="460" height="310"></canvas>
+<div id="message" role="status">正在加载赛道和车辆…</div>
+<footer><div><b id="speed">0</b> km/h</div><div><b id="kw">0</b> / 80 kW<meter id="power" max="80" value="0"></meter></div><div id="compound">Hoosier R20<small>干地 · 模拟抓地</small></div></footer>
+<div id="controls"><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button><button data-key="KeyS">刹车</button><button data-key="KeyW">加速</button></div>
+<script type="module" src="./run.js"></script></html>
