@@ -1025,7 +1025,7 @@ const byName = `],
           <h3 className="lc-h3 m-0">DRe26</h3>
           <p className="lc-body m-0">2026 · 电动方程式 · 单人计时</p>
           <span className="flex flex-wrap gap-1.5"><CarClassTag car={c}/><CarQualityBadge car={c} size="sm"/></span>
-          <p className="lc-body">四电机 · 整车 80 kW<br/>Hoosier R20 · 干地模拟<br/>轴距 1,530 mm · 轮距 1,200 mm</p>
+          <p className="lc-body">四电机 · 60 / 70 / 80 kW 可调<br/>Hoosier R20 · 干地模拟<br/>轴距 1,530 mm · 轮距 1,200 mm</p>
           <span className="text-lc-fog">选用后在「赛道」中可选雪邦、斯帕或骆岗公园。</span>
           <small>车辆美术资源 · All Rights Reserved</small>
         </>;
@@ -1052,7 +1052,7 @@ const byName = `],
       ['<span className="line-clamp-2 text-end">{vehicle.title}</span>', '<span className="line-clamp-2 text-end">{dreActive ? "DRe26" : vehicle.title}</span>'],
       ['      data-title-menu=""', '      data-title-menu=""\n      style={dreActive ? {background:panel ? "#101218" : "url(/drive/dre26/thumb.png) center 53% / min(52vw,850px) auto no-repeat, radial-gradient(ellipse at 50% 56%,#384052,#0a0d14 68%)"} : undefined}'],
       ['<dt className="lc-hint">{tn("assists")}</dt>', `{dreActive ? <>
-                  <dt className="lc-hint">动力</dt><dd className="m-0 text-end">四电机 · 80 kW</dd>
+                  <dt className="lc-hint">动力</dt><dd className="m-0 text-end">四电机 · 60–80 kW</dd>
                   <dt className="lc-hint">轮胎</dt><dd className="m-0 text-end">Hoosier R20</dd>
                   <dt className="lc-hint">高速避障</dt><dd className="m-0 text-end"><a href="/drive/dre26/?track=luogang" className="underline">骆岗公园 2023 ↗</a></dd>
                 </> : <><dt className="lc-hint">{tn("assists")}</dt>`],
@@ -1071,7 +1071,7 @@ const byName = `],
     const unsupported = new Set(["race", "garage", "conditions", "leaderboard"]);
     items.splice(0, items.length, ...items.filter(item => !unsupported.has(item.id)));
     const drive = items.find(item => item.id === "drive")!;
-    Object.assign(drive,{detail:"DRe26 · 四电机 · 80 kW · 单人计时",run:startDre});
+    Object.assign(drive,{detail:"DRe26 · 四电机 · 60–80 kW · 单人计时",run:startDre});
   }
   if (props.pitwallLeague) {
     const unavailable = new Set(["race", "circuit", "car", "garage", "conditions", "leaderboard"]);

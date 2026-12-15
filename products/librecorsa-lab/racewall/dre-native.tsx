@@ -29,7 +29,7 @@ export function DreDrive(){
       {failed?<Button onClick={garage}>加载失败 · 返回车库</Button>:<span role="status">载入赛车场…</span>}
     </div>}
     {state && !state.paused && <>
-      <div className="pointer-events-none absolute inset-0" data-dre-speed={state.t.speedKmh} data-dre-brake={state.t.brake} data-dre-steer={state.t.steerInput}>
+      <div className="pointer-events-none absolute inset-0" data-dre-kw={state.t.mgukPowerKw} data-dre-limit={state.t.limitKw} data-dre-speed={state.t.speedKmh} data-dre-brake={state.t.brake} data-dre-steer={state.t.steerInput}>
         <Hud t={state.t} deltaS={null} map={state.map} revRange={[1250,2130]} scale={1}
           lapInvalid={!state.valid} touch={touch} showTrace/>
       </div>
@@ -47,10 +47,15 @@ export function DreDrive(){
       onExitToTitle={garage} dreTitle={tracks[state.circuit]} dreSession={
         <div className="flex flex-col items-start gap-4 p-4">
           <h3 className="lc-h3">单人计时</h3>
+          <div role="group" aria-label="整车功率上限" className="flex flex-wrap items-center gap-2">
+            <span className="lc-body">整车功率上限</span>
+            {[60,70,80].map(kw=><Button key={kw} size="sm" aria-pressed={kw===state.t.limitKw}
+              variant={kw===state.t.limitKw?'primary':'secondary'} onClick={()=>state.setLimit(kw)}>{kw} kW</Button>)}
+          </div>
           <div className="flex flex-wrap gap-2">{Object.entries(tracks).map(([id,title])=>
             <Button key={id} disabled={state.circuit===id} onClick={()=>location.assign('/drive/dre26/?track='+id)}>{title}</Button>)}</div>
           <p className="lc-body">{state.circuit==='luogang'?'碰桩或越界将取消本圈成绩。':''}通过起点开始计时。</p>
-          {!touch && <p className="lc-body">键盘 W / S 加速与制动　A / D 转向　C 切换视角　R 重新发车<br/>手柄 左摇杆转向　RT / R2 加速　LT / L2 制动　Menu 暂停</p>}
+          {!touch && <p className="lc-body">键盘 W / S 加速与制动　A / D 转向　C 切换视角　R 重新发车　[ / ] 调节功率<br/>手柄 左摇杆转向　RT / R2 加速　LT / L2 制动　Menu 暂停</p>}
           <Button onClick={()=>{state.cycle();state.pause()}}>切换视角</Button>
         </div>
       }/>}

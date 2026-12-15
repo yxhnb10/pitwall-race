@@ -7,7 +7,7 @@ export function electricHud(name, source) {
   if(name==="components/hud/styles/BladeHud.tsx"){
     for(const [cell,label,value,unit] of [
       ["Tyre","Hoosier",'"R20"',"SLICK"],
-      ["Fuel","输出功率","t.mgukPowerKw","kW"],
+      ["Fuel","输出功率","t.mgukPowerKw","/ {t.limitKw} kW"],
       ["Electronics","下压力","t.downforceN","N"]
     ]){
       const tag='<'+cell+'Cell t={t} '+(cell==="Tyre"?'compound={compound} ':'')+'w={w} />';
@@ -15,6 +15,9 @@ export function electricHud(name, source) {
         '</span><span className="mt-[7px] flex items-baseline gap-2"><b className={VAL+" text-[27px]"}>{'+value+
         '}</b><span className={UNIT}>'+unit+'</span></span></div> : '+tag+'}');
     }
+  }
+  if(name==="components/hud/styles/PhoneHud.tsx"){
+    edit('{hasErs ? (','{t.dre26 ? <span className={HUD_LBL}>{t.mgukPowerKw} / {t.limitKw} kW</span> : hasErs ? (');
   }
   if(name==="components/hud/PauseMenu.tsx"){
     edit('const canFly = ', 'const canFly = !props.dreSession && ');
