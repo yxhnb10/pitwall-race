@@ -4,6 +4,10 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import { touchInput, resetTouchInput } from '@/lib/input/touch-input';
 import { buildHudMap } from '@/components/hud/styles/hud-style-parts';
 
+import { connectedPads, DeviceInputReader } from '@/lib/input/device-input';
+import { shapeStick } from '@/lib/input/stick-shape';
+import { loadPlayerSettings } from '@/lib/settings/player-settings';
+
 const clamp = T.MathUtils.clamp, mix = T.MathUtils.lerp;
 const clock = (ms:number) => ms ? Math.floor(ms/60000)+':'+(ms/1000%60).toFixed(3).padStart(6,'0') : '–:––.–––';
 const requested = new URLSearchParams(location.search).get('track');
@@ -39,8 +43,9 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     while(i<N-1 && stations[i+1].s<=s) i++;
     const a=stations[i],b=stations[i+1],q=(s-a.s)/(b.s-a.s);
     const yaw=Math.atan2(-mix(a.t[0],b.t[0],q),-mix(a.t[2],b.t[2],q));
+    const bend=(a.t[2]*b.t[0]-a.t[0]*b.t[2])/Math.max(.01,b.s-a.s);
     const height=(off:number)=>mix(ground(a,off),ground(b,off),q);
-    return {yaw,x:mix(a.p[0],b.p[0],q)+d*Math.cos(yaw),z:mix(a.p[2],b.p[2],q)-d*Math.sin(yaw),
+    return {yaw,bend,x:mix(a.p[0],b.p[0],q)+d*Math.cos(yaw),z:mix(a.p[2],b.p[2],q)-d*Math.sin(yaw),
       y:height(d),half:mix(a.w,b.w,q)/2,roll:Math.atan((height(d+.6)-height(d-.6))/1.2),
       pitch:Math.asin(clamp(mix(a.t[1],b.t[1],q),-1,1))};
   }
@@ -80,10 +85,26 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
   const cycle=()=>{cam=(cam+1)%3};
   let notice=0;
   const keys=new Set<string>();
+  const settings=loadPlayerSettings(), devices=new DeviceInputReader();
+  let padGas=0,padBrake=0,padSteer=0,hasPad=false;
+  let lateralSpeed=0,yawRate=0,acceleration=0,steerCommand=0;
+  function pollDevices(dt:number){
+    const dev=devices.read(document.hasFocus()?connectedPads():[],settings,dt);
+    const tune=settings.padTuning;
+    padSteer=dev.analogSteer??shapeStick(dev.padSteer??0,tune.deadzone,tune.outerDeadzone,tune.linearity);
+    padGas=dev.throttle;padBrake=dev.brake;
+    const disconnected=hasPad&&!dev.source;
+    hasPad=!!dev.source;
+    if(paused)return; // The native pause menu handles Menu/Start and focus navigation.
+    if(dev.pressed.has('pause')||dev.wheelLost||(disconnected&&v>0)){pause();return}
+    if(dev.pressed.has('restart'))reset();
+    if(dev.pressed.has('camera'))cycle();
+  }
   try {best=Number(localStorage.getItem(bestKey))||0} catch {}
   function reset() {
     keys.clear();s=grid;offset=v=watts=lap=steer=0;yaw=sample(s,0).yaw;valid=true;notice=0;
     resetTouchInput();
+    lateralSpeed=yawRate=acceleration=steerCommand=0;
     completed=gas=brake=input=0;previous=null;splits=[];message='';
   }
   reset();
@@ -102,41 +123,69 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
     if(e.repeat)return;
     if(e.code==='Escape'){e.preventDefault();pause();return}
     if(paused)return;
-    if(e.code==='KeyR') reset();
-    else if(e.code==='KeyC') cycle();
+    if(e.code==='KeyR'||settings.keys.restart.includes(e.code)) reset();
+    else if(settings.keys.camera.includes(e.code)) cycle();
     else {if(e.code==='Space')e.preventDefault();keys.add(e.code)}
   });
   window.addEventListener('keyup',e=>keys.delete(e.code));
   window.addEventListener('blur',()=>{keys.clear();if(v>0&&!paused)pause()});
-  const pressed=(a:string,b:string)=>Number(keys.has(a)||keys.has(b));
-  // Dry R20 baseline. Mu, mass with driver, torque, load sensitivity and aero are estimates.
+  const down=(binding:string[])=>Number(binding.some(code=>keys.has(code)));
+  // Dry Hoosier R20 starting calibration. Grip, CG, tyre stiffness, inertia and aero are estimates.
   const mass=207+68, radius=.202, motorLimits=[20000,20000,20000,20000];
+  const wheelbase=1.53,frontArm=.81,rearArm=wheelbase-frontArm,inertia=116;
   function step(dt:number) {
     const road=sample(s,offset);
-    brake=pressed('KeyS','ArrowDown')||Number(keys.has('Space')||touchInput.brakeBtn)||touchInput.brake;
-    gas=brake?0:pressed('KeyW','ArrowUp')||Number(touchInput.throttleBtn)||touchInput.throttle;
-    input=pressed('KeyD','ArrowRight')-pressed('KeyA','ArrowLeft')||
-      Number(touchInput.steerRight)-Number(touchInput.steerLeft)||touchInput.steer;
+    const digital=down(settings.keys.steerRight)-down(settings.keys.steerLeft)||
+      Number(touchInput.steerRight)-Number(touchInput.steerLeft);
+    input=digital||touchInput.steer||padSteer;
+    brake=Math.max(padBrake,down(settings.keys.brake),Number(keys.has('Space')||touchInput.brakeBtn),touchInput.brake);
+    gas=brake>.01?0:Math.max(padGas,down(settings.keys.throttle),Number(touchInput.throttleBtn),touchInput.throttle);
     const verge=Math.abs(offset)-road.half;
     const load=mass*9.81+1.6*v*v;
-    const grip=(verge>.4?.55:1.45)*load*Math.pow(mass*9.81/load,.08);
-    const lock=Math.min(isPark?.52:.43,Math.atan(1.53*grip/(mass*Math.max(v*v,1)))*1.08);
-    steer=mix(steer,input*lock,1-Math.exp(-dt*10));
-    const lateral=clamp(v*v*Math.tan(steer)*mass/1.53,-grip,grip);
-    const traction=Math.sqrt(Math.max(0,grip*grip-lateral*lateral));
-    const demand=motorLimits.reduce((sum,p)=>sum+Math.min(880,p/Math.max(v,.1)),0);
-    const force=Math.min(traction,demand*gas);
-    watts=Math.min(80000,force*v);
-    const resistance=42+.86*v*v+mass*9.81*Math.sin(road.pitch)+(verge>.4?650:0);
-    // Hold at rest until the driver applies power, including downhill grids.
-    v=!gas && (v===0 || (brake && v<.08)) ? 0 : clamp(v+(force-traction*brake-resistance)*dt/mass,0,45);
-    yaw-=lateral*dt/(mass*Math.max(.1,v));
+    const mu=mix(1.45,.65,clamp((verge+.15)/1.25,0,1))*Math.pow(mass*9.81/load,.08);
+    // Filter the requested lock, not the speed-dependent angle. Return faster than turn-in.
+    const rate=digital?10:input===0||input*steerCommand<0?24:padSteer?clamp(34*settings.padTuning.steeringRate,9,38):18;
+    steerCommand=mix(steerCommand,input,1-Math.exp(-dt*rate));
+    const lock=Math.min(.52,Math.atan(wheelbase*mu*load/(mass*Math.max(v*v,1)))+.021);
+    steer=steerCommand*lock;
+
+    // Right-positive single track. Transfer load under braking, then use each axle's
+    // remaining friction circle for side force. Never subtract steering from the brake pedal.
+    const frontShare=clamp(rearArm/wheelbase-mass*.235*acceleration/(wheelbase*load),.27,.71);
+    const frontLimit=load*mu*frontShare,rearLimit=load*mu*(1-frontShare);
+    const demand=motorLimits.reduce((sum,p)=>sum+Math.min(880,p/Math.max(v,.1)),0)*gas;
+    const frontSlip=steer-Math.atan2(lateralSpeed+frontArm*yawRate,Math.max(4,v));
+    const rearSlip=Math.atan2(rearArm*yawRate-lateralSpeed,Math.max(4,v));
+    const axle=(limit:number,slip:number,stiffness:number,bias:number)=>{
+      const usage=Math.tanh(stiffness*slip);
+      const drive=Math.min(demand*.5,limit*Math.sqrt(1-.94*usage*usage));
+      const longitudinal=drive-limit*brake*bias;
+      return {drive,longitudinal,side:usage*Math.sqrt(Math.max(0,limit*limit-longitudinal*longitudinal))};
+    };
+    const f=axle(frontLimit,frontSlip,15.6,.94),r=axle(rearLimit,rearSlip,19.2,.85);
+    const fy=f.side*Math.cos(steer)+f.longitudinal*Math.sin(steer);
+    const fx=f.longitudinal*Math.cos(steer)-f.side*Math.sin(steer)+r.longitudinal;
+    const resistance=42+.86*v*v+mass*9.81*Math.sin(road.pitch)+clamp(verge,0,1)*650;
+    acceleration=mix(acceleration,(fx-resistance)/mass,1-Math.exp(-dt*16));
+    const oldV=v;
+    v=!gas&&(v===0||(brake&&v<.08))?0:clamp(v+((fx-resistance)/mass+lateralSpeed*yawRate)*dt,0,45);
+    watts=Math.min(80000,(f.drive+r.drive)*oldV);
+    // Blend to rolling geometry near walking pace, where the slip angles are ill-conditioned.
+    const dynamic=clamp((v-3)/4,0,1),rolling=v*Math.tan(steer)/wheelbase;
+    lateralSpeed=mix(rolling*rearArm,lateralSpeed+((fy+r.side)/mass-oldV*yawRate)*dt,dynamic);
+    yawRate=mix(rolling,yawRate+(frontArm*fy-rearArm*r.side)*dt/inertia,dynamic);
+    // Stability assist. Limit yaw to the available cornering acceleration after
+    // braking and drive torque, so the rear axle can still follow the front.
+    const usage=clamp(Math.abs(f.longitudinal+r.longitudinal)/(load*mu),0,1);
+    const yawLimit=.92*load*mu*Math.sqrt(1-usage*usage)/(mass*Math.max(v,3));
+    yawRate=clamp(yawRate,-yawLimit,yawLimit);
+    yaw-=yawRate*dt;
     const angle=T.MathUtils.euclideanModulo(yaw-road.yaw+Math.PI,2*Math.PI)-Math.PI;
-    const ds=v*dt*Math.cos(angle);
-    offset-=v*dt*Math.sin(angle);
+    const ds=dt*(v*Math.cos(angle)+lateralSpeed*Math.sin(angle))/Math.max(.4,1+road.bend*offset);
+    offset+=dt*(lateralSpeed*Math.cos(angle)-v*Math.sin(angle));
     const edge=road.half+1.5;
     if(Math.abs(offset)>edge){
-      offset=Math.sign(offset)*edge;v*=.5;yaw=road.yaw;
+      offset=Math.sign(offset)*edge;v*=.5;yaw=road.yaw;lateralSpeed=yawRate=acceleration=0;
     }
     if(verge>(park?0:.7) || ds<-.001) valid=false;
     if(park && valid){
@@ -182,10 +231,10 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
       level.gain.setTargetAtTime(paused?0:Math.min(1,v/5)*(.012+.035*watts/80000),synth.currentTime,.03);
     }
     const speed=Math.round(v*3.6),kw=Math.round(watts/1000);
-    update({map,paused,reset,pause,cycle,circuit,message,valid,t:{
+    update({map,touch:settings.touch,paused,reset,pause,cycle,circuit,message,valid,t:{
       dre26:true, speedKmh:speed,mgukPowerKw:kw,gear:1,rpm:v/radius*30/Math.PI,
       f12026:{hasErs:false,hasDrs:false},overtakingRules:'none',
-      throttle:gas,brake,steering:steer,steerInput:input,steerLockDeg:128,
+      throttle:gas,brake,steering:steer/.52,steerInput:input,steerLockDeg:128,
       trackProgress:T.MathUtils.euclideanModulo(s,length)/length,trackDistanceM:s,
       currentLapTimeMs:lap,lapCount:completed+1,lap:completed+1,lapNumber:completed+1,
       bestLapTimeMs:best||null,lastLapTimeMs:previous,lastLapValid:previousValid,
@@ -203,6 +252,7 @@ export async function start(canvas:HTMLCanvasElement, update:(snapshot:any)=>voi
   const eye=new T.Vector3();
   function frame(t:number) {
     const elapsed=Math.max(0,t-last);last=t;
+    pollDevices(Math.min(.1,elapsed/1000));
     if(!paused){
       if(elapsed>650 && v>0)pause();
       else for(let left=elapsed/1000;left>0;left-=1/120)step(Math.min(1/120,left));
